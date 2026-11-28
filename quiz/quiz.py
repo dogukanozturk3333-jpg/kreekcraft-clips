@@ -65,7 +65,7 @@ def make_question(rng, code):
 
 rng = random.Random(SEED)
 if LONG:
-    LEVELS = [(1, 12), (2, 12), (3, 12), (3, 12), (4, 12)]          # level tier, number of flags
+    LEVELS = [(1, 13), (2, 13), (3, 13), (3, 13), (4, 13)]          # level tier, number of flags (65 -> over 8 minutes)
     used, QS = set(), []
     for li, (tier, n) in enumerate(LEVELS):
         cands = [c for c in COUNTRY if COUNTRY[c][1] == tier and c not in used]; rng.shuffle(cands)

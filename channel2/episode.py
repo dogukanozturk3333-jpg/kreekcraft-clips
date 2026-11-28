@@ -20,6 +20,9 @@ ROUNDS = [  # (round name, generator, mode/arg, count) — easy formats first, t
 _POOL = [('illusion.py', 'lilac'), ('illusion.py', 'spiral'), ('illusion.py', 'hermann'), ('illusion.py', 'lines'),
          ('illusion.py', 'troxler'), ('illusion.py', 'flag')]
 BONUS = [_POOL[(2 * (N - 1)) % len(_POOL)], _POOL[(2 * (N - 1) + 1) % len(_POOL)]]   # different illusions every episode
+if N >= 5:   # from Ep.5 the bonus round uses the newer, claim-checked illusions (3 per episode)
+    _NEW = [('illusion.py', k) for k in ('checker', 'munker', 'cafe', 'mib', 'ebbinghaus', 'lilac')]
+    BONUS = [_NEW[(3 * (N - 5) + i) % len(_NEW)] for i in range(3)]
 PREFIX = {'emoji': 'odd', 'color': 'col', 'text': 'txt', 'spotdiff.py': 'diff', 'emojimath.py': 'math'}
 
 jobs, spec = [], {'title': [f'{sum(r[3] for r in ROUNDS) + len(BONUS)} BRAIN PUZZLES', 'HOW MANY CAN YOU SOLVE?'],
