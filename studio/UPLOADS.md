@@ -146,3 +146,6 @@ New stock (QA PASS): odd-016..025, math-013..020, munker-02, Ep.5, Ep.6. Zeipan 
   trig_01MBhX5uMXKNixYpvcGsps5a (17:25 UTC). Metricool brand 8317957 (old BWL YouTube) is no longer reachable (403).
 - Instagram (Metricool 8337181), December so far 6/20: odd-026 12-01 13:00, math-021 12-01 22:00, odd-027 12-02 13:00,
   math-022 12-02 22:00, txt-013 12-03 13:00, odd-028 12-03 22:00 (Istanbul). The other 14 wait for the first loop stats.
+- 2026-11-28 22:15 Istanbul: user connected Brain Warp Lab YouTube (UCBTjlne2r4zjd9zkFuIPQ6g) to Metricool brand 8337181
+  (replaces Flag Quest). Long episodes go through Metricool: Ep.3 12-01 20:00 (id 445734352), Ep.4 12-04 20:00 (id 445734454).
+  Shorts stay on Zapier (studio/bwl_queue.json). December Metricool count: 8/20.
