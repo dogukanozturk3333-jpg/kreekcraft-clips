@@ -139,3 +139,10 @@ munker-01 public now (ZOaGXvI8uMg); checker-01 11-29 10:00Z; math-013 11-29 18:0
 Instagram via Metricool brand 8337181 (November 12/20): lilac-01 11-28 22:30, munker-02 11-29 13:00, spiral-01 11-29 23:00,
 odd-003 11-30 13:00, math-013 11-30 23:00 (Istanbul), plus the earlier flag-tr 11-29 19:30 and math-003 11-30 19:30.
 New stock (QA PASS): odd-016..025, math-013..020, munker-02, Ep.5, Ep.6. Zeipan / Flag Quest: no more work (user).
+
+## 2026-11-28 evening — loop-format plan (user approved: "Onaylıyorum başla")
+- 30 loop Shorts rendered (QA PASS, math answers checked): odd-026..035, math-021..030, txt/col-013..016, cafe-02, ebbinghaus-02.
+- YouTube: studio/bwl_queue.json, 3 a day at 09:00/14:00/19:00 UTC from Dec 1, uploaded by the daily scheduled task
+  trig_01MBhX5uMXKNixYpvcGsps5a (17:25 UTC). Metricool brand 8317957 (old BWL YouTube) is no longer reachable (403).
+- Instagram (Metricool 8337181), December so far 6/20: odd-026 12-01 13:00, math-021 12-01 22:00, odd-027 12-02 13:00,
+  math-022 12-02 22:00, txt-013 12-03 13:00, odd-028 12-03 22:00 (Istanbul). The other 14 wait for the first loop stats.
