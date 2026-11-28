@@ -149,3 +149,6 @@ New stock (QA PASS): odd-016..025, math-013..020, munker-02, Ep.5, Ep.6. Zeipan 
 - 2026-11-28 22:15 Istanbul: user connected Brain Warp Lab YouTube (UCBTjlne2r4zjd9zkFuIPQ6g) to Metricool brand 8337181
   (replaces Flag Quest). Long episodes go through Metricool: Ep.3 12-01 20:00 (id 445734352), Ep.4 12-04 20:00 (id 445734454).
   Shorts stay on Zapier (studio/bwl_queue.json). December Metricool count: 8/20.
+- 2026-11-28 23:00 Istanbul: Christmas pack (channel2/xmas/xodd-001..008, xmath-001..008, QA PASS, answers checked).
+  YouTube: interleaved in studio/bwl_queue.json, one Christmas Short a day from Dec 2.
+  Instagram: xodd-001 12-04, xmath-001 12-05, xodd-002 12-06, xmath-002 12-07 (13:00 Istanbul). December Metricool: 12/20.
