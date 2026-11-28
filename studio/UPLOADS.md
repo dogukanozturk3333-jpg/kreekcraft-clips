@@ -132,3 +132,10 @@ Whichever account the Zapier connector currently reaches, upload only to the cha
 ## 2026-11-24 15:15 UTC — Lantern Rain Room becomes a QUIZ channel (user decision)
 No more ambience uploads there (queue items cancelled). New concept: global geography/trivia quizzes ("Guess the
 Flag" Shorts + 8–12 min long quizzes), English, made with quiz/quiz.py. The user renames the channel.
+
+## 2026-11-28 (user: "only Brain Warp Lab + Instagram from now on; upload today if there is quota")
+YouTube via Zapier account 1, BWL connection 02b64918 (5/5 used at 17:10-17:11 UTC, frees ~17:12 UTC 11-29):
+munker-01 public now (ZOaGXvI8uMg); checker-01 11-29 10:00Z; math-013 11-29 18:00Z; mib-01 11-30 10:00Z; munker-02 11-30 18:00Z.
+Instagram via Metricool brand 8337181 (November 12/20): lilac-01 11-28 22:30, munker-02 11-29 13:00, spiral-01 11-29 23:00,
+odd-003 11-30 13:00, math-013 11-30 23:00 (Istanbul), plus the earlier flag-tr 11-29 19:30 and math-003 11-30 19:30.
+New stock (QA PASS): odd-016..025, math-013..020, munker-02, Ep.5, Ep.6. Zeipan / Flag Quest: no more work (user).
