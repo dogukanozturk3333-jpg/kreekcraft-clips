@@ -194,7 +194,7 @@ def tick(): return tone(1200, 0.04, 90, 0.09)
 def encode(frame_fn, T, audio, out):
     wav = out + '.wav'; audio.write(wav)
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
-                            '-i', '-', '-i', wav, '-af', 'loudnorm=I=-14:TP=-2:LRA=9,aresample=48000,alimiter=limit=0.7:attack=1:release=40:level=false',
+                            '-i', '-', '-i', wav, '-af', 'loudnorm=I=-14:TP=-2:LRA=9,aresample=48000,lowpass=f=15500,alimiter=limit=0.6:attack=1:release=40:level=false',
                             '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p',
                             '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     for n in range(int(T * FPS)):

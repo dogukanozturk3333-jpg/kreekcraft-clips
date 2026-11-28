@@ -23,6 +23,7 @@ ap = argparse.ArgumentParser(); ap.add_argument('type'); ap.add_argument('out')
 ap.add_argument('--flag', default='🇺🇸', help='flag: flag emoji'); ap.add_argument('--flagname', default='American')
 ap.add_argument('--disc', default='214,112,222', help='lilac: disc colour r,g,b')
 ap.add_argument('--variant', type=int, default=1, help='munker: colour preset 1-2')
+ap.add_argument('--loop', action='store_true', help='fast loop cut: no end card, the reveal cuts straight back to the start')
 ap.add_argument('--photo', default=os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'ambient', 'img', 'short-fireplace.jpg'))
 A = ap.parse_args()
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import brandmark
@@ -264,6 +265,7 @@ elif A.type == 'mib':
 else:
     sys.exit('unknown type')
 
+if A.loop: plan = [p for p in plan if p[1] != 'end']
 T = sum(d for d, _ in plan); segs, t = [], 0.0
 for d, k in plan: segs.append((k, t, t + d)); t += d
 
@@ -497,7 +499,7 @@ mix = np.zeros(int((T + 1) * SR), np.float32)
 def put(at, s, g=1.0):
     i = int(at * SR); j = min(len(mix), i + len(s)); mix[i:j] += g * s[:j - i]
 tt = np.arange(len(mix)) / SR
-end_a = segs[-1][1]
+end_a = T if A.loop else segs[-1][1]
 drone = (np.sin(2 * np.pi * 110 * tt) + 0.6 * np.sin(2 * np.pi * 164.8 * tt + 1) + 0.4 * np.sin(2 * np.pi * 220.5 * tt + 2))
 drone *= (0.6 + 0.4 * np.sin(2 * np.pi * tt / 7)) * np.clip(tt / 2, 0, 1) * np.clip((end_a + 0.5 - tt) / 1.0, 0, 1) * 0.035
 mix += drone.astype(np.float32)
@@ -508,14 +510,14 @@ for k, a, b in segs:
     if k in ('photo', 'gray', 'end', 'flagwhite', 'hermannrev', 'linesrev', 'feetrev', 'checkerrev', 'caferev', 'ebbrev', 'munkerrev', 'mibrev'): put(a, shimmer())
 from kokoro_onnx import Kokoro
 import bwlkit; kk = bwlkit.kokoro()
-for at, txt in voice_lines + [(end_a + 0.1, 'Did it work? Tell us in the comments!')]:
+for at, txt in voice_lines + ([] if A.loop else [(end_a + 0.1, 'Did it work? Tell us in the comments!')]):
     s, sr = kk.create(txt, voice='am_michael', speed=1.02, lang='en-us')
     s = cv2.resize(s.astype(np.float32)[None, :], (int(len(s) * SR / sr), 1), interpolation=cv2.INTER_LINEAR)[0]; put(at, s)
 mix = mix / max(1.0, np.abs(mix).max() / 0.5)
 wav = A.out + '.wav'; sf.write(wav, np.stack([mix, mix], 1)[:int(T * SR)], SR, subtype='FLOAT')
 
 enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
-                        '-i', '-', '-i', wav, '-af', 'loudnorm=I=-14:TP=-2:LRA=9,aresample=48000,alimiter=limit=0.7:level=false',
+                        '-i', '-', '-i', wav, '-af', 'loudnorm=I=-14:TP=-2:LRA=9,aresample=48000,lowpass=f=15500,alimiter=limit=0.6:level=false',
                         '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p',
                         '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', A.out], stdin=subprocess.PIPE)
 for n in range(int(T * FPS)):

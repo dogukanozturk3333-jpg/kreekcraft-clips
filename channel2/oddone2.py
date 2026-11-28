@@ -13,7 +13,9 @@ cv2.setNumThreads(1)
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 SEED, OUT = int(sys.argv[1]), sys.argv[2]
-MODE = sys.argv[3] if len(sys.argv) > 3 else 'emoji'
+_pos = [x for x in sys.argv[3:] if not x.startswith('--')]
+MODE = _pos[0] if _pos else 'emoji'
+LOOP = '--loop' in sys.argv   # fast loop cut: no intro/end card, shorter timers, ends on level 1 so the Short loops
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import brandmark
 import colorsys
 W, H, FPS, SR = 1080, 1920, 30, 44100
@@ -38,6 +40,9 @@ COLOR_DELTA = {'easy': 0.16, 'medium': 0.085, 'hard': 0.045}   # lightness gap o
 TITLE = {'emoji': 'FIND THE ODD ONE OUT', 'text': 'FIND THE ODD ONE OUT', 'color': 'FIND THE DIFFERENT COLOR'}[MODE]
 TITLE_SIZE = 76 if MODE != 'color' else 66
 INTRO, REVEAL, SWAP, END = 0.9, 1.9, 0.45, 3.0
+if LOOP:
+    LEVELS = [(lv[0], lv[1], lv[2], pt, lv[4]) for lv, pt in zip(LEVELS, (4.0, 4.5, 5.0))]
+    REVEAL, END = 1.3, 0.0
 CARD = (70, 450, 1010, 1400)                      # card box; the grid sits inside with a margin
 ACCENT, MAGENTA = (46, 230, 214), (255, 60, 200)
 _lp = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'studio', 'art', 'brainwarplab-logo.png')
@@ -185,11 +190,13 @@ def ring_and_sparkles(im, p, u):
 # ---------------------------------------------------------------- timeline
 segs, t = [], 0.0
 for i, p in enumerate(puzzles):
-    if i == 0: segs.append(('intro', t, t + INTRO, i)); t += INTRO
-    else: segs.append(('swap', t, t + SWAP, i)); t += SWAP
+    if i == 0 and not LOOP: segs.append(('intro', t, t + INTRO, i)); t += INTRO
+    elif i > 0: segs.append(('swap', t, t + SWAP, i)); t += SWAP
+    rv = REVEAL + (0.5 if LOOP and i == len(puzzles) - 1 else 0)
     segs.append(('play', t, t + p['lv'][3], i)); t += p['lv'][3]
-    segs.append(('reveal', t, t + REVEAL, i)); t += REVEAL
-segs.append(('end', t, t + END, None)); T = t + END
+    segs.append(('reveal', t, t + rv, i)); t += rv
+if LOOP: segs.append(('swap', t, t + SWAP, 0)); T = t + SWAP     # slides back to level 1 = the first frame
+else: segs.append(('end', t, t + END, None)); T = t + END
 
 
 def frame(t):
@@ -247,11 +254,15 @@ def _frame(t):
             ring_and_sparkles(fg, p, u)
             if u > 0.25:
                 kk = ease_out_back((u - .25) * 5)
-                ImageDraw.Draw(fg).text((W // 2, 1520), 'FOUND IT?', font=font('Inter Black', max(10, int(72 * kk))), fill=color, anchor='mm')
+                last = LOOP and i == len(puzzles) - 1
+                ImageDraw.Draw(fg).text((W // 2, 1520), 'HOW MANY DID YOU GET?' if last else 'FOUND IT?',
+                                        font=font('Inter Black', max(10, int((60 if last else 72) * kk))), fill=color, anchor='mm')
+                if last: ImageDraw.Draw(fg).text((W // 2, 1610), 'comment 1, 2 or 3', font=font('Inter Display SemiBold', max(10, int(46 * kk))),
+                                                 fill=(255, 255, 255), anchor='mm')
     if kind == 'swap':                                     # old card leaves left, new one enters from the right
         prev = Image.new('RGBA', (W, H), (0, 0, 0, 0)); prev.alpha_composite(title_layer(), (0, 160))
         header(ImageDraw.Draw(prev), puzzles[i - 1]); prev.alpha_composite(tiles_static(i - 1))
-        e = ease_in_out(u); out = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+        e = ease_in_out(min(1, u / 0.8) if LOOP and i == 0 else u); out = Image.new('RGBA', (W, H), (0, 0, 0, 0))   # loop: settle before the cut
         out.alpha_composite(prev.crop((int(e * W), 0, W, H)), (0, 0))
         nx = int((1 - e) * W); out.alpha_composite(fg.crop((0, 0, W - nx, H)), (nx, 0)); fg = out
     bg.alpha_composite(fg); return bg
@@ -278,7 +289,7 @@ def put(buf, at, s, g=1.0):
 BPM = 112; beat = 60 / BPM
 prog = [(60, 64, 67), (57, 60, 64), (53, 57, 60), (55, 59, 62)]   # C  Am  F  G
 mf = lambda m: 440 * 2 ** ((m - 69) / 12)
-end_t = segs[-1][1]
+end_t = T if LOOP else segs[-1][1]
 nb = int(end_t / beat)
 for k in range(nb):
     bar, pos = divmod(k, 4); chord = prog[bar % 4]; at = k * beat
@@ -293,8 +304,9 @@ for k in range(nb):
     shaker = np.random.default_rng(k).uniform(-1, 1, int(0.04 * SR)) * np.exp(-np.arange(int(0.04 * SR)) / SR * 90)
     for q in ((0.5,) if not hard else (0.25, 0.5, 0.75)):
         put(music, at + q * beat, shaker, 0.05)
-put(music, end_t, note(mf(48), 2.5, 'bass', 0.3)); put(music, end_t, note(mf(72), 1.5, 'marimba', 0.14))
-put(music, end_t + 0.05, note(mf(76), 1.5, 'marimba', 0.12)); put(music, end_t + 0.1, note(mf(79), 1.5, 'marimba', 0.12))
+if not LOOP:
+    put(music, end_t, note(mf(48), 2.5, 'bass', 0.3)); put(music, end_t, note(mf(72), 1.5, 'marimba', 0.14))
+    put(music, end_t + 0.05, note(mf(76), 1.5, 'marimba', 0.12)); put(music, end_t + 0.1, note(mf(79), 1.5, 'marimba', 0.12))
 
 def tone(f, dur, decay, g):
     tt = np.arange(int(dur * SR)) / SR; return g * np.sin(2 * np.pi * f * tt) * np.exp(-tt * decay)
@@ -321,13 +333,16 @@ for kind, a, b, i in segs:
         say(a + 0.15, lines[0]); put(sfx, a, whoosh(0.5, 0.3))
         for n in range(6): put(sfx, a + 0.2 + n * 0.07, pop(0.08))
     elif kind == 'swap':
-        put(sfx, a, whoosh(0.45, 0.35)); say(a + 0.25, lines[i])
+        put(sfx, a, whoosh(0.45, 0.35))
+        if not (LOOP and i == 0): say(a + 0.25, lines[i])
     elif kind == 'play':
+        if LOOP and i == 0 and a == 0: say(0.05, lines[0])
         for s_ in range(1, int(b - a)):
             last = (b - a) - s_ <= 3
             put(sfx, a + s_, heartbeat(0.55) if last else tone(1200, 0.04, 90, 0.09))
     elif kind == 'reveal':
         put(sfx, a, tone(880, 0.7, 5, 0.22) + tone(1320, 0.7, 6, 0.14) + tone(1760, 0.7, 8, 0.07))
+        if LOOP and i == len(puzzles) - 1: say(a + 0.35, 'How many did you get?')
     elif kind == 'end':
         say(a + 0.1, 'How many did you find? Comment your score!')
         for n in range(3): put(sfx, a + 0.45 + n * 0.22, pop(0.2))
@@ -339,7 +354,7 @@ wav = OUT + '.wav'; sf.write(wav, np.stack([mix, mix], 1)[:int(T * SR)].astype(n
 
 # ---------------------------------------------------------------- encode
 enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
-                        '-i', '-', '-i', wav, '-af', 'loudnorm=I=-14:TP=-2:LRA=9,aresample=48000,alimiter=limit=0.7:attack=1:release=40:level=false',
+                        '-i', '-', '-i', wav, '-af', 'loudnorm=I=-14:TP=-2:LRA=9,aresample=48000,lowpass=f=15500,alimiter=limit=0.6:attack=1:release=40:level=false',
                         '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p',
                         '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', OUT], stdin=subprocess.PIPE)
 for n in range(int(T * FPS)):

@@ -9,6 +9,7 @@ from bwlkit import *
 from PIL import Image, ImageDraw
 
 SEED, OUT = int(sys.argv[1]), sys.argv[2]
+LOOP = '--loop' in sys.argv   # fast cut: the puzzle is on screen from frame 1, 6 s timer, no end card
 rnd = random.Random(SEED * 31 + 7)
 POOL = ['🍎', '🍌', '🍇', '🍩', '🍕', '🐱', '🐶', '⭐', '⚽', '🎁', '🍔', '🍓', '🦊', '🌵', '🍉', '🧁', '🐸', '🚗', '🎈', '🍪']
 NAMES = {'🍎': 'apple', '🍌': 'banana', '🍇': 'grapes', '🍩': 'donut', '🍕': 'pizza', '🐱': 'cat', '🐶': 'dog', '⭐': 'star',
@@ -28,6 +29,9 @@ CARD_BOX = (60, 420, 1020, 1390)
 ROW_Y = [540, 740, 940, 1170]
 INTRO, SHOW, THINK, SOLVE, END = 0.5, 3.2, 8.0, 7.5, 3.0
 t_rows = [INTRO + 0.15 + i * 0.75 for i in range(4)]
+if LOOP:
+    INTRO, SHOW, THINK, SOLVE, END = 0.0, 1.2, 6.0, 6.0, 0.0
+    t_rows = [0.0, 0.1, 0.2, 0.3]
 t_think = INTRO + SHOW; t_solve = t_think + THINK; t_end = t_solve + SOLVE; T = t_end + END
 VAL_T = [t_solve + 0.4 + i * 1.0 for i in range(3)]; FINAL_T = t_solve + 3.6
 
@@ -51,7 +55,7 @@ def row_tokens(tokens, rhs, y, d, im, k=1.0, rhs_col=INK):
 
 
 def frame(t):
-    if t >= t_end:
+    if t >= t_end and not LOOP:
         return end_screen(t, t_end, T, headline=('DID YOU', 'GET IT?'), buttons=(('YES', GREEN), ('NO', RED)),
                           line='Comment your answer  ·  new puzzle every day')
     im = background(t); d = ImageDraw.Draw(im); brand_top(d)
@@ -81,21 +85,24 @@ def frame(t):
             kk = ease_out_back((t - FINAL_T) * 3)
             sd.text((W // 2, 1538), work, font=font('Inter Black', max(10, int(58 * kk))), fill=ACCENT, anchor='mm')
             pill(sd, mult_first, 1596, YEL, size=32)
+            if LOOP: sd.text((W // 2, 1700), 'did you get it? comment below', font=font('Inter Display SemiBold', 44), fill=(255, 255, 255), anchor='mm')
         im.alpha_composite(sol)
         if t >= FINAL_T:                                     # the '?' becomes the answer
             d = ImageDraw.Draw(im); y = ROW_Y[3]
             row_tokens(final, ans, y, d, im, 1.0, rhs_col=(40, 170, 90))
-            e = ease_out_back((t - FINAL_T) * 3); hw, hh = 440 * min(1, e), 88 * min(1, e)
+            e = max(0.02, ease_out_back((t - FINAL_T) * 3)); hw, hh = 440 * min(1, e), 88 * min(1, e)
             for wdt, col in ((14, (40, 170, 90, 90)), (7, (40, 170, 90, 255))):
                 d.rounded_rectangle([W // 2 - hw, y - hh, W // 2 + hw, y + hh], int(hh), outline=col, width=wdt)
     return im
 
 
 au = Audio(T)
-au.music_bed(t_end, intense_from=t_think + THINK - 3)
-au.sfx_at(0, whoosh(0.5, 0.3)); au.say(0.15, 'Can you solve this? Watch the last line.')
+au.music_bed(T if LOOP else t_end, intense_from=t_think + THINK - 3)
+au.sfx_at(0, whoosh(0.5, 0.3))
+if LOOP: au.say(0.05, 'Solve the last line in six seconds!', speed=1.15)
+else: au.say(0.15, 'Can you solve this? Watch the last line.')
 for tt in t_rows: au.sfx_at(tt, pop(0.18))
-au.say(t_think + 0.1, 'You have eight seconds. Comment your answer!', speed=1.15)
+if not LOOP: au.say(t_think + 0.1, 'You have eight seconds. Comment your answer!', speed=1.15)
 for s_ in range(1, int(THINK)):
     au.sfx_at(t_think + s_, heartbeat(0.55) if THINK - s_ <= 3 else tick())
 au.sfx_at(t_solve, whoosh(0.4, 0.3))
@@ -103,6 +110,6 @@ au.say(t_solve + 0.3, f'The {NAMES[A]} is {a}, the {NAMES[B]} is {b}, and the {N
 for vt in VAL_T: au.sfx_at(vt, pop(0.2))
 au.sfx_at(FINAL_T, chime())
 au.say(FINAL_T + 0.2, f"{mult_first} The answer is {ans}.", speed=1.1)
-au.say(t_end + 0.1, 'Did you get it right?')
+if not LOOP: au.say(t_end + 0.1, 'Did you get it right?')
 encode(frame, T, au, OUT)
 print('emojimath', OUT, round(T, 1), 's', A, a, B, b, C, c, 'final', ''.join(final), '=', ans)
