@@ -22,6 +22,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageFilter
 ap = argparse.ArgumentParser(); ap.add_argument('type'); ap.add_argument('out')
 ap.add_argument('--flag', default='🇺🇸', help='flag: flag emoji'); ap.add_argument('--flagname', default='American')
 ap.add_argument('--disc', default='214,112,222', help='lilac: disc colour r,g,b')
+ap.add_argument('--variant', type=int, default=1, help='munker: colour preset 1-2')
 ap.add_argument('--photo', default=os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'ambient', 'img', 'short-fireplace.jpg'))
 A = ap.parse_args()
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import brandmark
@@ -234,10 +235,13 @@ elif A.type == 'munker':
     # Munker-type colour illusion (our own drawing): three balls painted with EXACTLY the same colour look red,
     # green and purple because different coloured stripes run over them
     plan = [(10.0, 'munker'), (7.5, 'munkerrev'), (3.2, 'end')]
-    voice_lines = [(0.2, 'What colour are these three balls? Red, green and purple? Look closely.'),
+    MUNK = {1: ((236, 190, 120), ((230, 30, 60), (30, 190, 80), (120, 60, 230)), 'Red, green and purple?'),
+            2: ((200, 200, 200), ((235, 40, 40), (40, 90, 235), (245, 200, 20)), 'Pink, blue and yellow?')
+            }[A.variant]   # (a green-ball preset was tried and dropped: the effect was too weak)
+    voice_lines = [(0.2, f'What colour are these three balls? {MUNK[2]} Look closely.'),
                    (10.1, 'All three balls are exactly the same colour. Your brain mixes in the stripes.')]
-    BALL = np.array([236, 190, 120], np.float32)                       # the one and only ball colour
-    STRIPE_COLS = [np.array(c, np.float32) for c in ((230, 30, 60), (30, 190, 80), (120, 60, 230))]
+    BALL = np.array(MUNK[0], np.float32)                               # the one and only ball colour
+    STRIPE_COLS = [np.array(c, np.float32) for c in MUNK[1]]
     BALLS = [(CX, 620, 150), (CX, 960, 150), (CX, 1300, 150)]    # stripes end at y 1465, above the timer ring
     SP, SW = 26, 13                                                    # stripe period / stripe width
     stripe_rows = ((yy.astype(np.int32) % SP) < SW)[..., None].astype(np.float32)
