@@ -9,12 +9,17 @@ from bwlkit import *
 from PIL import Image, ImageDraw
 
 SEED, OUT = int(sys.argv[1]), sys.argv[2]
-LOOP = '--loop' in sys.argv   # fast cut: the puzzle is on screen from frame 1, 6 s timer, no end card
+LOOP = '--loop' in sys.argv
+XMAS = '--xmas' in sys.argv   # Christmas edition: festive emojis + falling snow   # fast cut: the puzzle is on screen from frame 1, 6 s timer, no end card
 rnd = random.Random(SEED * 31 + 7)
 POOL = ['🍎', '🍌', '🍇', '🍩', '🍕', '🐱', '🐶', '⭐', '⚽', '🎁', '🍔', '🍓', '🦊', '🌵', '🍉', '🧁', '🐸', '🚗', '🎈', '🍪']
 NAMES = {'🍎': 'apple', '🍌': 'banana', '🍇': 'grapes', '🍩': 'donut', '🍕': 'pizza', '🐱': 'cat', '🐶': 'dog', '⭐': 'star',
          '⚽': 'ball', '🎁': 'gift', '🍔': 'burger', '🍓': 'strawberry', '🦊': 'fox', '🌵': 'cactus', '🍉': 'melon',
          '🧁': 'cupcake', '🐸': 'frog', '🚗': 'car', '🎈': 'balloon', '🍪': 'cookie'}
+if XMAS:
+    POOL = ['🎄', '🎅', '🎁', '⛄', '🦌', '🔔', '🍪', '⭐', '🧦', '🍬', '❄️']   # (candle dropped: hard to read small)
+    NAMES.update({'🎄': 'tree', '🎅': 'Santa', '🎁': 'gift', '⛄': 'snowman', '🦌': 'reindeer', '🔔': 'bell', '🍪': 'cookie',
+                  '⭐': 'star', '🧦': 'stocking', '🍬': 'candy', '🕯️': 'candle', '❄️': 'snowflake'})
 A, B, C = rnd.sample(POOL, 3)
 a = rnd.randint(4, 15); b = rnd.randint(2, 9); c = rnd.randint(1, 5)
 while b == c or a == b: b = rnd.randint(2, 9)
@@ -59,8 +64,13 @@ def frame(t):
         return end_screen(t, t_end, T, headline=('DID YOU', 'GET IT?'), buttons=(('YES', GREEN), ('NO', RED)),
                           line='Comment your answer  ·  new puzzle every day')
     im = background(t); d = ImageDraw.Draw(im); brand_top(d)
+    if XMAS:
+        for k in range(80):   # falling snow, whole laps over the video so the loop stays seamless
+            x0, y0 = random.Random(900 + k).random(), random.Random(1900 + k).random(); laps, r = 1 + k % 2, 3 + k % 5
+            y = (y0 * H + t / T * laps * H) % H; x = x0 * W + 18 * math.sin(t * 1.3 + x0 * 20)
+            d.ellipse([x - r, y - r, x + r, y + r], fill=(240, 244, 255))
     tk = ease_out_back(t * 2.4); title(d, 'CAN YOU SOLVE IT?', 80, scale=0.6 + 0.4 * tk)
-    pill(d, 'EMOJI MATH  ·  ' + ('TRICKY' if variant < 2 else 'HARD'), 350, AMBER if variant < 2 else RED)
+    pill(d, ('CHRISTMAS ' if XMAS else '') + 'EMOJI MATH  ·  ' + ('TRICKY' if variant < 2 else 'HARD'), 350, AMBER if variant < 2 else RED)
     im.alpha_composite(card(CARD_BOX)); d = ImageDraw.Draw(im)
     d.line([(150, 1060), (930, 1060)], fill=(205, 195, 230), width=4)
     for i, (toks, rhs) in enumerate(clues + [(final, '?')]):
@@ -99,7 +109,7 @@ def frame(t):
 au = Audio(T)
 au.music_bed(T if LOOP else t_end, intense_from=t_think + THINK - 3)
 au.sfx_at(0, whoosh(0.5, 0.3))
-if LOOP: au.say(0.05, 'Solve the last line in six seconds!', speed=1.15)
+if LOOP: au.say(0.05, 'Christmas emoji math! Solve the last line in six seconds!' if XMAS else 'Solve the last line in six seconds!', speed=1.15)
 else: au.say(0.15, 'Can you solve this? Watch the last line.')
 for tt in t_rows: au.sfx_at(tt, pop(0.18))
 if not LOOP: au.say(t_think + 0.1, 'You have eight seconds. Comment your answer!', speed=1.15)

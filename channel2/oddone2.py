@@ -15,6 +15,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 SEED, OUT = int(sys.argv[1]), sys.argv[2]
 _pos = [x for x in sys.argv[3:] if not x.startswith('--')]
 MODE = _pos[0] if _pos else 'emoji'
+XMAS = MODE == 'xmas'          # Christmas edition: festive emoji pairs + falling snow (otherwise the emoji mode)
 LOOP = '--loop' in sys.argv   # fast loop cut: no intro/end card, shorter timers, ends on level 1 so the Short loops
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import brandmark
 import colorsys
@@ -28,6 +29,11 @@ PAIRS = {
     'medium': ['🍎🍅', '🦁🐯', '⭐🌟', '🌻🌼', '😴😪', '🐸🐢', '🍩🥯', '🐶🐕', '🌲🌳', '🙂🙃', '🐭🐹', '😆😂', '🙄😒'],
     'hard':   ['😀😃', '😄😁', '😐😑', '🙈🙊', '😺😸', '😮😯', '😟🙁', '😊🙂', '😃😄', '🌙🌛', '😗😙', '😶😐'],
 }
+PAIRS_X = {
+    'easy':   ['🎅🦌', '🎁⛄', '🍪🎄', '🔔🧦', '🍬🎅', '🦌🎁', '⛄🍪', '🧦🔔'],
+    'medium': ['🎄🌲', '🎅🤶', '🍪🥠', '🧦🧤', '🦌🐐', '🔔🎺', '🍬🍭', '🕯️🔦'],
+    'hard':   ['⛄☃️', '⭐🌟', '🔔🛎️', '🎁📦', '❄️💠', '🍪🍘', '🎄🌳', '🤶👵'],
+}
 TEXT_PAIRS = {   # (majority, odd) in Inter Black
     'easy':   ['OQ', 'EF', 'PR', '8B', 'CG', 'MW', 'KX', 'VY', '5S', 'IT', 'UV', 'HN'],
     'medium': ['81|18', '69|96', 'NM', '38', '2Z', 'bd', 'pq', '17|71', 'DO', 'Ww', 'CO', '6b'],
@@ -37,7 +43,7 @@ LEVELS = [('easy', 5, 7, 5.0, (88, 220, 130)), ('medium', 6, 9, 6.0, (255, 200, 
 if MODE == 'text':
     LEVELS = [('easy', 6, 8, 5.0, (88, 220, 130)), ('medium', 7, 10, 6.0, (255, 200, 60)), ('hard', 8, 12, 7.0, (255, 80, 100))]
 COLOR_DELTA = {'easy': 0.16, 'medium': 0.085, 'hard': 0.045}   # lightness gap of the odd tile
-TITLE = {'emoji': 'FIND THE ODD ONE OUT', 'text': 'FIND THE ODD ONE OUT', 'color': 'FIND THE DIFFERENT COLOR'}[MODE]
+TITLE = {'emoji': 'FIND THE ODD ONE OUT', 'xmas': 'FIND THE ODD ONE OUT', 'text': 'FIND THE ODD ONE OUT', 'color': 'FIND THE DIFFERENT COLOR'}[MODE]
 TITLE_SIZE = 76 if MODE != 'color' else 66
 INTRO, REVEAL, SWAP, END = 0.9, 1.9, 0.45, 3.0
 if LOOP:
@@ -110,7 +116,7 @@ for idx, lv in enumerate(LEVELS):
         base = colorsys.hsv_to_rgb(h, sat, v); oddc = colorsys.hsv_to_rgb(h, sat * 0.92, min(1, v + COLOR_DELTA[name]))
         a, b = ','.join(str(int(c * 255)) for c in base), ','.join(str(int(c * 255)) for c in oddc)
     else:
-        src = TEXT_PAIRS if MODE == 'text' else PAIRS
+        src = TEXT_PAIRS if MODE == 'text' else (PAIRS_X if XMAS else PAIRS)
         order = src[name][:]; random.Random(4242 + idx).shuffle(order); pick = order[(SEED - 1) % len(order)]
         a, b = (pick.split('|') if '|' in pick else list(pick)) if MODE == 'text' else split2(pick)
     if rnd.random() < 0.5: a, b = b, a
@@ -124,7 +130,8 @@ for idx, lv in enumerate(LEVELS):
 # ---------------------------------------------------------------- foreground layers
 def header(d, p, swap_in=1.0):
     name, color, idx = p['lv'][0], p['lv'][4], p['idx']
-    d.text((W // 2, 150), 'BRAIN WARP LAB', font=font('Inter Display SemiBold', 30), fill=(200, 190, 255), anchor='mm')
+    d.text((W // 2, 150), 'BRAIN WARP LAB  ·  CHRISTMAS EDITION' if XMAS else 'BRAIN WARP LAB', font=font('Inter Display SemiBold', 30),
+           fill=(255, 215, 120) if XMAS else (200, 190, 255), anchor='mm')
     t = f'LEVEL {idx + 1}  ·  {name.upper()}'; f = font('Inter Black', 42); w = d.textlength(t, font=f)
     d.rounded_rectangle([W // 2 - w / 2 - 32, 330, W // 2 + w / 2 + 32, 396], 33, fill=color)
     d.text((W // 2, 364), t, font=f, fill=(20, 12, 40), anchor='mm')
@@ -199,6 +206,15 @@ if LOOP: segs.append(('swap', t, t + SWAP, 0)); T = t + SWAP     # slides back t
 else: segs.append(('end', t, t + END, None)); T = t + END
 
 
+_SN = [(random.Random(900 + k).random(), random.Random(1900 + k).random(), 1 + k % 2, 3 + k % 5) for k in range(80)]
+def snow(im, t):
+    # falling snow; every flake travels a whole number of screen heights over the video, so the loop stays seamless
+    d = ImageDraw.Draw(im)
+    for x0, y0, laps, r in _SN:
+        y = (y0 * H + t / T * laps * H) % H; x = x0 * W + 18 * math.sin(t * 1.3 + x0 * 20)
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(240, 244, 255))
+
+
 def frame(t):
     return brandmark.apply_pil(_frame(t))
 
@@ -206,6 +222,7 @@ def frame(t):
 def _frame(t):
     kind, a, b, i = next(s for s in segs if s[1] <= t < s[2] or s is segs[-1]); u = (t - a) / (b - a)
     bg = Image.fromarray(background(t)).convert('RGBA')
+    if XMAS: snow(bg, t)
     if kind == 'end':
         d = ImageDraw.Draw(bg)
         d.text((W // 2, 150), 'BRAIN WARP LAB', font=font('Inter Display SemiBold', 30), fill=(200, 190, 255), anchor='mm')
@@ -327,6 +344,7 @@ def say(at, txt):
     s = cv2.resize(s.astype(np.float32)[None, :], (int(len(s) * SR / sr), 1), interpolation=cv2.INTER_LINEAR)[0]
     put(voice, at, s, 1.0)
 lines = {0: 'Find the odd one out!', 1: 'Level two.', 2: 'Level three. This one is tricky.'}
+if XMAS: lines = {0: 'Christmas edition! Find the odd one out!', 1: 'Level two.', 2: 'Level three. Only sharp eyes see this one.'}
 if MODE == 'color': lines = {0: 'Find the different color!', 1: 'Level two. Harder.', 2: 'Level three. Only sharp eyes see this one.'}
 for kind, a, b, i in segs:
     if kind == 'intro':
