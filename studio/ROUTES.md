@@ -20,3 +20,7 @@ Rule: a video key may appear in only one YouTube route and one Instagram route. 
 three queue/log files (bwl_queue.json, vidiq_queue.json, UPLOADS.md) for its key.
 - 2026-11-29 19:35 Istanbul (user: "bugün biraz fazla yükleyelim"): odd-029 20:45 and mmath-010 22:15 moved from the Zapier
   queue to Metricool 6995923 (YouTube + Instagram). Both checked: on no other route before.
+- 2026-11-29 19:36 Istanbul (user: "şimdi at, uzun videoları da yükle"): levels-xmas-40 long video → Metricool 6995923 YouTube
+  11-29 20:00 (id 446574831; removed from the Zapier one-off task); xodd-006 → Metricool 6995923 YouTube + Instagram 20:10
+  (id 446574896; removed from the Zapier queue). Zapier one-off task at 17:14 UTC now uploads Ep.5 (public 12-08 20:00)
+  and Ep.6 (public 12-11 20:00) instead — episode order kept after Ep.3 (12-01) and Ep.4 (12-04).
