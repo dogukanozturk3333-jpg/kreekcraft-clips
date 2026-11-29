@@ -1,0 +1,20 @@
+# Upload routes for Brain Warp Lab (keep every video on exactly ONE route per platform)
+Checked 2026-11-29 15:30 UTC: no video sits on two YouTube routes or two Instagram routes; the channel has 29 uploads,
+no duplicate titles.
+
+YouTube
+- Zapier (connection 02b64918, 5 uploads/24 h): studio/bwl_queue.json 'todo' items, daily task 17:25 UTC,
+  slots 12:00 / 17:00 / 22:00 Istanbul. Items marked "scheduled via Metricool" are skipped.
+- Metricool brand 6995923 (Brain Warp Lab YouTube + Instagram): Nov 29–30 + Dec 1–17 at 15:00 Istanbul, long 50-level video.
+- vidIQ (3 YouTube uploads/day): studio/vidiq_queue.json (micro odd-one-out modd/xmodd only), daily task 08:35 UTC,
+  slots 10:00 / 19:00 Istanbul, same post also goes to Instagram.
+- Metricool brand 8337181 (YouTube): Ep.3 Dec 1 20:00, Ep.4 Dec 4 20:00.
+- Old Metricool #2 brand 8317957: last post was Nov 29 (diff Short, live) — nothing more scheduled there.
+
+Instagram
+- Metricool 8337181: odd-026, math-021, odd-027, math-022, txt-013, odd-028 (Dec 1–3), xodd-001, xmath-001, xodd-002, xmath-002 (Dec 4–7).
+- Metricool 6995923: the micro math / Christmas posts listed in UPLOADS.md (not the ones above).
+- vidIQ: modd/xmodd micro odd-one-out.
+
+Rule: a video key may appear in only one YouTube route and one Instagram route. Before adding a video anywhere, search all
+three queue/log files (bwl_queue.json, vidiq_queue.json, UPLOADS.md) for its key.
