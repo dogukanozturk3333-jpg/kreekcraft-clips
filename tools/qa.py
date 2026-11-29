@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Pre-upload quality gate for every video (run it, then LOOK at the contact sheet before scheduling).
-  python3 -I tools/qa.py VIDEO.mp4 [--kind short|long|ambient] [--sheet OUT.jpg]
+  python3 -I tools/qa.py VIDEO.mp4 [--kind short|micro|long|ambient] [--sheet OUT.jpg]
 Checks: container/codec, resolution and orientation, duration window, frame rate, loudness (integrated LUFS)
 and true peak, silence gaps, black frames, frozen video, then writes a 12-frame contact sheet.
 Exit code 0 = PASS, 1 = FAIL (reasons printed)."""
@@ -20,6 +20,7 @@ if not vs: fails.append('no video stream')
 if not au: fails.append('no audio stream')
 w, h = (vs[0]['width'], vs[0]['height']) if vs else (0, 0)
 rules = {'short': dict(size=(1080, 1920), dur=(8, 60), lufs=(-17, -12)),
+         'micro': dict(size=(1080, 1920), dur=(5, 12), lufs=(-17, -12)),   # 6-8 s loop puzzles
          'long': dict(size=(1920, 1080), dur=(60, 899), lufs=(-18, -12)),       # < 15 min unless the channel allows more
          'ambient': dict(size=(1920, 1080), dur=(600, 4 * 3600), lufs=(-24, -16))}[kind]
 if (w, h) != rules['size']: fails.append(f'size {w}x{h}, expected {rules["size"][0]}x{rules["size"][1]}')

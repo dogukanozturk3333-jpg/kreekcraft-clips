@@ -10,7 +10,9 @@ from PIL import Image, ImageDraw
 
 SEED, OUT = int(sys.argv[1]), sys.argv[2]
 LOOP = '--loop' in sys.argv
-XMAS = '--xmas' in sys.argv   # Christmas edition: festive emojis + falling snow   # fast cut: the puzzle is on screen from frame 1, 6 s timer, no end card
+XMAS = '--xmas' in sys.argv
+MICRO = '--micro' in sys.argv   # 7 s micro puzzle: no reveal, the answer goes to the comments (loops naturally)
+LOOP = LOOP or MICRO   # Christmas edition: festive emojis + falling snow   # fast cut: the puzzle is on screen from frame 1, 6 s timer, no end card
 rnd = random.Random(SEED * 31 + 7)
 POOL = ['🍎', '🍌', '🍇', '🍩', '🍕', '🐱', '🐶', '⭐', '⚽', '🎁', '🍔', '🍓', '🦊', '🌵', '🍉', '🧁', '🐸', '🚗', '🎈', '🍪']
 NAMES = {'🍎': 'apple', '🍌': 'banana', '🍇': 'grapes', '🍩': 'donut', '🍕': 'pizza', '🐱': 'cat', '🐶': 'dog', '⭐': 'star',
@@ -37,6 +39,9 @@ t_rows = [INTRO + 0.15 + i * 0.75 for i in range(4)]
 if LOOP:
     INTRO, SHOW, THINK, SOLVE, END = 0.0, 1.2, 6.0, 6.0, 0.0
     t_rows = [0.0, 0.1, 0.2, 0.3]
+if MICRO:
+    INTRO, SHOW, THINK, SOLVE, END = 0.0, 0.0, 7.0, 0.0, 0.0
+    t_rows = [-1.0] * 4                     # everything on screen from the very first frame
 t_think = INTRO + SHOW; t_solve = t_think + THINK; t_end = t_solve + SOLVE; T = t_end + END
 VAL_T = [t_solve + 0.4 + i * 1.0 for i in range(3)]; FINAL_T = t_solve + 3.6
 
@@ -80,7 +85,10 @@ def frame(t):
     if t_think <= t < t_solve:
         u = (t - t_think) / THINK; left = math.ceil(t_solve - t)
         timer(d, 1 - u, left, AMBER if left > 3 else RED, t)
-        if t - t_think < 2.5:
+        if MICRO:
+            d.text((W // 2, 1650), 'COMMENT YOUR ANSWER', font=font('Inter Black', 58), fill=(255, 230, 90), anchor='mm')
+            d.text((W // 2, 1725), 'watch the order of operations', font=font('Inter Display SemiBold', 40), fill=(220, 210, 255), anchor='mm')
+        elif t - t_think < 2.5:
             d.text((W // 2, 1640), 'pause & comment your answer', font=font('Inter Display SemiBold', 40), fill=(220, 210, 255), anchor='mm')
     if t >= t_solve:                                         # solution panel slides over the bottom
         u = t - t_solve
@@ -109,17 +117,18 @@ def frame(t):
 au = Audio(T)
 au.music_bed(T if LOOP else t_end, intense_from=t_think + THINK - 3)
 au.sfx_at(0, whoosh(0.5, 0.3))
-if LOOP: au.say(0.05, 'Christmas emoji math! Solve the last line in six seconds!' if XMAS else 'Solve the last line in six seconds!', speed=1.15)
+if MICRO: au.say(0.05, 'Can you solve the last line? Comment your answer!', speed=1.15)
+elif LOOP: au.say(0.05, 'Christmas emoji math! Solve the last line in six seconds!' if XMAS else 'Solve the last line in six seconds!', speed=1.15)
 else: au.say(0.15, 'Can you solve this? Watch the last line.')
 for tt in t_rows: au.sfx_at(tt, pop(0.18))
 if not LOOP: au.say(t_think + 0.1, 'You have eight seconds. Comment your answer!', speed=1.15)
 for s_ in range(1, int(THINK)):
     au.sfx_at(t_think + s_, heartbeat(0.55) if THINK - s_ <= 3 else tick())
-au.sfx_at(t_solve, whoosh(0.4, 0.3))
-au.say(t_solve + 0.3, f'The {NAMES[A]} is {a}, the {NAMES[B]} is {b}, and the {NAMES[C]} is {c}.', speed=1.15)
-for vt in VAL_T: au.sfx_at(vt, pop(0.2))
-au.sfx_at(FINAL_T, chime())
-au.say(FINAL_T + 0.2, f"{mult_first} The answer is {ans}.", speed=1.1)
+if not MICRO: au.sfx_at(t_solve, whoosh(0.4, 0.3))
+if not MICRO: au.say(t_solve + 0.3, f'The {NAMES[A]} is {a}, the {NAMES[B]} is {b}, and the {NAMES[C]} is {c}.', speed=1.15)
+for vt in ([] if MICRO else VAL_T): au.sfx_at(vt, pop(0.2))
+if not MICRO: au.sfx_at(FINAL_T, chime())
+if not MICRO: au.say(FINAL_T + 0.2, f"{mult_first} The answer is {ans}.", speed=1.1)
 if not LOOP: au.say(t_end + 0.1, 'Did you get it right?')
 encode(frame, T, au, OUT)
 print('emojimath', OUT, round(T, 1), 's', A, a, B, b, C, c, 'final', ''.join(final), '=', ans)
