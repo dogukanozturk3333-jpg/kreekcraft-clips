@@ -6,7 +6,8 @@
   "Mark each item done with its video id + publishAt, log it in tools/uploaded.tsv, commit and push.",
   "Titles stay under 100 characters; default_audio_language 'en'; madeForKids false; category 24.",
   "Christmas pack (xodd/xmath) is interleaved: from Dec 2 one Christmas Short per day.",
-  "Micro puzzles (mmath/xmmath, 7 s, answer not shown) sit in the middle slot of every day; answers in channel2/micro/ANSWERS.md."
+  "Micro puzzles (mmath/xmmath, 7 s, answer not shown) sit in the middle slot of every day; answers in channel2/micro/ANSWERS.md.",
+  "Items marked 'scheduled via Metricool' are handled there: the Zapier task must skip them (only 'todo' items)."
  ],
  "items": [
   {
@@ -94,7 +95,7 @@
     "quiz"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (11-30 16:00 Istanbul)"
   },
   {
    "key": "txt-013",
@@ -146,7 +147,7 @@
     "quiz"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-02 15:00 Istanbul)"
   },
   {
    "key": "odd-027",
@@ -163,7 +164,7 @@
     "brain test"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (11-30 23:30 Istanbul)"
   },
   {
    "key": "math-022",
@@ -199,7 +200,7 @@
     "christmas puzzle"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-01 15:00 Istanbul)"
   },
   {
    "key": "xmath-001",
@@ -216,7 +217,7 @@
     "christmas games"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (11-30 18:30 Istanbul)"
   },
   {
    "key": "ebbinghaus-02",
@@ -251,7 +252,7 @@
     "quiz"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-04 15:00 Istanbul)"
   },
   {
    "key": "col-013",
@@ -285,7 +286,7 @@
     "eye test"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-03 15:00 Istanbul)"
   },
   {
    "key": "mmath-005",
@@ -303,7 +304,7 @@
     "quiz"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-06 15:00 Istanbul)"
   },
   {
    "key": "odd-028",
@@ -355,7 +356,7 @@
     "quiz"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-08 15:00 Istanbul)"
   },
   {
    "key": "xmath-002",
@@ -372,7 +373,7 @@
     "christmas games"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-05 15:00 Istanbul)"
   },
   {
    "key": "txt-014",
@@ -408,7 +409,7 @@
     "christmas puzzle"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-10 15:00 Istanbul)"
   },
   {
    "key": "odd-029",
@@ -442,7 +443,7 @@
     "eye test"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-07 15:00 Istanbul)"
   },
   {
    "key": "mmath-007",
@@ -460,7 +461,7 @@
     "quiz"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-11 15:00 Istanbul)"
   },
   {
    "key": "math-024",
@@ -512,7 +513,7 @@
     "quiz"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-13 15:00 Istanbul)"
   },
   {
    "key": "xmath-003",
@@ -529,7 +530,7 @@
     "christmas games"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-09 15:00 Istanbul)"
   },
   {
    "key": "odd-030",
@@ -564,7 +565,7 @@
     "quiz"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-16 15:00 Istanbul)"
   },
   {
    "key": "math-025",
@@ -598,7 +599,7 @@
     "eye test"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-12 15:00 Istanbul)"
   },
   {
    "key": "xmmath-003",
@@ -617,7 +618,7 @@
     "christmas puzzle"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-15 15:00 Istanbul)"
   },
   {
    "key": "txt-015",
@@ -686,7 +687,7 @@
     "christmas games"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-14 15:00 Istanbul)"
   },
   {
    "key": "math-026",
@@ -755,7 +756,7 @@
     "eye test"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 6995923 (12-17 15:00 Istanbul)"
   },
   {
    "key": "mmath-012",

@@ -159,3 +159,6 @@ levels-odd-50 long video 16:00 (id 446367200), mmath-001 Short 17:30 (446367288)
 odd-026 23:30 (446367435). These are marked done in studio/bwl_queue.json so the Zapier task skips them.
 Zapier tonight: levels-xmas-40 (publish 11-30 20:00 Istanbul) at 17:14 UTC + 3 Shorts at 17:25 UTC.
 The Metricool connector now points at this account; brand 8337181 (Instagram + Ep.3/Ep.4) keeps its own schedule.
+- User: "hakları YouTube'a kullan". Metricool 6995923 → Brain Warp Lab YouTube only: Nov 30 16:00 mmath-002, 18:30 xmath-001,
+  23:30 odd-027; Dec 1–17 one Short a day at 15:00 Istanbul (micro + Christmas). December count on 6995923: 17/20.
+  Daily mix from Dec 1: Zapier 12:00 / 17:00 / 22:00 + Metricool 15:00 = 4 Shorts a day, plus long videos.
