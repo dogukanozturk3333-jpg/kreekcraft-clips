@@ -162,3 +162,7 @@ The Metricool connector now points at this account; brand 8337181 (Instagram + E
 - User: "hakları YouTube'a kullan". Metricool 6995923 → Brain Warp Lab YouTube only: Nov 30 16:00 mmath-002, 18:30 xmath-001,
   23:30 odd-027; Dec 1–17 one Short a day at 15:00 Istanbul (micro + Christmas). December count on 6995923: 17/20.
   Daily mix from Dec 1: Zapier 12:00 / 17:00 / 22:00 + Metricool 15:00 = 4 Shorts a day, plus long videos.
+- 2026-11-29 15:52 Istanbul: user connected Instagram @brainwarplab to Metricool 6995923 too. Instagram added (REEL) to 17 of
+  the YouTube posts there: mmath-001 (11-29 17:30), mmath-002 (11-30 16:00) and every Dec 1–17 15:00 post except xodd-002 and
+  xmath-002 (already on the old brand 8337181's Instagram schedule). Skipped on Instagram on purpose: odd-026, xodd-001,
+  odd-027, xmath-001 (also already on the old brand), and the long 16:9 video.
