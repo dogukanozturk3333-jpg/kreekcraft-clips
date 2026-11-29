@@ -1,0 +1,234 @@
+{
+ "channel": "Peekabox Quiz (new channel, @peekaboxquiz) — NOT Brain Warp Lab",
+ "rules": [
+  "This queue belongs ONLY to Peekabox Quiz. Never upload these to Brain Warp Lab and never put Brain Warp Lab videos here.",
+  "Upload route and connection ids are filled in once the user has connected the new channel (Zapier / Metricool).",
+  "YouTube allows a new channel only a handful of uploads per 24 h: at most 3 Shorts a day + the occasional long video.",
+  "Verify the connection with channels?mine=true before every run; the channel must be Peekabox Quiz."
+ ],
+ "long_videos": [
+  {
+   "key": "gift-long-01",
+   "status": "rendering",
+   "title": "Choose Your Gift 🎁 Red, Green or Gold? | Christmas Edition | 30 Rounds"
+  }
+ ],
+ "items": [
+  {
+   "key": "gift-001",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/74665f7/quiz/gift/gift-001.mp4",
+   "title": "Choose Your Gift 🎁 Christmas Edition #shorts #chooseyourgift #christmas",
+   "description": "Choose your gift: 1, 2, 3 or 4? 🎁 Comment what you got! Legendary, rare, common… or oops? 😅\nNew Christmas gift challenge every day.\n\n#shorts #chooseyourgift #christmas #giftbox",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz",
+    "choose one"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "gift-002",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/74665f7/quiz/gift/gift-002.mp4",
+   "title": "Pick One Box 🎁 What Did You Get? #shorts #chooseyourgift #giftbox",
+   "description": "Choose your gift: 1, 2, 3 or 4? 🎁 Comment what you got! Legendary, rare, common… or oops? 😅\nNew Christmas gift challenge every day.\n\n#shorts #chooseyourgift #christmas #giftbox",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz",
+    "choose one"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "gift-003",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/74665f7/quiz/gift/gift-003.mp4",
+   "title": "Choose Your Christmas Present 🎄 1, 2, 3 or 4? #shorts #chooseyourgift",
+   "description": "Choose your gift: 1, 2, 3 or 4? 🎁 Comment what you got! Legendary, rare, common… or oops? 😅\nNew Christmas gift challenge every day.\n\n#shorts #chooseyourgift #christmas #giftbox",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz",
+    "choose one"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "gift-004",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/74665f7/quiz/gift/gift-004.mp4",
+   "title": "Which Gift Is Yours? 🎁 Legendary or Oops? #shorts #chooseyourgift #christmas",
+   "description": "Choose your gift: 1, 2, 3 or 4? 🎁 Comment what you got! Legendary, rare, common… or oops? 😅\nNew Christmas gift challenge every day.\n\n#shorts #chooseyourgift #christmas #giftbox",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz",
+    "choose one"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "gift-005",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/74665f7/quiz/gift/gift-005.mp4",
+   "title": "Choose Your Gift 🎁 Christmas Edition #shorts #chooseyourgift #christmas",
+   "description": "Choose your gift: 1, 2, 3 or 4? 🎁 Comment what you got! Legendary, rare, common… or oops? 😅\nNew Christmas gift challenge every day.\n\n#shorts #chooseyourgift #christmas #giftbox",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz",
+    "choose one"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "gift-006",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/74665f7/quiz/gift/gift-006.mp4",
+   "title": "Pick One Box 🎁 What Did You Get? #shorts #chooseyourgift #giftbox",
+   "description": "Choose your gift: 1, 2, 3 or 4? 🎁 Comment what you got! Legendary, rare, common… or oops? 😅\nNew Christmas gift challenge every day.\n\n#shorts #chooseyourgift #christmas #giftbox",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz",
+    "choose one"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "gift-007",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/74665f7/quiz/gift/gift-007.mp4",
+   "title": "Choose Your Christmas Present 🎄 1, 2, 3 or 4? #shorts #chooseyourgift",
+   "description": "Choose your gift: 1, 2, 3 or 4? 🎁 Comment what you got! Legendary, rare, common… or oops? 😅\nNew Christmas gift challenge every day.\n\n#shorts #chooseyourgift #christmas #giftbox",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz",
+    "choose one"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "gift-008",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/74665f7/quiz/gift/gift-008.mp4",
+   "title": "Which Gift Is Yours? 🎁 Legendary or Oops? #shorts #chooseyourgift #christmas",
+   "description": "Choose your gift: 1, 2, 3 or 4? 🎁 Comment what you got! Legendary, rare, common… or oops? 😅\nNew Christmas gift challenge every day.\n\n#shorts #chooseyourgift #christmas #giftbox",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz",
+    "choose one"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "gift-009",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/74665f7/quiz/gift/gift-009.mp4",
+   "title": "Choose Your Gift 🎁 Christmas Edition #shorts #chooseyourgift #christmas",
+   "description": "Choose your gift: 1, 2, 3 or 4? 🎁 Comment what you got! Legendary, rare, common… or oops? 😅\nNew Christmas gift challenge every day.\n\n#shorts #chooseyourgift #christmas #giftbox",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz",
+    "choose one"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "gift-010",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/74665f7/quiz/gift/gift-010.mp4",
+   "title": "Pick One Box 🎁 What Did You Get? #shorts #chooseyourgift #giftbox",
+   "description": "Choose your gift: 1, 2, 3 or 4? 🎁 Comment what you got! Legendary, rare, common… or oops? 😅\nNew Christmas gift challenge every day.\n\n#shorts #chooseyourgift #christmas #giftbox",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz",
+    "choose one"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "gift-011",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/74665f7/quiz/gift/gift-011.mp4",
+   "title": "Choose Your Christmas Present 🎄 1, 2, 3 or 4? #shorts #chooseyourgift",
+   "description": "Choose your gift: 1, 2, 3 or 4? 🎁 Comment what you got! Legendary, rare, common… or oops? 😅\nNew Christmas gift challenge every day.\n\n#shorts #chooseyourgift #christmas #giftbox",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz",
+    "choose one"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "gift-012",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/74665f7/quiz/gift/gift-012.mp4",
+   "title": "Which Gift Is Yours? 🎁 Legendary or Oops? #shorts #chooseyourgift #christmas",
+   "description": "Choose your gift: 1, 2, 3 or 4? 🎁 Comment what you got! Legendary, rare, common… or oops? 😅\nNew Christmas gift challenge every day.\n\n#shorts #chooseyourgift #christmas #giftbox",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz",
+    "choose one"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  }
+ ]
+}
