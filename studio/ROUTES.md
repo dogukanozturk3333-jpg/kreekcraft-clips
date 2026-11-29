@@ -25,3 +25,13 @@ three queue/log files (bwl_queue.json, vidiq_queue.json, UPLOADS.md) for its key
   (id 446574896; removed from the Zapier queue). Zapier one-off task at 17:14 UTC now uploads Ep.5 (public 12-08 20:00)
   and Ep.6 (public 12-11 20:00) instead — episode order kept after Ep.3 (12-01) and Ep.4 (12-04).
 - 2026-11-29 19:48 Istanbul: levels-odd-50-p2 (new render, QA PASS) → Metricool 6995923 YouTube 11-29 21:30 (id 446585823).
+
+## 2026-11-29 20:25 Istanbul — YouTube channel upload limit hit
+YouTube refused uploads with "The user has exceeded the number of videos they may upload": the channel allows only about
+8–10 uploads per rolling 24 h across ALL routes. Failed on YouTube: mmath-001 (17:30), xodd-001 (19:30), levels-xmas-40 (20:00).
+Fixes: levels-xmas-40 → Metricool 6995923 12-02 20:00; xodd-001 → 12-06 21:30; levels-odd-50-p2 → 12-03 20:00;
+odd-026 → 12-05 21:30 (all YouTube only). odd-029 (20:45) and mmath-010 (22:15) kept on Instagram only tonight; their YouTube
+part plus mmath-001 went back to the top of the Zapier queue. Ep.5 (on_muncNw6Y, 12-08) and Ep.6 (oFbw3FyMans, 12-11) uploaded
+via Zapier; new distinct thumbnails applied.
+NEW DAILY BUDGET (max ~6 YouTube uploads/day): Zapier 2 + vidIQ 2 + Metricool 1 (+ a long video on some days).
+Every task first counts the channel's uploads in the last 24 h and skips if there are already 7.
