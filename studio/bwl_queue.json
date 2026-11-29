@@ -5,7 +5,8 @@
   "Daily run after the Zapier window frees (~17:15 UTC): check the channel's latest uploads first so nothing is uploaded twice; upload the next 3 'todo' items (one attempt each) as private, then set status.publishAt into the next free daily slots 09:00, 14:00, 19:00 UTC (raw PUT videos?part=status). Never retry a failed upload in the same run; on 429/throttled stop and report.",
   "Mark each item done with its video id + publishAt, log it in tools/uploaded.tsv, commit and push.",
   "Titles stay under 100 characters; default_audio_language 'en'; madeForKids false; category 24.",
-  "Christmas pack (xodd/xmath) is interleaved: from Dec 2 one Christmas Short per day."
+  "Christmas pack (xodd/xmath) is interleaved: from Dec 2 one Christmas Short per day.",
+  "Micro puzzles (mmath/xmmath, 7 s, answer not shown) sit in the middle slot of every day; answers in channel2/micro/ANSWERS.md."
  ],
  "items": [
   {
@@ -21,6 +22,24 @@
     "order of operations",
     "math riddle",
     "iq test"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "mmath-001",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/mmath-001.mp4",
+   "title": "Can You Solve It? 🧠 #shorts #emojimath #puzzle #maths",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #quiz",
+   "tags": [
+    "emoji math",
+    "math puzzle",
+    "emoji puzzle",
+    "brain teaser",
+    "order of operations",
+    "math riddle",
+    "iq test",
+    "quiz"
    ],
    "category_id": "24",
    "status": "todo"
@@ -60,6 +79,24 @@
    "status": "todo"
   },
   {
+   "key": "mmath-002",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/mmath-002.mp4",
+   "title": "Comment Your Answer 👇 #shorts #emojimath #quiz #maths",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #quiz",
+   "tags": [
+    "emoji math",
+    "math puzzle",
+    "emoji puzzle",
+    "brain teaser",
+    "order of operations",
+    "math riddle",
+    "iq test",
+    "quiz"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
    "key": "txt-013",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/text/txt-013.mp4",
    "title": "Find the Odd Letter in 4 Seconds 🔍 #shorts",
@@ -89,6 +126,24 @@
     "brain teaser",
     "christmas games",
     "eye test"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "mmath-003",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/mmath-003.mp4",
+   "title": "Solve the Last Line 🤔 #shorts #emojimath #riddle #maths",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #quiz",
+   "tags": [
+    "emoji math",
+    "math puzzle",
+    "emoji puzzle",
+    "brain teaser",
+    "order of operations",
+    "math riddle",
+    "iq test",
+    "quiz"
    ],
    "category_id": "24",
    "status": "todo"
@@ -128,6 +183,25 @@
    "status": "todo"
   },
   {
+   "key": "xmmath-001",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/xmmath-001.mp4",
+   "title": "Christmas Emoji Math 🎄 Comment Your Answer #shorts #emojimath #christmas",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #christmas",
+   "tags": [
+    "emoji math",
+    "math puzzle",
+    "emoji puzzle",
+    "brain teaser",
+    "order of operations",
+    "math riddle",
+    "iq test",
+    "quiz",
+    "christmas puzzle"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
    "key": "xmath-001",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13d218b/channel2/xmas/xmath-001.mp4",
    "title": "Christmas Emoji Math 🎄 Solve the Last Line #shorts",
@@ -157,6 +231,24 @@
     "brain trick",
     "eye test",
     "perception"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "mmath-004",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/mmath-004.mp4",
+   "title": "What's the Answer? 🧠 #shorts #emojimath #iqtest #puzzle",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #quiz",
+   "tags": [
+    "emoji math",
+    "math puzzle",
+    "emoji puzzle",
+    "brain teaser",
+    "order of operations",
+    "math riddle",
+    "iq test",
+    "quiz"
    ],
    "category_id": "24",
    "status": "todo"
@@ -196,6 +288,24 @@
    "status": "todo"
   },
   {
+   "key": "mmath-005",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/mmath-005.mp4",
+   "title": "Can You Solve It? 🧠 #shorts #emojimath #puzzle #maths",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #quiz",
+   "tags": [
+    "emoji math",
+    "math puzzle",
+    "emoji puzzle",
+    "brain teaser",
+    "order of operations",
+    "math riddle",
+    "iq test",
+    "quiz"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
    "key": "odd-028",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-028.mp4",
    "title": "Only Sharp Eyes Find All 3 👀 #shorts",
@@ -225,6 +335,24 @@
     "order of operations",
     "math riddle",
     "iq test"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "mmath-006",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/mmath-006.mp4",
+   "title": "Comment Your Answer 👇 #shorts #emojimath #quiz #maths",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #quiz",
+   "tags": [
+    "emoji math",
+    "math puzzle",
+    "emoji puzzle",
+    "brain teaser",
+    "order of operations",
+    "math riddle",
+    "iq test",
+    "quiz"
    ],
    "category_id": "24",
    "status": "todo"
@@ -264,6 +392,25 @@
    "status": "todo"
   },
   {
+   "key": "xmmath-002",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/xmmath-002.mp4",
+   "title": "Can You Solve It? 🎅 #shorts #christmas #emojimath #puzzle",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #christmas",
+   "tags": [
+    "emoji math",
+    "math puzzle",
+    "emoji puzzle",
+    "brain teaser",
+    "order of operations",
+    "math riddle",
+    "iq test",
+    "quiz",
+    "christmas puzzle"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
    "key": "odd-029",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-029.mp4",
    "title": "Spot the Odd Emoji Before Time Runs Out ⏰ #shorts",
@@ -293,6 +440,24 @@
     "brain teaser",
     "christmas games",
     "eye test"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "mmath-007",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/mmath-007.mp4",
+   "title": "Solve the Last Line 🤔 #shorts #emojimath #riddle #maths",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #quiz",
+   "tags": [
+    "emoji math",
+    "math puzzle",
+    "emoji puzzle",
+    "brain teaser",
+    "order of operations",
+    "math riddle",
+    "iq test",
+    "quiz"
    ],
    "category_id": "24",
    "status": "todo"
@@ -332,6 +497,24 @@
    "status": "todo"
   },
   {
+   "key": "mmath-008",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/mmath-008.mp4",
+   "title": "What's the Answer? 🧠 #shorts #emojimath #iqtest #puzzle",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #quiz",
+   "tags": [
+    "emoji math",
+    "math puzzle",
+    "emoji puzzle",
+    "brain teaser",
+    "order of operations",
+    "math riddle",
+    "iq test",
+    "quiz"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
    "key": "xmath-003",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13d218b/channel2/xmas/xmath-003.mp4",
    "title": "Christmas Math Puzzle 🎄 Watch the Last Line #shorts",
@@ -361,6 +544,24 @@
     "puzzle",
     "eye test",
     "brain test"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "mmath-009",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/mmath-009.mp4",
+   "title": "Can You Solve It? 🧠 #shorts #emojimath #puzzle #maths",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #quiz",
+   "tags": [
+    "emoji math",
+    "math puzzle",
+    "emoji puzzle",
+    "brain teaser",
+    "order of operations",
+    "math riddle",
+    "iq test",
+    "quiz"
    ],
    "category_id": "24",
    "status": "todo"
@@ -400,6 +601,25 @@
    "status": "todo"
   },
   {
+   "key": "xmmath-003",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/xmmath-003.mp4",
+   "title": "Christmas Emoji Math 🎄 Comment Your Answer #shorts #emojimath #christmas",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #christmas",
+   "tags": [
+    "emoji math",
+    "math puzzle",
+    "emoji puzzle",
+    "brain teaser",
+    "order of operations",
+    "math riddle",
+    "iq test",
+    "quiz",
+    "christmas puzzle"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
    "key": "txt-015",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/text/txt-015.mp4",
    "title": "Only Sharp Eyes See It 🔍 Find the Odd One Out #shorts",
@@ -429,6 +649,24 @@
     "puzzle",
     "eye test",
     "brain test"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "mmath-010",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/mmath-010.mp4",
+   "title": "Comment Your Answer 👇 #shorts #emojimath #quiz #maths",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #quiz",
+   "tags": [
+    "emoji math",
+    "math puzzle",
+    "emoji puzzle",
+    "brain teaser",
+    "order of operations",
+    "math riddle",
+    "iq test",
+    "quiz"
    ],
    "category_id": "24",
    "status": "todo"
@@ -468,6 +706,24 @@
    "status": "todo"
   },
   {
+   "key": "mmath-011",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/mmath-011.mp4",
+   "title": "Solve the Last Line 🤔 #shorts #emojimath #riddle #maths",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #quiz",
+   "tags": [
+    "emoji math",
+    "math puzzle",
+    "emoji puzzle",
+    "brain teaser",
+    "order of operations",
+    "math riddle",
+    "iq test",
+    "quiz"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
    "key": "col-015",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/color/col-015.mp4",
    "title": "Can You See the Different Color? 👁️ #shorts",
@@ -502,6 +758,24 @@
    "status": "todo"
   },
   {
+   "key": "mmath-012",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/mmath-012.mp4",
+   "title": "What's the Answer? 🧠 #shorts #emojimath #iqtest #puzzle",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #quiz",
+   "tags": [
+    "emoji math",
+    "math puzzle",
+    "emoji puzzle",
+    "brain teaser",
+    "order of operations",
+    "math riddle",
+    "iq test",
+    "quiz"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
    "key": "odd-032",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-032.mp4",
    "title": "Can You Beat Level 3? 😈 Find the Odd Emoji #shorts",
@@ -531,6 +805,25 @@
     "order of operations",
     "math riddle",
     "iq test"
+   ],
+   "category_id": "24",
+   "status": "todo"
+  },
+  {
+   "key": "xmmath-004",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/xmmath-004.mp4",
+   "title": "Can You Solve It? 🎅 #shorts #christmas #emojimath #puzzle",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #christmas",
+   "tags": [
+    "emoji math",
+    "math puzzle",
+    "emoji puzzle",
+    "brain teaser",
+    "order of operations",
+    "math riddle",
+    "iq test",
+    "quiz",
+    "christmas puzzle"
    ],
    "category_id": "24",
    "status": "todo"
