@@ -51,7 +51,7 @@ def episode(n, out):
         bg.alpha_composite(s, (x + 10, y + 16)); bg.alpha_composite(c, (x, y))
     d = ImageDraw.Draw(bg)
     outlined(d, (40, 70), f'EPISODE {n}', font('Inter Black', 46), ACCENT, 8, 'lm')
-    outlined(d, (40, 185), '30 BRAIN', font('Inter Black', 150), (255, 255, 255), 12, 'lm')
+    outlined(d, (40, 185), f'{31 if n >= 5 else 30} BRAIN', font('Inter Black', 150), (255, 255, 255), 12, 'lm')
     outlined(d, (40, 335), 'PUZZLES', font('Inter Black', 150), YEL, 12, 'lm')
     d.rounded_rectangle([40, 440, 600, 530], 45, fill=RED)
     d.text((320, 486), 'CAN YOU SCORE 74?', font=font('Inter Black', 50), fill=(255, 255, 255), anchor='mm')
