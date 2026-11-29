@@ -90,11 +90,21 @@ def color_label(d, i):
     name, body, _ = COLORS[i]
     d.text((XS[i], BY + 255), name, font=font('Inter Black', 54), fill=tuple(min(255, c + 60) for c in body), anchor='mm')
 
+_GLOW = {}
+def glow(col, R):
+    # small pre-blurred glow, cached per colour and radius (a full-frame blur every frame made renders crawl)
+    if R < 6: return None
+    key = (col, R)
+    if key not in _GLOW:
+        sz = 2 * R + 120; g = Image.new('RGBA', (sz, sz), (0, 0, 0, 0))
+        ImageDraw.Draw(g).ellipse([60, 60, 60 + 2 * R, 60 + 2 * R], fill=col + (90,))
+        _GLOW[key] = g.filter(ImageFilter.GaussianBlur(28))
+    return _GLOW[key]
+
 def prize(im, i, p, k):
     tier, col, em, label = p; bx = XS[i]; d = ImageDraw.Draw(im)
-    gl = Image.new('RGBA', (W, H), (0, 0, 0, 0)); R = 170 * min(1, k)
-    ImageDraw.Draw(gl).ellipse([bx - R, BY - R - 20, bx + R, BY + R - 20], fill=col + (90,))
-    im.alpha_composite(gl.filter(ImageFilter.GaussianBlur(28)))
+    gl = glow(col, int(170 * min(1, k)) // 6 * 6)
+    if gl is not None: im.alpha_composite(gl, (int(bx - gl.width / 2), int(BY - 20 - gl.height / 2)))
     g = emoji(em, max(4, int(185 * k))); im.alpha_composite(g, (int(bx - g.width / 2), int(BY - 40 - g.height / 2))); d = ImageDraw.Draw(im)
     f = font('Inter Black', 34); tw = d.textlength(tier, font=f)
     d.rounded_rectangle([bx - tw / 2 - 22, BY + 85, bx + tw / 2 + 22, BY + 135], 25, fill=col)
@@ -140,7 +150,7 @@ def frame(t):
         else:
             sh = 1.5 * math.sin(t * 6 + i) if kind == 'pick' else 0
             if kind == 'open' and i == x[1] + 1 and b - t < 0.4: sh = 6 * math.sin(t * 60)
-            bb = box_img(i, shake=sh) if sh else BOXES[i]
+            bb = BOXES[i].rotate(sh, resample=Image.BICUBIC) if sh else BOXES[i]
         im.alpha_composite(bb, (int(XS[i] - bb.width / 2), int(BY - bb.height / 2 - 40))); d = ImageDraw.Draw(im)
         color_label(d, i)
     if kind == 'pick':
