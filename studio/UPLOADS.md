@@ -152,3 +152,10 @@ New stock (QA PASS): odd-016..025, math-013..020, munker-02, Ep.5, Ep.6. Zeipan 
 - 2026-11-28 23:00 Istanbul: Christmas pack (channel2/xmas/xodd-001..008, xmath-001..008, QA PASS, answers checked).
   YouTube: interleaved in studio/bwl_queue.json, one Christmas Short a day from Dec 2.
   Instagram: xodd-001 12-04, xmath-001 12-05, xodd-002 12-06, xmath-002 12-07 (13:00 Istanbul). December Metricool: 12/20.
+
+## 2026-11-29 — Metricool brand 6995923 ("baskentup" account, YouTube = Brain Warp Lab, no Instagram)
+User connected Brain Warp Lab YouTube to this Metricool account and asked to upload now. Scheduled (Istanbul):
+levels-odd-50 long video 16:00 (id 446367200), mmath-001 Short 17:30 (446367288), xodd-001 19:30 (446367367),
+odd-026 23:30 (446367435). These are marked done in studio/bwl_queue.json so the Zapier task skips them.
+Zapier tonight: levels-xmas-40 (publish 11-30 20:00 Istanbul) at 17:14 UTC + 3 Shorts at 17:25 UTC.
+The Metricool connector now points at this account; brand 8337181 (Instagram + Ep.3/Ep.4) keeps its own schedule.
