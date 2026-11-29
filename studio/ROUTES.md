@@ -24,3 +24,4 @@ three queue/log files (bwl_queue.json, vidiq_queue.json, UPLOADS.md) for its key
   11-29 20:00 (id 446574831; removed from the Zapier one-off task); xodd-006 → Metricool 6995923 YouTube + Instagram 20:10
   (id 446574896; removed from the Zapier queue). Zapier one-off task at 17:14 UTC now uploads Ep.5 (public 12-08 20:00)
   and Ep.6 (public 12-11 20:00) instead — episode order kept after Ep.3 (12-01) and Ep.4 (12-04).
+- 2026-11-29 19:48 Istanbul: levels-odd-50-p2 (new render, QA PASS) → Metricool 6995923 YouTube 11-29 21:30 (id 446585823).
