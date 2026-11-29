@@ -166,3 +166,6 @@ The Metricool connector now points at this account; brand 8337181 (Instagram + E
   the YouTube posts there: mmath-001 (11-29 17:30), mmath-002 (11-30 16:00) and every Dec 1–17 15:00 post except xodd-002 and
   xmath-002 (already on the old brand 8337181's Instagram schedule). Skipped on Instagram on purpose: odd-026, xodd-001,
   odd-027, xmath-001 (also already on the old brand), and the long 16:9 video.
+- 2026-11-29: vidIQ connected (Brain Warp Lab YouTube + Instagram). Micro odd-one-out via vidIQ (studio/vidiq_queue.json):
+  modd-001 11-30 10:00 (OCXWDzMJRSc), xmodd-001 11-30 19:00 (_mvqfSiduyo), modd-002 12-01 10:00 (xNOh9_L0rDM), each also as
+  an Instagram Reel at the same time. 18 more via the daily vidIQ task (3 a day, 08:35 UTC).

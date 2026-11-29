@@ -1,0 +1,355 @@
+{
+ "approved_by_user": "2026-11-29: 'Onaylıyorum tekrar yayınlama ve hatalı işlem olmamasına dikkat et' — plan: the 21 micro odd-one-out Shorts via vidIQ to Brain Warp Lab YouTube (public at publishAt) + Instagram Reel, 10:00 and 19:00 Istanbul",
+ "accounts": {
+  "youtube": "UCBTjlne2r4zjd9zkFuIPQ6g",
+  "instagram": "29841516242109010"
+ },
+ "rules": [
+  "vidIQ free plan: 3 YouTube uploads a day, reset 08:00 UTC. Each daily run handles at most 3 'todo' items, in order.",
+  "Before each item: vidiq_social_post_list (statuses scheduled/completed/draft) and skip if a post with the same title+time already exists — never publish twice.",
+  "Per item: vidiq_video_upload(url) → vidiq_social_post_draft_create (shared text/media; YOUTUBE dest: title, privacyStatus public, categoryId 24, tags, publishAt; INSTAGRAM dest: publishAt) → check the draft shows both scheduledFor values → vidiq_social_post_publish once → vidiq_social_post_status → verify the YouTube video with a raw GET (private + correct publishAt).",
+  "If a draft's YouTube scheduledFor is null, set it again with draft_update before publishing (otherwise it would go public immediately).",
+  "On any error or verification_required: stop, do not retry, tell the user.",
+  "Mark done with youtube_id + vidiq_postId, commit, push."
+ ],
+ "items": [
+  {
+   "key": "modd-001",
+   "publishAt": "2026-11-30T10:00:00+03:00",
+   "status": "done",
+   "youtube_id": "OCXWDzMJRSc",
+   "vidiq_postId": "a7206237-706e-46be-bf23-cb15ea327132"
+  },
+  {
+   "key": "xmodd-001",
+   "publishAt": "2026-11-30T19:00:00+03:00",
+   "status": "done",
+   "youtube_id": "_mvqfSiduyo",
+   "vidiq_postId": "ce24f327-ae29-414f-81ae-c503bbbb2e08"
+  },
+  {
+   "key": "modd-002",
+   "publishAt": "2026-12-01T10:00:00+03:00",
+   "status": "done",
+   "youtube_id": "xNOh9_L0rDM",
+   "vidiq_postId": "a16042f8-0f7a-44f2-963f-6c008ce840d2"
+  },
+  {
+   "key": "xmodd-002",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/xmodd-002.mp4",
+   "publishAt": "2026-12-01T19:00:00+03:00",
+   "title": "Find the Odd Christmas Emoji 🎅 #shorts #christmas #puzzle",
+   "text": "Christmas edition 🎄 Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day this December.\n\n#findtheoddoneout #christmas #emojichallenge #puzzle #shorts",
+   "tags": [
+    "christmas puzzle",
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "christmas emoji puzzle",
+    "brain teaser",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "modd-003",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/modd-003.mp4",
+   "publishAt": "2026-12-02T10:00:00+03:00",
+   "title": "Can You Find It in 6 Seconds? 👀 #shorts #findtheoddoneout #emojichallenge",
+   "text": "Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day.\n\n#findtheoddoneout #emojichallenge #puzzle #brainteaser #shorts",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "brain teaser",
+    "find the emoji",
+    "puzzle",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "xmodd-003",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/xmodd-003.mp4",
+   "publishAt": "2026-12-02T19:00:00+03:00",
+   "title": "Christmas Eye Test 🎁 #shorts #findtheoddoneout #christmas",
+   "text": "Christmas edition 🎄 Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day this December.\n\n#findtheoddoneout #christmas #emojichallenge #puzzle #shorts",
+   "tags": [
+    "christmas puzzle",
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "christmas emoji puzzle",
+    "brain teaser",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "modd-004",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/modd-004.mp4",
+   "publishAt": "2026-12-03T10:00:00+03:00",
+   "title": "Only Sharp Eyes Find It 👀 #shorts #findtheemoji #puzzle",
+   "text": "Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day.\n\n#findtheoddoneout #emojichallenge #puzzle #brainteaser #shorts",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "brain teaser",
+    "find the emoji",
+    "puzzle",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "xmodd-004",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/xmodd-004.mp4",
+   "publishAt": "2026-12-03T19:00:00+03:00",
+   "title": "Christmas Odd One Out in 6 Seconds 🎄 #shorts #emojichallenge #christmas",
+   "text": "Christmas edition 🎄 Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day this December.\n\n#findtheoddoneout #christmas #emojichallenge #puzzle #shorts",
+   "tags": [
+    "christmas puzzle",
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "christmas emoji puzzle",
+    "brain teaser",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "modd-005",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/modd-005.mp4",
+   "publishAt": "2026-12-04T10:00:00+03:00",
+   "title": "Find the Different Emoji ⏱️ #shorts #emojichallenge #brainteaser",
+   "text": "Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day.\n\n#findtheoddoneout #emojichallenge #puzzle #brainteaser #shorts",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "brain teaser",
+    "find the emoji",
+    "puzzle",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "xmodd-005",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/xmodd-005.mp4",
+   "publishAt": "2026-12-04T19:00:00+03:00",
+   "title": "Find the Odd Christmas Emoji 🎅 #shorts #christmas #puzzle",
+   "text": "Christmas edition 🎄 Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day this December.\n\n#findtheoddoneout #christmas #emojichallenge #puzzle #shorts",
+   "tags": [
+    "christmas puzzle",
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "christmas emoji puzzle",
+    "brain teaser",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "modd-006",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/modd-006.mp4",
+   "publishAt": "2026-12-05T10:00:00+03:00",
+   "title": "Find the Odd One Out in 6 Seconds 👀 #shorts #emojichallenge #puzzle",
+   "text": "Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day.\n\n#findtheoddoneout #emojichallenge #puzzle #brainteaser #shorts",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "brain teaser",
+    "find the emoji",
+    "puzzle",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "xmodd-006",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/xmodd-006.mp4",
+   "publishAt": "2026-12-05T19:00:00+03:00",
+   "title": "Christmas Eye Test 🎁 #shorts #findtheoddoneout #christmas",
+   "text": "Christmas edition 🎄 Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day this December.\n\n#findtheoddoneout #christmas #emojichallenge #puzzle #shorts",
+   "tags": [
+    "christmas puzzle",
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "christmas emoji puzzle",
+    "brain teaser",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "modd-007",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/modd-007.mp4",
+   "publishAt": "2026-12-06T10:00:00+03:00",
+   "title": "Can You Find It in 6 Seconds? 👀 #shorts #findtheoddoneout #emojichallenge",
+   "text": "Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day.\n\n#findtheoddoneout #emojichallenge #puzzle #brainteaser #shorts",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "brain teaser",
+    "find the emoji",
+    "puzzle",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "xmodd-007",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/xmodd-007.mp4",
+   "publishAt": "2026-12-06T19:00:00+03:00",
+   "title": "Christmas Odd One Out in 6 Seconds 🎄 #shorts #emojichallenge #christmas",
+   "text": "Christmas edition 🎄 Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day this December.\n\n#findtheoddoneout #christmas #emojichallenge #puzzle #shorts",
+   "tags": [
+    "christmas puzzle",
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "christmas emoji puzzle",
+    "brain teaser",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "modd-008",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/modd-008.mp4",
+   "publishAt": "2026-12-07T10:00:00+03:00",
+   "title": "Only Sharp Eyes Find It 👀 #shorts #findtheemoji #puzzle",
+   "text": "Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day.\n\n#findtheoddoneout #emojichallenge #puzzle #brainteaser #shorts",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "brain teaser",
+    "find the emoji",
+    "puzzle",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "xmodd-008",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/xmodd-008.mp4",
+   "publishAt": "2026-12-07T19:00:00+03:00",
+   "title": "Find the Odd Christmas Emoji 🎅 #shorts #christmas #puzzle",
+   "text": "Christmas edition 🎄 Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day this December.\n\n#findtheoddoneout #christmas #emojichallenge #puzzle #shorts",
+   "tags": [
+    "christmas puzzle",
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "christmas emoji puzzle",
+    "brain teaser",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "modd-009",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/modd-009.mp4",
+   "publishAt": "2026-12-08T10:00:00+03:00",
+   "title": "Find the Different Emoji ⏱️ #shorts #emojichallenge #brainteaser",
+   "text": "Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day.\n\n#findtheoddoneout #emojichallenge #puzzle #brainteaser #shorts",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "brain teaser",
+    "find the emoji",
+    "puzzle",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "modd-010",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/modd-010.mp4",
+   "publishAt": "2026-12-08T19:00:00+03:00",
+   "title": "Find the Odd One Out in 6 Seconds 👀 #shorts #emojichallenge #puzzle",
+   "text": "Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day.\n\n#findtheoddoneout #emojichallenge #puzzle #brainteaser #shorts",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "brain teaser",
+    "find the emoji",
+    "puzzle",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "modd-011",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/modd-011.mp4",
+   "publishAt": "2026-12-09T10:00:00+03:00",
+   "title": "Can You Find It in 6 Seconds? 👀 #shorts #findtheoddoneout #emojichallenge",
+   "text": "Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day.\n\n#findtheoddoneout #emojichallenge #puzzle #brainteaser #shorts",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "brain teaser",
+    "find the emoji",
+    "puzzle",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "modd-012",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/modd-012.mp4",
+   "publishAt": "2026-12-09T19:00:00+03:00",
+   "title": "Only Sharp Eyes Find It 👀 #shorts #findtheemoji #puzzle",
+   "text": "Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day.\n\n#findtheoddoneout #emojichallenge #puzzle #brainteaser #shorts",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "brain teaser",
+    "find the emoji",
+    "puzzle",
+    "eye test"
+   ],
+   "status": "todo"
+  },
+  {
+   "key": "modd-013",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/acfbeeb/channel2/micro/modd-013.mp4",
+   "publishAt": "2026-12-10T10:00:00+03:00",
+   "title": "Find the Different Emoji ⏱️ #shorts #emojichallenge #brainteaser",
+   "text": "Find the odd one out in 6 seconds 👀 Comment the row number 👇\n\nFollow @brainwarplab for a new brain puzzle every day.\n\n#findtheoddoneout #emojichallenge #puzzle #brainteaser #shorts",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "brain teaser",
+    "find the emoji",
+    "puzzle",
+    "eye test"
+   ],
+   "status": "todo"
+  }
+ ]
+}
