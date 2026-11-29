@@ -16,7 +16,8 @@ SEED, OUT = int(sys.argv[1]), sys.argv[2]
 _pos = [x for x in sys.argv[3:] if not x.startswith('--')]
 MODE = _pos[0] if _pos else 'emoji'
 XMAS = MODE == 'xmas'          # Christmas edition: festive emoji pairs + falling snow (otherwise the emoji mode)
-LOOP = '--loop' in sys.argv   # fast loop cut: no intro/end card, shorter timers, ends on level 1 so the Short loops
+MICRO = '--micro' in sys.argv  # 6 s single-grid puzzle, no reveal (answer in the comments), loops by itself
+LOOP = '--loop' in sys.argv or MICRO   # fast loop cut: no intro/end card, shorter timers, ends on level 1 so the Short loops
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import brandmark
 import colorsys
 W, H, FPS, SR = 1080, 1920, 30, 44100
@@ -49,6 +50,8 @@ INTRO, REVEAL, SWAP, END = 0.9, 1.9, 0.45, 3.0
 if LOOP:
     LEVELS = [(lv[0], lv[1], lv[2], pt, lv[4]) for lv, pt in zip(LEVELS, (4.0, 4.5, 5.0))]
     REVEAL, END = 1.3, 0.0
+if MICRO:
+    LEVELS = [('medium', 7, 10, 6.0, (255, 200, 60))] if MODE != 'color' else [('medium', 7, 10, 6.0, (255, 200, 60))]
 CARD = (70, 450, 1010, 1400)                      # card box; the grid sits inside with a margin
 ACCENT, MAGENTA = (46, 230, 214), (255, 60, 200)
 _lp = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'studio', 'art', 'brainwarplab-logo.png')
@@ -124,7 +127,7 @@ for idx, lv in enumerate(LEVELS):
     x0, y0, x1, y1 = CARD[0] + 40, CARD[1] + 40, CARD[2] - 40, CARD[3] - 40
     cw, ch = (x1 - x0) / cols, (y1 - y0) / rows; s = int(min(cw, ch) * (0.86 if MODE == 'color' else 0.8))
     cells = [((x0 + (c + .5) * cw, y0 + (r + .5) * ch), b if (r, c) == odd else a, (r, c) == odd) for r in range(rows) for c in range(cols)]
-    puzzles.append(dict(lv=lv, idx=idx, cells=cells, size=s, odd=next(p for p, e, o in cells if o), a=a, b=b))
+    puzzles.append(dict(lv=lv, idx=idx, cells=cells, size=s, odd=next(p for p, e, o in cells if o), a=a, b=b, rc=odd))
 
 
 # ---------------------------------------------------------------- foreground layers
@@ -132,10 +135,10 @@ def header(d, p, swap_in=1.0):
     name, color, idx = p['lv'][0], p['lv'][4], p['idx']
     d.text((W // 2, 150), 'BRAIN WARP LAB  ·  CHRISTMAS EDITION' if XMAS else 'BRAIN WARP LAB', font=font('Inter Display SemiBold', 30),
            fill=(255, 215, 120) if XMAS else (200, 190, 255), anchor='mm')
-    t = f'LEVEL {idx + 1}  ·  {name.upper()}'; f = font('Inter Black', 42); w = d.textlength(t, font=f)
+    t = 'FIND IT IN 6 SECONDS' if MICRO else f'LEVEL {idx + 1}  ·  {name.upper()}'; f = font('Inter Black', 42); w = d.textlength(t, font=f)
     d.rounded_rectangle([W // 2 - w / 2 - 32, 330, W // 2 + w / 2 + 32, 396], 33, fill=color)
     d.text((W // 2, 364), t, font=f, fill=(20, 12, 40), anchor='mm')
-    for k in range(3):                                                    # progress dots
+    for k in (() if MICRO else range(3)):                                 # progress dots
         cx = W // 2 - 50 + k * 50; fill = color if k <= idx else (90, 80, 130)
         d.ellipse([cx - 9, 418, cx + 9, 436], fill=fill)
 
@@ -169,7 +172,12 @@ def draw_tiles(im, p, pop=None, dim=1.0, skip_odd=False):
 
 @functools.lru_cache(None)
 def tiles_static(i):
-    im = card_base().copy(); draw_tiles(im, puzzles[i]); return im
+    im = card_base().copy(); draw_tiles(im, puzzles[i])
+    if MICRO:                                                            # row numbers so viewers can comment the answer
+        d = ImageDraw.Draw(im); ys = sorted({round(c[0][1]) for c in puzzles[i]['cells']})
+        for r, y in enumerate(ys):
+            d.text((CARD[0] + 22, y), str(r + 1), font=font('Inter Black', 26), fill=(150, 130, 200), anchor='mm')
+    return im
 
 def timer(d, frac, left, color, t):
     cx, cy, R = W // 2, 1520, 70
@@ -202,7 +210,8 @@ for i, p in enumerate(puzzles):
     rv = REVEAL + (0.5 if LOOP and i == len(puzzles) - 1 else 0)
     segs.append(('play', t, t + p['lv'][3], i)); t += p['lv'][3]
     segs.append(('reveal', t, t + rv, i)); t += rv
-if LOOP: segs.append(('swap', t, t + SWAP, 0)); T = t + SWAP     # slides back to level 1 = the first frame
+if MICRO: segs = [('play', 0.0, LEVELS[0][3], 0)]; T = LEVELS[0][3]
+elif LOOP: segs.append(('swap', t, t + SWAP, 0)); T = t + SWAP     # slides back to level 1 = the first frame
 else: segs.append(('end', t, t + END, None)); T = t + END
 
 
@@ -260,6 +269,10 @@ def _frame(t):
             fg.alpha_composite(tiles_static(i))
             left = math.ceil(b - t); tc = color if left > 3 else (255, 70, 90)
             timer(ImageDraw.Draw(fg), 1 - u, left, tc, t)
+            if MICRO:
+                dd = ImageDraw.Draw(fg)
+                dd.text((W // 2, 1650), 'FOUND IT?', font=font('Inter Black', 66), fill=(255, 230, 90), anchor='mm')
+                dd.text((W // 2, 1725), 'comment the row number', font=font('Inter Display SemiBold', 42), fill=(230, 220, 255), anchor='mm')
         elif kind == 'swap':
             fg.alpha_composite(tiles_static(i))
         elif kind == 'reveal':
@@ -310,7 +323,7 @@ end_t = T if LOOP else segs[-1][1]
 nb = int(end_t / beat)
 for k in range(nb):
     bar, pos = divmod(k, 4); chord = prog[bar % 4]; at = k * beat
-    hard = at >= next(s for s in segs if s[0] == 'play' and s[3] == 2)[1]
+    hard = at >= next((s for s in segs if s[0] == 'play' and s[3] == 2), (None, 3.0))[1]
     if pos == 0:
         put(music, at, note(mf(chord[0] - 24), beat * 2, 'bass', 0.32))
         put(music, at, note(mf(chord[0] - 12), beat * 4, 'pad', 0.05))
@@ -344,7 +357,8 @@ def say(at, txt):
     s = cv2.resize(s.astype(np.float32)[None, :], (int(len(s) * SR / sr), 1), interpolation=cv2.INTER_LINEAR)[0]
     put(voice, at, s, 1.0)
 lines = {0: 'Find the odd one out!', 1: 'Level two.', 2: 'Level three. This one is tricky.'}
-if XMAS: lines = {0: 'Christmas edition! Find the odd one out!', 1: 'Level two.', 2: 'Level three. Only sharp eyes see this one.'}
+if MICRO: lines = {0: 'Find the odd one out in six seconds!' if not XMAS else 'Christmas edition! Find the odd one out in six seconds!'}
+elif XMAS: lines = {0: 'Christmas edition! Find the odd one out!', 1: 'Level two.', 2: 'Level three. Only sharp eyes see this one.'}
 if MODE == 'color': lines = {0: 'Find the different color!', 1: 'Level two. Harder.', 2: 'Level three. Only sharp eyes see this one.'}
 for kind, a, b, i in segs:
     if kind == 'intro':
@@ -378,4 +392,4 @@ enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_f
 for n in range(int(T * FPS)):
     enc.stdin.write(frame(n / FPS).convert('RGB').tobytes())
 enc.stdin.close(); enc.wait(); os.remove(wav)
-print('oddone2', MODE, OUT, round(T, 1), 's', [(p['lv'][0], p['a'], p['b']) for p in puzzles])
+print('oddone2', MODE, OUT, round(T, 1), 's', [(p['lv'][0], p['a'], p['b'], 'row %d col %d' % (p['rc'][0] + 1, p['rc'][1] + 1)) for p in puzzles])
