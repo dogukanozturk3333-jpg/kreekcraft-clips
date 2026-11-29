@@ -1,0 +1,6 @@
+0:00 Intro
+0:07 Easy (levels 1-10)
+1:37 Medium (levels 11-20)
+3:29 Hard (levels 21-30)
+5:40 Impossible (levels 31-40)
+8:11 Your score
