@@ -18,3 +18,5 @@ Instagram
 
 Rule: a video key may appear in only one YouTube route and one Instagram route. Before adding a video anywhere, search all
 three queue/log files (bwl_queue.json, vidiq_queue.json, UPLOADS.md) for its key.
+- 2026-11-29 19:35 Istanbul (user: "bugün biraz fazla yükleyelim"): odd-029 20:45 and mmath-010 22:15 moved from the Zapier
+  queue to Metricool 6995923 (YouTube + Instagram). Both checked: on no other route before.
