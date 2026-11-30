@@ -40,3 +40,5 @@ Every task first counts the channel's uploads in the last 24 h and skips if ther
 Free plan: 20 publications per calendar month per brand, and a post on YouTube + Instagram counts as 2. Brand 6995923's
 December schedule is ~36 publications: only the first ~20 (≈ Dec 1–8) will go out. The connector now points at the Box Pop
 account, so it could not be edited. The weekly planner must cover Brain Warp Lab after ~Dec 8 through Zapier/vidIQ.
+- 2026-11-30 03:22: extra Brain Warp Lab Instagram-only Reels via vidIQ (IG 29841516242109010): cafe-02 13:00, ebbinghaus-02 16:30,
+  odd-030 22:00 (Istanbul). Their YouTube uploads stay in studio/bwl_queue.json (Zapier) — do NOT post them to Instagram again.

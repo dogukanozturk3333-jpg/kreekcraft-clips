@@ -5,3 +5,6 @@ Metricool brand 8449370 (account of the user's new e-mail) — YouTube + Instagr
 quiz/peekabox_queue.json for ids. gift-010 (12-04 13:00) was declined by the user: left out.
 New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exists for later (not connected yet).
 - 2026-11-30 03:15: gift-013 posted 03:20 via Metricool 8449370 (YouTube + Instagram, id 446993170). Metricool free plan = 20 publications/month and a YouTube+Instagram post counts as 2. Brain Warp Lab brand 6995923 December is over that (~36): only the first ~20 will publish (to ~Dec 8); could not edit it (connector is on the Box Pop account).
+- 2026-11-30 03:24: extra posts (user: "post as much as possible"): gift-014 IG 09:00, gift-015 YT+IG 10:00, gift-018 IG 14:00,
+  gift-016 IG 18:00, gift-019 IG 20:45, gift-017 YT+IG 23:30. November total on 8449370 = 17 of 20. Box Pop YouTube today = 7 (limit, add none).
+  Unused stock: gift-020 (todo), gift-long-02 rendering.
