@@ -35,3 +35,8 @@ part plus mmath-001 went back to the top of the Zapier queue. Ep.5 (on_muncNw6Y,
 via Zapier; new distinct thumbnails applied.
 NEW DAILY BUDGET (max ~6 YouTube uploads/day): Zapier 2 + vidIQ 2 + Metricool 1 (+ a long video on some days).
 Every task first counts the channel's uploads in the last 24 h and skips if there are already 7.
+
+## 2026-11-30 Metricool counting
+Free plan: 20 publications per calendar month per brand, and a post on YouTube + Instagram counts as 2. Brand 6995923's
+December schedule is ~36 publications: only the first ~20 (≈ Dec 1–8) will go out. The connector now points at the Box Pop
+account, so it could not be edited. The weekly planner must cover Brain Warp Lab after ~Dec 8 through Zapier/vidIQ.
