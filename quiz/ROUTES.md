@@ -24,3 +24,10 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
   gift-012 446982821, gift-long-02 447015729.
 - 21:13: swapped to watermarked files (commit 1657401): gift-006 → 448207350, gift-007 → 448207485, gift-008 → 448207563,
   gift-009 → 448207665, gift-011 → 448207768, gift-012 → 448207869. Remaining: gift-long-02 (447015729) after its render.
+- 2026-11-30 21:38 (user: "credits at 80% — schedule at least 5 days so uploads continue"): Metricool over-20 posts DID publish
+  (17:00/19:30 IG confirmed), so the free cap is not enforced. New watermarked Shorts scheduled: gift-026 12-01 10:00 YT+IG (448243714),
+  gift-028 12-01 15:00 IG (448243805), gift-027 12-01 17:00 YT+IG (448243918), gift-029 12-02 10:00 YT+IG (448243999),
+  gift-031 12-02 15:00 IG (448244079), gift-030 12-02 17:00 YT+IG (448244180), gift-032 12-03 10:00 YT+IG (448244299).
+  Plan for the rest: 033 12-03 17:00, 034 12-03 15:00 IG, 035 12-04 10:00, 037 12-04 15:00 IG, 036 12-04 17:00,
+  038 12-05 10:00, 040 12-05 15:00 IG, 039 12-05 17:00, 041 12-05 21:00; long-03 12-04 20:00 YouTube.
+  User 2026-11-30: no need to re-render/swap already scheduled videos for the watermark; it is for new videos.
