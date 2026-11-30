@@ -31,3 +31,8 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
   Plan for the rest: 033 12-03 17:00, 034 12-03 15:00 IG, 035 12-04 10:00, 037 12-04 15:00 IG, 036 12-04 17:00,
   038 12-05 10:00, 040 12-05 15:00 IG, 039 12-05 17:00, 041 12-05 21:00; long-03 12-04 20:00 YouTube.
   User 2026-11-30: no need to re-render/swap already scheduled videos for the watermark; it is for new videos.
+- 21:54: scheduled (commit f7f7a80): gift-034 12-03 15:00 IG (448264094), gift-033 12-03 17:00 (448264243), gift-035 12-04 10:00 (448264326),
+  gift-037 12-04 15:00 IG (448264436), gift-036 12-04 17:00 (448264618), gift-038 12-05 10:00 (448264785), gift-040 12-05 15:00 IG (448264901),
+  gift-039 12-05 17:00 (448264997), gift-041 12-05 21:00 (448265134). All YT+IG unless IG noted. gift-long-03 rendering → 12-04 20:00 YouTube.
+- Brain Warp Lab extra Instagram Reels via vidIQ (21:30 Istanbul): xodd-007 12-01, xmath-005 12-02, col-013 12-03, odd-031 12-04, xodd-008 12-05.
+  Their YouTube uploads stay in studio/bwl_queue.json (Zapier) — never post them to Instagram again.

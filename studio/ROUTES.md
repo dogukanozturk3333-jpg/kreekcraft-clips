@@ -42,3 +42,6 @@ December schedule is ~36 publications: only the first ~20 (≈ Dec 1–8) will g
 account, so it could not be edited. The weekly planner must cover Brain Warp Lab after ~Dec 8 through Zapier/vidIQ.
 - 2026-11-30 03:22: extra Brain Warp Lab Instagram-only Reels via vidIQ (IG 29841516242109010): cafe-02 13:00, ebbinghaus-02 16:30,
   odd-030 22:00 (Istanbul). Their YouTube uploads stay in studio/bwl_queue.json (Zapier) — do NOT post them to Instagram again.
+  gift-039 12-05 17:00 (448264997), gift-041 12-05 21:00 (448265134). All YT+IG unless IG noted. gift-long-03 rendering → 12-04 20:00 YouTube.
+- Brain Warp Lab extra Instagram Reels via vidIQ (21:30 Istanbul): xodd-007 12-01, xmath-005 12-02, col-013 12-03, odd-031 12-04, xodd-008 12-05.
+  Their YouTube uploads stay in studio/bwl_queue.json (Zapier) — never post them to Instagram again.
