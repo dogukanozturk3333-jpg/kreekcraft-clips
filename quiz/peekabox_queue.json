@@ -13,7 +13,7 @@
    "thumb": "quiz/long/gift-long-01.thumb.jpg",
    "chapters": "quiz/long/gift-long-01.mp4.chapters.txt",
    "title": "Choose Your Gift 🎁 Red, Green or Gold? | Christmas Edition | 30 Rounds",
-   "status": "todo (QA PASS, 7.0 min)"
+   "status": "scheduled via Metricool brand 8449370 (11-30 20:00 Istanbul, YouTube, id 446981802)"
   }
  ],
  "items": [
@@ -33,7 +33,7 @@
     "choose one"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 8449370 (11-30 12:00 Istanbul, YouTube + Instagram, id 446981619)"
   },
   {
    "key": "gift-002",
@@ -51,7 +51,7 @@
     "choose one"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 8449370 (11-30 16:00 Istanbul, YouTube + Instagram, id 446981697)"
   },
   {
    "key": "gift-003",
@@ -69,7 +69,7 @@
     "choose one"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 8449370 (11-30 22:00 Istanbul, YouTube + Instagram, id 446981868)"
   },
   {
    "key": "gift-004",
@@ -87,7 +87,7 @@
     "choose one"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 8449370 (12-01 13:00 Istanbul, YouTube + Instagram, id 446982036)"
   },
   {
    "key": "gift-005",
@@ -105,7 +105,7 @@
     "choose one"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 8449370 (12-01 21:00 Istanbul, YouTube + Instagram, id 446982113)"
   },
   {
    "key": "gift-006",
@@ -123,7 +123,7 @@
     "choose one"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 8449370 (12-02 13:00 Istanbul, YouTube + Instagram, id 446982196)"
   },
   {
    "key": "gift-007",
@@ -141,7 +141,7 @@
     "choose one"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 8449370 (12-02 21:00 Istanbul, YouTube + Instagram, id 446982280)"
   },
   {
    "key": "gift-008",
@@ -159,7 +159,7 @@
     "choose one"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 8449370 (12-03 13:00 Istanbul, YouTube + Instagram, id 446982397)"
   },
   {
    "key": "gift-009",
@@ -177,7 +177,7 @@
     "choose one"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 8449370 (12-03 21:00 Istanbul, YouTube + Instagram, id 446982590)"
   },
   {
    "key": "gift-010",
@@ -195,7 +195,7 @@
     "choose one"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "todo (the 12-04 13:00 Metricool post was declined by the user on 11-30 — do not re-add without asking)"
   },
   {
    "key": "gift-011",
@@ -213,7 +213,7 @@
     "choose one"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 8449370 (12-04 21:00 Istanbul, YouTube + Instagram, id 446982754)"
   },
   {
    "key": "gift-012",
@@ -231,7 +231,12 @@
     "choose one"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "scheduled via Metricool brand 8449370 (12-05 13:00 Istanbul, YouTube + Instagram, id 446982821)"
   }
- ]
+ ],
+ "accounts": {
+  "metricool_brand": 8449370,
+  "youtube": "UC4jx0jZu365lmidlEBxr0pA (@boxpopquiz)",
+  "instagram": "boxpopquiz"
+ }
 }
