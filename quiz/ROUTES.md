@@ -13,3 +13,5 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - 2026-11-30 03:44: gift-022 IG 15:00 (447016554), gift-023 IG 17:00 (447017398), gift-024 IG 19:30 (447018122), gift-025 IG 21:30 (447018161).
   Metricool ACCEPTED posts past 20 (November now 23). Check after tonight whether the 21st-23rd actually published (plan limit may apply at publish time).
   gift-long-02 (Part 2): YouTube only 2026-12-01 20:00 (447015729) — not today because Box Pop YouTube already has 7 today.
+- 2026-11-30 03:49 (user: "upload the long video now, Shorts tonight too"): moved gift-long-01 20:00 → 04:05 (new id 447022269),
+  gift-015 10:00 → 04:20 (447022298), gift-001 12:00 → 04:40 (447022335). Box Pop YouTube today stays 7.
