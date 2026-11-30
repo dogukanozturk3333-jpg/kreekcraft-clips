@@ -125,7 +125,7 @@ def card(lines, sub=None):
 INTRO_IMG = card([('CHOOSE YOUR GIFT', 120, (255, 255, 255)), ('RED, GREEN OR GOLD?', 96, (255, 214, 60))],
                  f'{NR} rounds  ·  Christmas edition  ·  keep count of your LEGENDARY gifts')
 OUTRO_IMG = card([('HOW MANY LEGENDARY', 100, (255, 214, 60)), ('GIFTS DID YOU GET?', 100, (255, 255, 255))],
-                 'Comment your number  ·  subscribe for Part 2')
+                 f'Comment your number  ·  subscribe for Part {SEED + 1}')
 
 INTRO_ARR, OUTRO_ARR = np.asarray(stamp(INTRO_IMG).convert('RGB')), np.asarray(stamp(OUTRO_IMG).convert('RGB'))
 
@@ -190,7 +190,7 @@ for kind, a, b, x in segs:
         au.sfx_at(a + 0.2, chime(0.8) if tier != 'OOPS!' else tone(220, 0.5, 6, 0.25))
         au.say(a + 0.35, f"{COLORS[i][0].lower()}: {label.lower()}{'!' if tier != 'OOPS!' else '... oops!'}", voice='am_santa', speed=1.15)
     elif kind == 'outro':
-        au.sfx_at(a, bell(1.0)); au.say(a + 0.3, 'How many legendary gifts did you get? Tell me in the comments, and subscribe for part two!', voice='am_santa', speed=1.05)
+        au.sfx_at(a, bell(1.0)); au.say(a + 0.3, f'How many legendary gifts did you get? Tell me in the comments, and subscribe for part {SEED + 1}!', voice='am_santa', speed=1.05)
 wav = OUT + '.wav'; au.write(wav)
 enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
                         '-i', '-', '-i', wav, '-af', 'loudnorm=I=-15:TP=-2:LRA=7,aresample=48000,lowpass=f=15000,alimiter=limit=0.5:attack=0.5:release=40:level=false',
