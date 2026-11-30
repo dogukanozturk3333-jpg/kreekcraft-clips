@@ -38,3 +38,6 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
   Their YouTube uploads stay in studio/bwl_queue.json (Zapier) — never post them to Instagram again.
 - 21:55 check: over-20 IG posts all PUBLISHED — 17:00 reel/DgXksfmyQ3X, 19:30 reel/DgX1w99tPyM, 21:30 (watermarked) reel/DgYDjJtKo_f.
 - 22:07: gift-long-03 (Part 3, watermarked, commit 014c271) scheduled 12-04 20:00 YouTube only (448285492). Note: gift_long outro still says 'subscribe for Part 2' — fix the text before rendering Part 4.
+- 22:28: NEW FORMAT quiz/birthmonth.py ("Your birth month = your Christmas gift", 12.5 s, watermark). bm-001 IG 11-30 22:45 (448313479)
+  + YouTube 12-01 08:30 (448313619); bm-002 12-02 19:00 YT+IG (448313784); bm-003 12-04 19:00 YT+IG (448313903). Commit 8727c38.
+  gift-long-03 re-rendered (outro "Part 4", commit 6b62a43) and swapped into the 12-04 20:00 post (now id 448313324).
