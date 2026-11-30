@@ -8,3 +8,5 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - 2026-11-30 03:24: extra posts (user: "post as much as possible"): gift-014 IG 09:00, gift-015 YT+IG 10:00, gift-018 IG 14:00,
   gift-016 IG 18:00, gift-019 IG 20:45, gift-017 YT+IG 23:30. November total on 8449370 = 17 of 20. Box Pop YouTube today = 7 (limit, add none).
   Unused stock: gift-020 (todo), gift-long-02 rendering.
+- 2026-11-30 03:37: gift-020 IG 11:00 (id 447002646), gift-021 IG 13:00 (id 447012672). November total = 19 of 20.
+  gift-long-02 (Part 2) committed at 935a6fc, not scheduled yet. gift-022..025 rendering. Next: try a 21st post once to see if the plan allows more.
