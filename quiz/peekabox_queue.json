@@ -14,6 +14,11 @@
    "chapters": "quiz/long/gift-long-01.mp4.chapters.txt",
    "title": "Choose Your Gift 🎁 Red, Green or Gold? | Christmas Edition | 30 Rounds",
    "status": "scheduled via Metricool brand 8449370 (11-30 20:00 Istanbul, YouTube, id 446981802)"
+  },
+  {
+   "key": "gift-long-02",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/935a6fc/quiz/long/gift-long-02.mp4",
+   "status": "scheduled via Metricool 8449370 (YouTube only 2026-12-01 20:00), id 447015729"
   }
  ],
  "items": [
@@ -272,6 +277,26 @@
    "key": "gift-021",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/935a6fc/quiz/gift/gift-021.mp4",
    "status": "scheduled via Metricool 8449370 (IG only 2026-11-30 13:00), id 447012672"
+  },
+  {
+   "key": "gift-022",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/15942b7/quiz/gift/gift-022.mp4",
+   "status": "scheduled via Metricool 8449370 (IG only 2026-11-30 15:00), id 447016554"
+  },
+  {
+   "key": "gift-023",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/15942b7/quiz/gift/gift-023.mp4",
+   "status": "scheduled via Metricool 8449370 (IG only 2026-11-30 17:00), id 447017398"
+  },
+  {
+   "key": "gift-024",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/15942b7/quiz/gift/gift-024.mp4",
+   "status": "scheduled via Metricool 8449370 (IG only 2026-11-30 19:30), id 447018122"
+  },
+  {
+   "key": "gift-025",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/15942b7/quiz/gift/gift-025.mp4",
+   "status": "scheduled via Metricool 8449370 (IG only 2026-11-30 21:30), id 447018161"
   }
  ],
  "accounts": {

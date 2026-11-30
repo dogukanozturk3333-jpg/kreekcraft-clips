@@ -10,3 +10,6 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
   Unused stock: gift-020 (todo), gift-long-02 rendering.
 - 2026-11-30 03:37: gift-020 IG 11:00 (id 447002646), gift-021 IG 13:00 (id 447012672). November total = 19 of 20.
   gift-long-02 (Part 2) committed at 935a6fc, not scheduled yet. gift-022..025 rendering. Next: try a 21st post once to see if the plan allows more.
+- 2026-11-30 03:44: gift-022 IG 15:00 (447016554), gift-023 IG 17:00 (447017398), gift-024 IG 19:30 (447018122), gift-025 IG 21:30 (447018161).
+  Metricool ACCEPTED posts past 20 (November now 23). Check after tonight whether the 21st-23rd actually published (plan limit may apply at publish time).
+  gift-long-02 (Part 2): YouTube only 2026-12-01 20:00 (447015729) — not today because Box Pop YouTube already has 7 today.
