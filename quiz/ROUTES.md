@@ -22,3 +22,5 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
   gift-003 22:00 (448169848), gift-017 23:30 (448170059), gift-004 12-01 13:00 (448196948), gift-005 12-01 21:00 (448197121).
   Still to swap after render: gift-006 446982196, gift-007 446982280, gift-008 446982397, gift-009 446982590, gift-011 446982754,
   gift-012 446982821, gift-long-02 447015729.
+- 21:13: swapped to watermarked files (commit 1657401): gift-006 → 448207350, gift-007 → 448207485, gift-008 → 448207563,
+  gift-009 → 448207665, gift-011 → 448207768, gift-012 → 448207869. Remaining: gift-long-02 (447015729) after its render.
