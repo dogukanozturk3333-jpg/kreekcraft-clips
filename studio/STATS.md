@@ -18,3 +18,8 @@
 2. Emoji math with debate titles ("splits the comments") — the comment engine.
 3. Odd-one-out with fast loops (odd-003 style, 7-second hook).
 4. Long episodes paused in priority: Ep.3/Ep.4 ready, Ep.5/6 rendered as stock only.
+
+## 2026-11-30 20:30 Istanbul (daily run, public counts)
+Top: xodd "Odd Christmas Emoji in 4 Seconds" 1511, munker-01 "Same Color balls" 1392 (12 comments), diff "Spot 3 Differences" 999, mib-01 "Yellow Dots VANISH" 914 (9 h).
+Micro emoji math "Comment Your Answer" 696 in 7 h (3 comments) — micro format strong early; Christmas math 350 in 2 h; checker 256 and the 50-level long video only 149.
+Takeaway: Christmas odd-one-out + colour/motion illusions + micro math with a comment prompt win; keep these at the top of the queues.

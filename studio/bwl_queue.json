@@ -26,8 +26,10 @@
     "quiz"
    ],
    "category_id": "24",
-   "status": "todo",
-   "note": "YouTube failed 11-29 (channel upload limit); Instagram already published via Metricool 6995923 — YouTube only"
+   "status": "done",
+   "note": "YouTube failed 11-29 (channel upload limit); Instagram already published via Metricool 6995923 — YouTube only",
+   "youtube_id": "HKbKmL1NzhA",
+   "publishAt": "2026-11-30T19:00:00Z"
   },
   {
    "key": "odd-029",
@@ -44,8 +46,10 @@
     "brain test"
    ],
    "category_id": "24",
-   "status": "todo",
-   "note": "YouTube removed from the 11-29 Metricool post (channel upload limit); Instagram published 11-29 — YouTube only"
+   "status": "done",
+   "note": "YouTube removed from the 11-29 Metricool post (channel upload limit); Instagram published 11-29 — YouTube only",
+   "youtube_id": "usnSAx0i0Dg",
+   "publishAt": "2026-12-01T09:00:00Z"
   },
   {
    "key": "mmath-010",
