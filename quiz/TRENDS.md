@@ -6,3 +6,4 @@
   the strongest rising idea: build our own "Your birth month = your Christmas gift" Shorts (12 months on screen, tiers, watermark).
 - Plain "choose your gift box" Shorts: 15K–85K/day even on tiny channels; short (14–20 s) like ours.
 - User posted a comment from Box Pop on YFXxBGSlzfc ("December babies… Santa really said 'here's a lump of coal'…").
+- User 2026-11-30: build the birth-month format only AFTER 2026-12-05 (save credits now).
