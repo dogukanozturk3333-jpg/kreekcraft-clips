@@ -9,3 +9,4 @@
 - 2026-11-30 22:28: user changed mind — birth-month format built and scheduled (bm-001..003). Make more variants if it performs.
 - Viral-comment rule (user 2026-11-30): prefer BIG channels (100K+ subs), video < 24 h old, few comments; one per channel per planning run,
   with Turkish translation for the user. Posted so far: Box Pop on YFXxBGSlzfc; suggested Box Pop IzKTPuZk1jQ, BWL I0Gt926rXTE.
+- 2026-11-30: user paused viral-comment suggestions ("şimdilik duralım") — resume only when asked.
