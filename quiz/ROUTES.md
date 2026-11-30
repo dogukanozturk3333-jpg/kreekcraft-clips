@@ -17,3 +17,8 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
   gift-015 10:00 → 04:20 (447022298), gift-001 12:00 → 04:40 (447022335). Box Pop YouTube today stays 7.
 - 2026-11-30 04:51 check: all published. gift-long-01 YouTube JB-QKrookB8 (04:05); gift-015 YouTube yIqyk4G524A + IG reel/DgWNenLvIG0 (04:20);
   gift-001 YouTube 0-QgxPeDRbg + IG reel/DgWPyT5R7VC (04:40). Earlier: gift-013 YouTube cGqxmJTDDnY + IG reel/DgWGr8Btqt0 (03:20).
+- 2026-11-30 20:47–21:05 Istanbul: @boxpopquiz watermark added (quiz/boxpopmark.py, used by gift.py and gift_long.py). Pending posts
+  re-rendered with the SAME seed (same content + watermark) and their Metricool media swapped: gift-025 21:30 (now id 448169514),
+  gift-003 22:00 (448169848), gift-017 23:30 (448170059), gift-004 12-01 13:00 (448196948), gift-005 12-01 21:00 (448197121).
+  Still to swap after render: gift-006 446982196, gift-007 446982280, gift-008 446982397, gift-009 446982590, gift-011 446982754,
+  gift-012 446982821, gift-long-02 447015729.
