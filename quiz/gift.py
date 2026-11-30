@@ -8,6 +8,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 from bwlkit import font, emoji, ease_out_back, ease_in_out, Audio, tone, chime, tick, heartbeat, whoosh, pop, SR
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from boxpopmark import stamp
 
 SEED, OUT = int(sys.argv[1]), sys.argv[2]
 W, H, FPS = 1080, 1920, 30
@@ -123,7 +125,7 @@ def frame(t):
         k = ease_out_back((t - t_end) * 3)
         d.text((W // 2, 1690), 'WHAT DID YOU GET?', font=font('Inter Black', max(10, int(70 * k))), fill=(255, 230, 90), anchor='mm')
         d.text((W // 2, 1770), 'comment your gift below', font=font('Inter Display SemiBold', 44), fill=(235, 235, 245), anchor='mm')
-    return im
+    return stamp(im)
 
 # ---------------------------------------------------------------- audio
 au = Audio(T)

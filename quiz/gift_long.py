@@ -8,6 +8,9 @@ import sys, os, math, random, subprocess
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'channel2'))
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
+import os as _os
+sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from boxpopmark import stamp
 from bwlkit import font, emoji, ease_out_back, ease_in_out, Audio, tone, chime, tick, heartbeat, whoosh, pop
 
 SEED, OUT = int(sys.argv[1]), sys.argv[2]
@@ -124,7 +127,7 @@ INTRO_IMG = card([('CHOOSE YOUR GIFT', 120, (255, 255, 255)), ('RED, GREEN OR GO
 OUTRO_IMG = card([('HOW MANY LEGENDARY', 100, (255, 214, 60)), ('GIFTS DID YOU GET?', 100, (255, 255, 255))],
                  'Comment your number  ·  subscribe for Part 2')
 
-INTRO_ARR, OUTRO_ARR = np.asarray(INTRO_IMG.convert('RGB')), np.asarray(OUTRO_IMG.convert('RGB'))
+INTRO_ARR, OUTRO_ARR = np.asarray(stamp(INTRO_IMG).convert('RGB')), np.asarray(stamp(OUTRO_IMG).convert('RGB'))
 
 def frame(t):
     kind, a, b, x = next(s for s in segs if s[1] <= t < s[2] or s is segs[-1])
@@ -163,7 +166,7 @@ def frame(t):
         d.text((W // 2 + 360, 985), 'remember your colour', font=font('Inter Display SemiBold', 38), fill=(235, 235, 245), anchor='mm')
     if kind == 'sum':
         d.text((W // 2, 1000), 'WHAT DID YOU GET?', font=font('Inter Black', 50), fill=(255, 230, 90), anchor='mm')
-    return np.asarray(im.convert('RGB'))
+    return np.asarray(stamp(im).convert('RGB'))
 
 if '--preview' in sys.argv:
     for k, tt in enumerate((1.0, INTRO + 0.6, INTRO + RCARD + 2.0, INTRO + RCARD + PICK + 1.0, INTRO + RCARD + PICK + 3 * OPEN + 0.5, T - 2)):
