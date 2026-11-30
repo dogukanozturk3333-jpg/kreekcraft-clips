@@ -7,3 +7,5 @@
 - Plain "choose your gift box" Shorts: 15K–85K/day even on tiny channels; short (14–20 s) like ours.
 - User posted a comment from Box Pop on YFXxBGSlzfc ("December babies… Santa really said 'here's a lump of coal'…").
 - 2026-11-30 22:28: user changed mind — birth-month format built and scheduled (bm-001..003). Make more variants if it performs.
+- Viral-comment rule (user 2026-11-30): prefer BIG channels (100K+ subs), video < 24 h old, few comments; one per channel per planning run,
+  with Turkish translation for the user. Posted so far: Box Pop on YFXxBGSlzfc; suggested Box Pop IzKTPuZk1jQ, BWL I0Gt926rXTE.
