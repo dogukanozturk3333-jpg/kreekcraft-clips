@@ -15,3 +15,5 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
   gift-long-02 (Part 2): YouTube only 2026-12-01 20:00 (447015729) — not today because Box Pop YouTube already has 7 today.
 - 2026-11-30 03:49 (user: "upload the long video now, Shorts tonight too"): moved gift-long-01 20:00 → 04:05 (new id 447022269),
   gift-015 10:00 → 04:20 (447022298), gift-001 12:00 → 04:40 (447022335). Box Pop YouTube today stays 7.
+- 2026-11-30 04:51 check: all published. gift-long-01 YouTube JB-QKrookB8 (04:05); gift-015 YouTube yIqyk4G524A + IG reel/DgWNenLvIG0 (04:20);
+  gift-001 YouTube 0-QgxPeDRbg + IG reel/DgWPyT5R7VC (04:40). Earlier: gift-013 YouTube cGqxmJTDDnY + IG reel/DgWGr8Btqt0 (03:20).
