@@ -36,3 +36,4 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
   gift-039 12-05 17:00 (448264997), gift-041 12-05 21:00 (448265134). All YT+IG unless IG noted. gift-long-03 rendering → 12-04 20:00 YouTube.
 - Brain Warp Lab extra Instagram Reels via vidIQ (21:30 Istanbul): xodd-007 12-01, xmath-005 12-02, col-013 12-03, odd-031 12-04, xodd-008 12-05.
   Their YouTube uploads stay in studio/bwl_queue.json (Zapier) — never post them to Instagram again.
+- 21:55 check: over-20 IG posts all PUBLISHED — 17:00 reel/DgXksfmyQ3X, 19:30 reel/DgX1w99tPyM, 21:30 (watermarked) reel/DgYDjJtKo_f.
