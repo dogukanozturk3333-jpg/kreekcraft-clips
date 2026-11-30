@@ -41,3 +41,4 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - 22:28: NEW FORMAT quiz/birthmonth.py ("Your birth month = your Christmas gift", 12.5 s, watermark). bm-001 IG 11-30 22:45 (448313479)
   + YouTube 12-01 08:30 (448313619); bm-002 12-02 19:00 YT+IG (448313784); bm-003 12-04 19:00 YT+IG (448313903). Commit 8727c38.
   gift-long-03 re-rendered (outro "Part 4", commit 6b62a43) and swapped into the 12-04 20:00 post (now id 448313324).
+- 22:30 (user): bm-001 YouTube moved from 12-01 08:30 to 11-30 22:45, same time as IG (now id 448315224). Box Pop YouTube today = 8.
