@@ -67,8 +67,11 @@
     "quiz"
    ],
    "category_id": "24",
-   "status": "todo",
-   "note": "YouTube removed from the 11-29 Metricool post (channel upload limit); Instagram published 11-29 — YouTube only"
+   "status": "done",
+   "note": "YouTube removed from the 11-29 Metricool post (channel upload limit); Instagram published 11-29 — YouTube only",
+   "youtube_id": "aYXX3sUVf4U",
+   "publishAt": "2026-12-01T19:00:00Z",
+   "title_used": "Watch the Order of Operations 👀 Emoji Math #shorts #quiz"
   },
   {
    "key": "math-021",
@@ -85,7 +88,9 @@
     "iq test"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "done",
+   "youtube_id": "6vSu7n0VSoo",
+   "publishAt": "2026-12-02T09:00:00Z"
   },
   {
    "key": "odd-026",

@@ -23,3 +23,8 @@
 Top: xodd "Odd Christmas Emoji in 4 Seconds" 1511, munker-01 "Same Color balls" 1392 (12 comments), diff "Spot 3 Differences" 999, mib-01 "Yellow Dots VANISH" 914 (9 h).
 Micro emoji math "Comment Your Answer" 696 in 7 h (3 comments) — micro format strong early; Christmas math 350 in 2 h; checker 256 and the 50-level long video only 149.
 Takeaway: Christmas odd-one-out + colour/motion illusions + micro math with a comment prompt win; keep these at the top of the queues.
+
+## 2026-12-01 20:30 Istanbul (daily run)
+Holding up: micro math "Comment Your Answer" 1053, mib "Yellow Dots VANISH" 974, xmodd 912, munker-02 908, Christmas math 827; new Christmas math wrppUjxJRnI 280 in 5 h.
+WARNING: three recent Shorts stuck at 1–3 views — usnSAx0i0Dg (odd-029, public 09:00Z today), bxGw9QayyEQ (odd-027, Metricool 11-30 20:31Z), HKbKmL1NzhA (mmath-001, 11-30 19:00Z).
+Possible causes: Shorts feed not picking them up after the 11-29 upload-limit incident / similar 3-level odd-one-out loops; watch the next ones before adding more 3-level loops.
