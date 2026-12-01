@@ -10,3 +10,4 @@
 - Viral-comment rule (user 2026-11-30): prefer BIG channels (100K+ subs), video < 24 h old, few comments; one per channel per planning run,
   with Turkish translation for the user. Posted so far: Box Pop on YFXxBGSlzfc; suggested Box Pop IzKTPuZk1jQ, BWL I0Gt926rXTE.
 - 2026-11-30: user paused viral-comment suggestions ("şimdilik duralım") — resume only when asked.
+- 2026-12-01: birth-month bm-001 = best Box Pop Short so far (1366 views/22 h). Keep one birth-month a day at 19:00.

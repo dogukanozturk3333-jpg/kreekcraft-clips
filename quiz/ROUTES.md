@@ -42,3 +42,5 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
   + YouTube 12-01 08:30 (448313619); bm-002 12-02 19:00 YT+IG (448313784); bm-003 12-04 19:00 YT+IG (448313903). Commit 8727c38.
   gift-long-03 re-rendered (outro "Part 4", commit 6b62a43) and swapped into the 12-04 20:00 post (now id 448313324).
 - 22:30 (user): bm-001 YouTube moved from 12-01 08:30 to 11-30 22:45, same time as IG (now id 448315224). Box Pop YouTube today = 8.
+- 2026-12-01 22:28: bm-001 YouTube i8VXlPYYNkg = 1366 views in ~22 h (best Box Pop Short; others ~1050–1225 in ~40 h; long JB-QKrookB8 only 8).
+  More birth-month (commit 86f3328), YT+IG at 19:00: bm-004 12-03 (449951073), bm-005 12-05 (449951214), bm-006 12-06 (449951341).
