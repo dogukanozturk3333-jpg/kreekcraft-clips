@@ -859,7 +859,8 @@
     "christmas games"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "note": "12-03 01:28Z Zapier upload timed out and did NOT happen (checked playlist) — still todo"
   },
   {
    "key": "txt-016",
@@ -1012,7 +1013,9 @@
     "eye test"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "done",
+   "youtube_id": "j3O-qQrpsZg",
+   "publishAt": "2026-12-03T09:00:00Z"
   },
   {
    "key": "odd-035",
