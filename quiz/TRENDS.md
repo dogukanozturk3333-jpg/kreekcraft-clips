@@ -11,3 +11,10 @@
   with Turkish translation for the user. Posted so far: Box Pop on YFXxBGSlzfc; suggested Box Pop IzKTPuZk1jQ, BWL I0Gt926rXTE.
 - 2026-11-30: user paused viral-comment suggestions ("şimdilik duralım") — resume only when asked.
 - 2026-12-01: birth-month bm-001 = best Box Pop Short so far (1366 views/22 h). Keep one birth-month a day at 19:00.
+
+## 2026-12-03 decisions (user)
+- No new content until existing stock runs out. When producing next: shorter Shorts (10–12 s), curiosity hook in frame 1,
+  follow card at the end, long videos max 1/week, never re-upload a failed file (make a new version).
+- Brain Warp Lab: Christmas / New Year concepts (best BWL Short = Christmas odd emoji 1985 views); try a BWL birth-month style trend format.
+- Data 12-03: Box Pop Shorts 850–1250 each (birth-month best 1521); BWL Shorts ~900–1100, last two days 246–898, 3 re-uploads stuck at 1–3 views;
+  long videos ~0–15 views on both channels.
