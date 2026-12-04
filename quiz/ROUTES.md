@@ -45,3 +45,5 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - 2026-12-01 22:28: bm-001 YouTube i8VXlPYYNkg = 1366 views in ~22 h (best Box Pop Short; others ~1050–1225 in ~40 h; long JB-QKrookB8 only 8).
   More birth-month (commit 86f3328), YT+IG at 19:00: bm-004 12-03 (449951073), bm-005 12-05 (449951214), bm-006 12-06 (449951341).
 - 2026-12-01 22:30: bm-007 IG 22:50 (449953578), bm-008 IG 23:45 (449953672), commit a6338af. IG only — Box Pop YouTube already ~8 in the rolling 24 h.
+- 2026-12-04 04:00 (user: "upload now, both channels"): bm-009 YT+IG 04:05 (453437005), bm-010 YT+IG 04:40 (453437170), bm-011 IG 12:00 (453437247),
+  bm-012 IG 23:00 (453437330). Commit 8d14ab6. Captions now ask to send/tag a friend (share CTA).
