@@ -46,3 +46,6 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
 - Brain Warp Lab extra Instagram Reels via vidIQ (21:30 Istanbul): xodd-007 12-01, xmath-005 12-02, col-013 12-03, odd-031 12-04, xodd-008 12-05.
   Their YouTube uploads stay in studio/bwl_queue.json (Zapier) — never post them to Instagram again.
 - 2026-12-04 04:05: BWL xmath-005 YouTube public now bDOkxkiz1HQ (Zapier); xmath-006 Instagram via vidIQ 12-04 13:00 (post 78799e79). xmath-006 YouTube still todo.
+- 2026-12-04 04:20: NEW BWL FORMAT channel2/brainpower.py ("Your birth month = your 2027 brain power", 12.5 s, @brainwarplab, voice am_michael).
+  bp-001 YouTube public now UjQV02sO3Ks (Zapier) + Instagram 04:30 (vidIQ ed45600e); bp-002 Instagram 18:00 (vidIQ 52e580af), YouTube still todo.
+  Commit fb2bfae. Make more variants if it performs.
