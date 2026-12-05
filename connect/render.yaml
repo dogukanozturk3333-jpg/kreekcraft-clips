@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: channel-connect-setup
+    runtime: node
+    plan: free
+    branch: claude/kreekcraft-gta6-clips-s43raw
+    rootDir: connect
+    buildCommand: npm install --omit=dev && node --test server.test.js
+    startCommand: node server.js
+    healthCheckPath: /health
+    autoDeployTrigger: off
+    envVars:
+      - key: CONNECT_ADMIN_PASSWORD
+        generateValue: true
+      - key: STATE_HMAC_KEY
+        generateValue: true
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: META_APP_ID
+        sync: false
+      - key: META_APP_SECRET
+        sync: false
+      - key: GITHUB_APP_ID
+        sync: false
+      - key: GITHUB_APP_INSTALLATION_ID
+        sync: false
+      - key: GITHUB_APP_PRIVATE_KEY
+        sync: false
