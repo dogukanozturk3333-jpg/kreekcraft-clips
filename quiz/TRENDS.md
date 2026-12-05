@@ -18,3 +18,11 @@
 - Brain Warp Lab: Christmas / New Year concepts (best BWL Short = Christmas odd emoji 1985 views); try a BWL birth-month style trend format.
 - Data 12-03: Box Pop Shorts 850–1250 each (birth-month best 1521); BWL Shorts ~900–1100, last two days 246–898, 3 re-uploads stuck at 1–3 views;
   long videos ~0–15 views on both channels.
+
+## 2026-12-05 analysis
+- Box Pop: Metricool free limit NOW ENFORCED — every post from 12-04 00:00 on failed ("You have reached your Metricool account limit"), YT and IG.
+  Last real uploads 12-03 (5 Shorts) got only 7–10 views each after 30 h, vs ~1000 for every Box Pop Short before → likely YouTube
+  stopped recommending (5–7 near-identical Shorts a day). Long videos 11–18 views.
+- BWL: stable. Shorts 650–2000 (Christmas odd-emoji 1975, brain-power bp-001 1270), channel 2–5K views/day, avg view % 55–97.
+  Long videos 6–118. Duplicate upload YrIjkV0AXpY (xmath-005, the 12-03 "timed out" Zapier upload DID happen) — 0 views; bDOkxkiz1HQ is the live one.
+- Scheduled tasks still paused (user: analyse before doing anything).
