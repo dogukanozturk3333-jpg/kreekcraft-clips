@@ -1,0 +1,114 @@
+timezone: Europe/Istanbul
+slot_window_minutes: 90
+youtube_quota:
+  # Current Google defaults. Adjust to the limits shown in your Cloud Console.
+  upload_daily_limit: 100
+  units_per_insert: 1
+  daily_units: 10000
+  reserved_units: 200
+instagram_api_version: v24.0
+
+channels:
+  bwl:
+    name: Brain Warp Lab
+    enabled: false
+    times: ["10:00", "11:00", "12:00"]
+    media_prefix: channel2/
+    queues: [studio/bwl_queue.json, studio/vidiq_queue.json]
+    generator:
+      command: [python, "-I", channel2/brainpower.py, "{seed}", "{output}"]
+      seed_range: [70001, 79999]
+      title: "Your birth month = your 2027 brain power 🧠 #{seed}"
+      description: "What brain power did you get? Comment your month."
+      tags: [brain puzzle, birth month, brain warp lab]
+    templates:
+      title: "{title}"
+      description: "{description}"
+      tags: ["{tags}", shorts]
+      caption: "{title}\n\n{description}"
+    youtube:
+      enabled: true
+      channel_id: UCBTjlne2r4zjd9zkFuIPQ6g
+      max_daily_uploads: 3
+      mode: public
+      lead_minutes: 90
+      quota_group: studio
+      client_id_secret: YT_CLIENT_ID
+      client_secret_secret: YT_CLIENT_SECRET
+      refresh_token_secret: YT_BWL_REFRESH_TOKEN
+    instagram:
+      enabled: false
+      username: brainwarplab
+      login: facebook
+      token_secret: IG_BWL_TOKEN
+      user_id_secret: IG_BWL_USER_ID
+      rotation_secret: IG_BWL_SECRETS_WRITER
+
+  boxpop:
+    name: Box Pop Quiz
+    enabled: false
+    times: ["10:00", "11:00", "12:00"]
+    media_prefix: quiz/
+    queues: [quiz/peekabox_queue.json]
+    generator:
+      command: [python, "-I", quiz/gift.py, "{seed}", "{output}"]
+      seed_range: [80001, 89999]
+      title: "Choose your gift 🎁 #{seed}"
+      description: "Pick a box and tell us what you got."
+      tags: [gift quiz, choose your gift, box pop quiz]
+    templates:
+      title: "{title}"
+      description: "{description}"
+      tags: ["{tags}", shorts]
+      caption: "{title}\n\n{description}"
+    youtube:
+      enabled: true
+      channel_id: UC4jx0jZu365lmidlEBxr0pA
+      max_daily_uploads: 3
+      mode: public
+      lead_minutes: 90
+      quota_group: studio
+      client_id_secret: YT_CLIENT_ID
+      client_secret_secret: YT_CLIENT_SECRET
+      refresh_token_secret: YT_BOXPOP_REFRESH_TOKEN
+    instagram:
+      enabled: false
+      username: boxpopquiz
+      login: facebook
+      token_secret: IG_BOXPOP_TOKEN
+      user_id_secret: IG_BOXPOP_USER_ID
+      rotation_secret: IG_BOXPOP_SECRETS_WRITER
+
+  zeipan:
+    name: Zeipan
+    enabled: false
+    times: ["10:00"]
+    queues: []
+    youtube:
+      enabled: false
+      channel_id: ""
+      max_daily_uploads: 3
+      mode: public
+      quota_group: studio
+      client_id_secret: YT_CLIENT_ID
+      client_secret_secret: YT_CLIENT_SECRET
+      refresh_token_secret: YT_ZEIPAN_REFRESH_TOKEN
+    instagram:
+      enabled: false
+
+  flagquest:
+    name: Flag Quest
+    enabled: false
+    times: ["11:00"]
+    queues: []
+    youtube:
+      enabled: false
+      channel_id: ""
+      max_daily_uploads: 3
+      mode: public
+      quota_group: studio
+      client_id_secret: YT_CLIENT_ID
+      client_secret_secret: YT_CLIENT_SECRET
+      refresh_token_secret: YT_FLAGQUEST_REFRESH_TOKEN
+    instagram:
+      enabled: false
