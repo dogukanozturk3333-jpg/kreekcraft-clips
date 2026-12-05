@@ -16,3 +16,11 @@ Set the Vercel project root to `connect/`, then configure these environment vari
 Google requests `youtube.upload` and `youtube.readonly` with offline access. Instagram requests `instagram_business_basic` and `instagram_business_content_publish`. The current account mapping is read from the branch's `channels.yml`; no passwords or access tokens belong in source control.
 
 The screen only connects and verifies accounts. It does not enable channel publishing or publish an Instagram Reel.
+
+## Protected standalone setup (Render)
+
+The Node server is an alternative to the original Vercel handlers. Deploy only for temporary account connection and private upload testing. The GitHub Actions publisher runs independently; stop the temporary web service when connections and tests are complete. Do not deploy the original unprotected serverless endpoints directly to a public host. Render blueprint: `connect/render.yaml` (select this Blueprint Path in Render). The free plan has quotas and may sleep; do not upgrade or add paid services without explicit owner approval.
+
+The server requires HTTPS in deployment, HTTP Basic username `admin` and the generated `CONNECT_ADMIN_PASSWORD` from the hosting dashboard (at least 24 characters). Enter that password in the browser's native authentication dialog, never in chat or GitHub. `PUBLIC_BASE_URL` defaults to Render's supplied HTTPS URL. Register the exact callback URLs with Google/Meta. Set the other required environment variables directly in the hosting dashboard; never put values in commits. Use a GitHub App scoped solely to this repository with minimum permissions. Google OAuth testing-mode refresh tokens may expire; verify app publishing/audit requirements before enabling public upload. The Box Pop Quiz Facebook login flow is not implemented by the Instagram Login connector; do not use its token until login mode and API identity are confirmed. The account list reports only whether secret names exist, not whether tokens remain valid.
+
+Local no-credential smoke test: `node --test server.test.js`. No publishing is performed by these tests.
