@@ -178,7 +178,8 @@ def download_media(url, output):
 
 def render_environment():
     excluded = {"GH_TOKEN", "YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN",
-                "IG_TOKEN", "IG_USER_ID", "IG_SECRETS_WRITER"}
+                "IG_TOKEN", "IG_USER_ID", "IG_SECRETS_WRITER", "GITHUB_APP_ID",
+                "GITHUB_APP_INSTALLATION_ID", "GITHUB_APP_PRIVATE_KEY"}
     return {key: value for key, value in os.environ.items() if key not in excluded}
 
 
