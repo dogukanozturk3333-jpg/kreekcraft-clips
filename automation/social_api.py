@@ -202,12 +202,30 @@ class Instagram:
         return json_result(response)["access_token"]
 
 
+def github_app_installation_token():
+    import time
+    import jwt
+
+    app_id = required("GITHUB_APP_ID")
+    installation_id = required("GITHUB_APP_INSTALLATION_ID")
+    private_key = required("GITHUB_APP_PRIVATE_KEY").replace("\\n", "\n")
+    now = int(time.time())
+    assertion = jwt.encode({"iat": now - 30, "exp": now + 540, "iss": app_id},
+                           private_key, algorithm="RS256")
+    response = request(
+        "POST", f"https://api.github.com/app/installations/{installation_id}/access_tokens",
+        token=assertion, headers={"Accept": "application/vnd.github+json",
+                                  "X-GitHub-Api-Version": "2022-11-28"},
+    )
+    return json_result(response)["token"]
+
+
 def replace_repository_secret(name, value):
     from nacl.public import PublicKey, SealedBox
 
     repo = os.environ["GITHUB_REPOSITORY"]
     url = f"https://api.github.com/repos/{repo}/actions/secrets"
-    token = required("IG_SECRETS_WRITER")
+    token = os.getenv("IG_SECRETS_WRITER") or github_app_installation_token()
     public_key = json_result(request("GET", f"{url}/public-key", token=token))
     box = SealedBox(PublicKey(base64.b64decode(public_key["key"])))
     ciphertext = base64.b64encode(box.encrypt(value.encode())).decode()
