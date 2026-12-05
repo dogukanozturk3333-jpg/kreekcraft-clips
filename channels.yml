@@ -39,7 +39,7 @@ channels:
     instagram:
       enabled: false
       username: brainwarplab
-      login: facebook
+      login: instagram
       token_secret: IG_BWL_TOKEN
       user_id_secret: IG_BWL_USER_ID
       rotation_secret: IG_BWL_SECRETS_WRITER
