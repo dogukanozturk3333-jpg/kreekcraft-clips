@@ -26,3 +26,16 @@
 - BWL: stable. Shorts 650–2000 (Christmas odd-emoji 1975, brain-power bp-001 1270), channel 2–5K views/day, avg view % 55–97.
   Long videos 6–118. Duplicate upload YrIjkV0AXpY (xmath-005, the 12-03 "timed out" Zapier upload DID happen) — 0 views; bDOkxkiz1HQ is the live one.
 - Scheduled tasks still paused (user: analyse before doing anything).
+
+## 2026-12-05 competitor research (vidIQ trending Shorts, >200K views, last 7 days)
+- "Solve This 🤔✨" riddle (Riddle Master, 127 subs!) 11 s → 2.0M views, 18.6K comments: one riddle with a debatable answer = comment engine.
+- "Did you find the real Ronaldo?" 6 s → 613K, 4.9K comments: find-the-real-one with a famous/recognisable subject (rights risk with real people).
+- "Find the Chicken" 53 s → 420K: hidden-object search in a busy real-looking scene.
+- Minecraft mirror illusion 16 s → 7.3M / 638K: illusion inside a game world the audience already loves.
+- "Biggest puzzle game challenge" 2 min → 3–5M each (3–8K-sub channel): real hands solving a physical puzzle, satisfying.
+- 3D hand / spinning sculpture / drawing illusions 16–73 s → 220K–880K: real-world, 3D-looking, "wait, that's not real?!".
+- "Small gift or big gift?" 46 s → 337K–351K: would-you-rather gift story with recognisable toy/character items.
+- Takeaways: small channels hit millions → format beats channel size. Winners use (1) recognisable subjects, (2) real/3D look not flat emoji,
+  (3) one debatable question that makes people comment, (4) very short (6–11 s) or a satisfying 45 s–2 min reveal.
+- Connected accounts 12-05: Zapier YouTube = Brain Warp Lab, Zeipan (2 connections, 17 videos/35 views), Flag Quest (0 videos). vidIQ = BWL YouTube + IG.
+  Metricool = Box Pop account (limit hit). Box Pop has no other route yet.
