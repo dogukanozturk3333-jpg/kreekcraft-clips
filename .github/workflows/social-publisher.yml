@@ -138,4 +138,7 @@ jobs:
           IG_TOKEN: ${{ secrets[matrix.ig_token] }}
           IG_USER_ID: ${{ secrets[matrix.ig_user] }}
           IG_SECRETS_WRITER: ${{ secrets[matrix.ig_writer] }}
+          GITHUB_APP_ID: ${{ secrets.GITHUB_APP_ID }}
+          GITHUB_APP_INSTALLATION_ID: ${{ secrets.GITHUB_APP_INSTALLATION_ID }}
+          GITHUB_APP_PRIVATE_KEY: ${{ secrets.GITHUB_APP_PRIVATE_KEY }}
         run: python automation/publisher.py "$OPERATION" --channel "$CHANNEL" --test-source "$TEST_SOURCE"
