@@ -1,4 +1,4 @@
-const {send,redirect,clearCookie,readState,channelConfig,callbackUrl,installationToken,saveAppSecrets,writeSecret,fail}=require('../../_shared');
+const {send,redirect,clearCookie,readState,channelConfig,callbackUrl,installationToken,saveAppSecrets,writeSecret,fail}=require('../_shared');
 async function asJson(r){return r.json().catch(()=>({}));}
 module.exports=async function handler(req,res){
   if(req.method!=='GET')return send(res,405,{error:'method_not_allowed'});
