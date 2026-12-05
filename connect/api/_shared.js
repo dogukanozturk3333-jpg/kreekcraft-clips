@@ -122,10 +122,15 @@ async function saveYoutubeSecrets(token) {
   await writeSecret('YT_CLIENT_ID',process.env.GOOGLE_CLIENT_ID,token);
   await writeSecret('YT_CLIENT_SECRET',process.env.GOOGLE_CLIENT_SECRET,token);
 }
+async function saveAppSecrets(token) {
+  await writeSecret('GITHUB_APP_ID',process.env.GITHUB_APP_ID,token);
+  await writeSecret('GITHUB_APP_INSTALLATION_ID',process.env.GITHUB_APP_INSTALLATION_ID,token);
+  await writeSecret('GITHUB_APP_PRIVATE_KEY',process.env.GITHUB_APP_PRIVATE_KEY,token);
+}
 function callbackUrl(provider) { return `${publicBase()}/api/${provider}/callback`; }
 function fail(res, error) {
   clearCookie(res);
   const safe = String(error?.message || 'connection_failed').replace(/[^a-zA-Z0-9_-]/g,'').slice(0,60) || 'connection_failed';
   redirect(res, `/?error=${encodeURIComponent(safe)}`);
 }
-module.exports={OWNER,REPO,REF,send,redirect,publicBase,cookie,clearCookie,readState,signedState,channelConfig,accounts,installationToken,writeSecret,saveYoutubeSecrets,callbackUrl,fail};
+module.exports={OWNER,REPO,REF,send,redirect,publicBase,cookie,clearCookie,readState,signedState,channelConfig,accounts,installationToken,writeSecret,saveYoutubeSecrets,saveAppSecrets,callbackUrl,fail};
