@@ -73,6 +73,8 @@ async function accounts() {
   if (!r.ok) throw new Error('channel_config_unavailable');
   const file = await r.json();
   const config = YAML.parse(Buffer.from(file.content, 'base64').toString('utf8'));
+  const githubConfigured=Boolean(process.env.GITHUB_APP_ID && process.env.GITHUB_APP_INSTALLATION_ID && process.env.GITHUB_APP_PRIVATE_KEY);
+  const baseConfigured=Boolean(process.env.PUBLIC_BASE_URL && process.env.STATE_HMAC_KEY && githubConfigured);
   let names = new Set();
   if (process.env.GITHUB_APP_ID && process.env.GITHUB_APP_INSTALLATION_ID && process.env.GITHUB_APP_PRIVATE_KEY) {
     const token = await installationToken();
@@ -85,6 +87,10 @@ async function accounts() {
   return Object.entries(config.channels || {}).map(([key, c]) => ({
     key, name:c.name || key, youtubeId:c.youtube?.channel_id || '',
     instagramUsername:c.instagram?.username || '',
+    youtubeConfigured:!!(baseConfigured && process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET && c.youtube?.channel_id),
+    instagramConfigured:!!(baseConfigured && process.env.META_APP_ID && process.env.META_APP_SECRET && c.instagram?.username && c.instagram?.login === 'instagram'),
+    instagramMode:c.instagram?.login || '',
+    secretStatusAvailable:githubConfigured,
     youtubeConnected:!!(c.youtube?.refresh_token_secret && names.has(c.youtube.refresh_token_secret)),
     instagramConnected:!!(c.instagram?.token_secret && c.instagram?.user_id_secret && names.has(c.instagram.token_secret) && names.has(c.instagram.user_id_secret))
   }));
