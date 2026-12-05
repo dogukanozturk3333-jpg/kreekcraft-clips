@@ -28,7 +28,7 @@
 | Brain Warp Lab farklı emojiyi bul | `python -I channel2/oddone2.py {seed} {output} emoji --loop` | short |
 | Brain Warp Lab illüzyon | `python -I channel2/illusion.py lilac {output}` | short |
 
-`illusion.py` ilk argümanda sabit illüzyon türü alır. Tek türü üretici olarak ayarlarsanız aynı render tekrar üretilmeye çalışılabilir ve SHA-256 kontrolü eşleşeni engeller. Farklı illüzyonları önceden üretip yeni kuyruk anahtarlarıyla ekleyin. `--micro` veya mikro kuyruk adları otomatik `micro` QA seçer. Diğer öğeler için gerektiğinde açıkça `qa_kind: "micro"` yazın. Şablonlarda `{title}`, `{description}`, `{channel}`, `{key}`, `{seed}` kullanılabilir. Etiket alanı `{tags}` ile kuyruk/üretici etiket listesini açar.
+`illusion.py` ilk argümanda sabit illüzyon türü alır. Komutta `{seed}` yer almıyorsa sistem yalnızca bir aday üretir. Farklı illüzyonları önceden üretip yeni kuyruk anahtarlarıyla ekleyin. `--micro` veya mikro kuyruk adları otomatik `micro` QA seçer. Diğer öğeler için gerektiğinde açıkça `qa_kind: "micro"` yazın. Şablonlarda `{title}`, `{description}`, `{channel}`, `{key}`, `{seed}` kullanılabilir. Etiket alanı `{tags}` ile kuyruk/üretici etiket listesini açar.
 
 ## 2. YouTube OAuth
 

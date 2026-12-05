@@ -250,6 +250,8 @@ def candidates(channel, test_source=None, platform="youtube"):
     if generator and test_source != "queue":
         command_id = hashlib.sha256(json.dumps(generator["command"]).encode()).hexdigest()[:10]
         start, end = generator["seed_range"]
+        if not any("{seed}" in argument for argument in generator["command"]):
+            end = start
         for seed in range(start, end + 1):
             yield {**generator, "key": f"gen-{command_id}-{seed}", "seed": seed,
                    "title": generator["title"].format(seed=seed),
