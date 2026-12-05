@@ -1,0 +1,11 @@
+{
+  "name": "kreekcraft-account-connect",
+  "private": true,
+  "version": "1.0.0",
+  "engines": { "node": "22.x" },
+  "dependencies": {
+    "jsonwebtoken": "^9.0.2",
+    "libsodium-wrappers": "^0.7.15",
+    "yaml": "^2.8.1"
+  }
+}
