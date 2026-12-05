@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Kanal Bağlantıları</title>
+  <style>
+    :root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#f4f5f7;background:#101114}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(900px 480px at 90% -10%,#25335a55,transparent),#101114}
+    main{width:min(920px,calc(100% - 32px));margin:48px auto 80px}header{margin-bottom:26px}
+    .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9da4b2}
+    h1{font-size:clamp(28px,5vw,42px);line-height:1.08;margin:12px 0}
+    .intro{color:#b8bdc8;line-height:1.6;max-width:680px;margin:0}
+    .status{padding:14px 16px;border:1px solid #343741;border-radius:12px;margin:22px 0;color:#c8ccd5;background:#181a20;display:none}
+    .status.error{border-color:#75484b;color:#ffd7d7}.status.ok{border-color:#3b7153;color:#d5ffe4}
+    .grid{display:grid;gap:14px}.card{border:1px solid #30323a;border-radius:16px;background:#191a20;padding:20px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+    h2{font-size:18px;margin:0 0 6px}.sub{color:#9da3af;font-size:14px}.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .badge{font-size:12px;padding:5px 9px;border-radius:999px;background:#262830;color:#c2c6d0}.badge.ready{color:#d5ffe4;background:#1b3426}.badge.missing{color:#ffd6c0;background:#3a2b23}
+    .actions{display:flex;flex-direction:column;gap:8px;min-width:168px}.btn{border:0;border-radius:10px;padding:10px 14px;color:#fff;font-weight:650;text-decoration:none;text-align:center;background:#536dfe;cursor:pointer}.btn.secondary{background:#30333d}.btn:disabled{opacity:.48;cursor:not-allowed}
+    footer{margin-top:24px;color:#858b98;font-size:13px;line-height:1.55}.footnote{padding:14px 16px;border-left:3px solid #5867cf;background:#191b23;border-radius:0 10px 10px 0}
+    @media(max-width:620px){main{margin-top:28px}.card{grid-template-columns:1fr}.actions{min-width:0;flex-direction:row;flex-wrap:wrap}.btn{flex:1}}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">KreekCraft Clips · Hesap yönetimi</div>
+    <h1>YouTube ve Instagram hesaplarını bağla</h1>
+    <p class="intro">Her hesabı resmi giriş sayfasından bir kez yetkilendir. Bağlantı doğrulanınca otomasyon için gereken token GitHub Actions’a şifreli kaydedilir. Parolan bu ekrana veya depoya gönderilmez.</p>
+  </header>
+  <div id="status" class="status" role="status" aria-live="polite"></div>
+  <section id="accounts" class="grid" aria-label="Kanallar"></section>
+  <footer><div class="footnote">Bağlamak tek başına video yayımlamaz. YouTube için önce PRIVATE test yapılır. Instagram bağlantısı hesap erişimini doğrular; Reels için PRIVATE yayın modu yoktur.</div></footer>
+</main>
+<script>
+const qs=new URLSearchParams(location.search), statusEl=document.querySelector('#status');
+if(qs.has('connected')){statusEl.textContent=`${qs.get('channel')} hesabı ${qs.get('connected')} için doğrulandı ve kaydedildi.`;statusEl.className='status ok';statusEl.style.display='block';history.replaceState({},'',location.pathname)}
+if(qs.has('error')){statusEl.textContent=`Bağlantı tamamlanmadı: ${qs.get('error')}`;statusEl.className='status error';statusEl.style.display='block';history.replaceState({},'',location.pathname)}
+function button(label,url,disabled=false,secondary=false){const a=document.createElement('a');a.className='btn'+(secondary?' secondary':'');a.textContent=label;a.href=url;if(disabled){a.setAttribute('aria-disabled','true');a.addEventListener('click',e=>e.preventDefault());a.classList.add('disabled')}return a}
+async function load(){const root=document.querySelector('#accounts');try{const r=await fetch('/api/accounts');if(!r.ok)throw Error('Hesap listesi okunamadı');const data=await r.json();for(const account of data.accounts){const card=document.createElement('article');card.className='card';const info=document.createElement('div');const h=document.createElement('h2');h.textContent=account.name;const sub=document.createElement('div');sub.className='sub';sub.textContent=account.key;const badges=document.createElement('div');badges.className='badges';const y=document.createElement('span');y.className='badge '+(account.youtubeConnected?'ready':account.youtubeId?'missing':'');y.textContent=account.youtubeConnected?'YouTube bağlı':account.youtubeId?'YouTube hazır':'YouTube kanal kimliği eksik';const i=document.createElement('span');i.className='badge '+(account.instagramConnected?'ready':account.instagramUsername?'missing':'');i.textContent=account.instagramConnected?'Instagram bağlı':account.instagramUsername?'Instagram @'+account.instagramUsername:'Instagram kullanıcı adı eksik';badges.append(y,i);info.append(h,sub,badges);const actions=document.createElement('div');actions.className='actions';actions.append(button(account.youtubeConnected?'YouTube’u yeniden bağla':'YouTube’u bağla',`/api/google/start?channel=${encodeURIComponent(account.key)}`,!account.youtubeId),button(account.instagramConnected?'Instagram’ı yeniden bağla':'Instagram’ı bağla',`/api/instagram/start?channel=${encodeURIComponent(account.key)}`,!account.instagramUsername,true));card.append(info,actions);root.append(card)}}catch(e){statusEl.textContent='Bağlantı servisi henüz yapılandırılmadı.';statusEl.className='status error';statusEl.style.display='block'}}
+load();
+</script>
+</body>
+</html>
