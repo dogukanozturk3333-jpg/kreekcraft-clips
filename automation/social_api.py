@@ -16,7 +16,7 @@ class ApiError(Exception):
     @property
     def stop(self):
         return self.status in (403, 429) or self.reason in (
-            "uploadLimitExceeded", "quotaExceeded", "rateLimitExceeded"
+            "uploadLimitExceeded", "quotaExceeded", "rateLimitExceeded", "dailyLimitExceeded"
         )
 
 
@@ -38,7 +38,7 @@ def request(method, url, *, token=None, timeout=30, mutate=False, **kwargs):
         except (ValueError, TypeError, AttributeError, IndexError):
             pass
         allowed = {"api_error", "uploadLimitExceeded", "quotaExceeded", "rateLimitExceeded",
-                   "dailyLimitExceeded", "forbidden", "uploadLimitExceeded"}
+                   "dailyLimitExceeded", "forbidden"}
         raise ApiError(response.status_code, reason if reason in allowed else "api_error",
                        uncertain=mutate and (response.status_code >= 500 or response.status_code in (408, 409)))
     return response
@@ -154,13 +154,15 @@ class Instagram:
     def lookup(self, marker, metadata=None):
         after = None
         for _ in range(4):
-            params = {"fields": "id,caption,media_type", "limit": 50}
+            params = {"fields": "id,caption,media_type,media_product_type", "limit": 50}
             if after:
                 params["after"] = after
             page = self.get(f"{self.user_id}/media", **params)
             for item in page.get("data", []):
-                caption = item.get("caption", "")
-                if marker in caption.split() or (metadata and metadata["caption"] == caption):
+                caption = item.get("caption") or ""
+                if marker in caption.split() or (
+                    metadata and item.get("media_product_type") == "REELS" and metadata["caption"] == caption
+                ):
                     return item["id"]
             if not page.get("paging", {}).get("next"):
                 break

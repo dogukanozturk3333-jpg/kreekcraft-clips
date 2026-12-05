@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter
 from datetime import datetime, timedelta, timezone
+from itertools import chain
 import hashlib
 import json
 import os
@@ -12,6 +13,7 @@ import tempfile
 from urllib.parse import quote, unquote, urlsplit
 from zoneinfo import ZoneInfo
 
+import requests
 import yaml
 
 from social_api import ApiError, Instagram, YouTube, json_result, replace_repository_secret, request
@@ -163,22 +165,32 @@ def download_media(url, output):
     if response.status_code != 200:
         raise ApiError(response.status_code, "media_download")
     size = 0
-    with response, output.open("wb") as file:
-        for chunk in response.iter_content(1024 * 1024):
-            size += len(chunk)
-            if size > 95_000_000:
-                raise ValueError("Media exceeds 95 MB")
-            file.write(chunk)
+    try:
+        with response, output.open("wb") as file:
+            for chunk in response.iter_content(1024 * 1024):
+                size += len(chunk)
+                if size > 95_000_000:
+                    raise ValueError("Media exceeds 95 MB")
+                file.write(chunk)
+    except requests.RequestException:
+        raise ApiError(0, "media_download") from None
+
+
+def render_environment():
+    excluded = {"GH_TOKEN", "YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN",
+                "IG_TOKEN", "IG_USER_ID", "IG_SECRETS_WRITER"}
+    return {key: value for key, value in os.environ.items() if key not in excluded}
 
 
 def materialize(item, channel, output):
     if "command" in item:
         global render_initialized
         if not render_initialized and os.getenv("GITHUB_ACTIONS") == "true":
-            subprocess.run(["bash", "automation/setup_render.sh"], check=True, timeout=600)
+            subprocess.run(["bash", "automation/setup_render.sh"], check=True, timeout=600,
+                           env=render_environment())
             render_initialized = True
         command = [arg.format(seed=item["seed"], output=output) for arg in item["command"]]
-        subprocess.run(command, check=True, timeout=1200)
+        subprocess.run(command, check=True, timeout=1200, env=render_environment())
         return None
     value = item["video"]
     repo = os.environ["GITHUB_REPOSITORY"]
@@ -360,8 +372,6 @@ def run_slot(config, zone, state, key, platform, api, slot, test_source):
     # When both platforms share a slot, use the other platform's item first.
     selected = next((entry["key"] for entry in state.entries if entry["channel"] == key
                      and entry["slot"] == slot_id and entry["status"] in ("posted", "pending")), None)
-    from itertools import chain
-
     items = list(candidates(channel, test_source, platform))
     if selected:
         items = chain((item for item in items if item["key"] == selected),
@@ -388,7 +398,7 @@ def run_slot(config, zone, state, key, platform, api, slot, test_source):
                 if kind not in ("short", "micro"):
                     raise ValueError("Invalid Short QA kind")
                 subprocess.run(["python", "-I", "tools/qa.py", str(path), "--kind", kind],
-                               check=True, timeout=240)
+                               check=True, timeout=240, env=render_environment())
             except (ApiError, OSError, ValueError, subprocess.SubprocessError) as error:
                 entry["status"] = "rejected" if isinstance(error, subprocess.CalledProcessError) and "tools/qa.py" in error.cmd else "failed"
                 entry["reason"] = type(error).__name__
