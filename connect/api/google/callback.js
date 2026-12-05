@@ -1,4 +1,4 @@
-const {send,redirect,clearCookie,readState,channelConfig,callbackUrl,installationToken,saveYoutubeSecrets,writeSecret,fail}=require('../../_shared');
+const {send,redirect,clearCookie,readState,channelConfig,callbackUrl,installationToken,saveYoutubeSecrets,saveAppSecrets,writeSecret,fail}=require('../../_shared');
 async function body(r){return r.json().catch(()=>({}));}
 module.exports=async function handler(req,res){
   if(req.method!=='GET')return send(res,405,{error:'method_not_allowed'});
@@ -15,7 +15,7 @@ module.exports=async function handler(req,res){
     const channels=await body(identity);if(!identity.ok)throw new Error('youtube_identity_check_failed');
     const match=(channels.items||[]).find(c=>c.id===state.expected);
     if(!match)throw new Error('youtube_channel_mismatch');
-    const gh=await installationToken();await saveYoutubeSecrets(gh);await writeSecret(channel.youtube.refresh_token_secret,tokens.refresh_token,gh);
+    const gh=await installationToken();await saveAppSecrets(gh);await saveYoutubeSecrets(gh);await writeSecret(channel.youtube.refresh_token_secret,tokens.refresh_token,gh);
     clearCookie(res);return redirect(res,`/?connected=YouTube&channel=${encodeURIComponent(channel.name)}`);
   }catch(e){return fail(res,e);}
 };
