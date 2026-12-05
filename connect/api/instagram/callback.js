@@ -1,4 +1,4 @@
-const {send,redirect,clearCookie,readState,channelConfig,callbackUrl,installationToken,writeSecret,fail}=require('../../_shared');
+const {send,redirect,clearCookie,readState,channelConfig,callbackUrl,installationToken,saveAppSecrets,writeSecret,fail}=require('../../_shared');
 async function asJson(r){return r.json().catch(()=>({}));}
 module.exports=async function handler(req,res){
   if(req.method!=='GET')return send(res,405,{error:'method_not_allowed'});
@@ -14,7 +14,7 @@ module.exports=async function handler(req,res){
     const meUrl=new URL('https://graph.instagram.com/me');meUrl.search=new URLSearchParams({fields:'id,username',access_token:longToken.access_token});
     const meResponse=await fetch(meUrl);const me=await asJson(meResponse);
     if(!meResponse.ok||String(me.username||'').toLowerCase()!==state.expected)throw new Error('instagram_identity_mismatch');
-    const gh=await installationToken();
+    const gh=await installationToken();await saveAppSecrets(gh);
     await writeSecret(channel.instagram.token_secret,longToken.access_token,gh);
     await writeSecret(channel.instagram.user_id_secret,String(me.id),gh);
     clearCookie(res);return redirect(res,`/?connected=Instagram&channel=${encodeURIComponent(channel.name)}`);
