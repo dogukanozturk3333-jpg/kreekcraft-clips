@@ -89,3 +89,7 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
 - 2026-12-06 10:20Z: mt-001 PUBLISHED after the user re-verified YouTube in vidIQ: https://www.youtube.com/watch?v=S6-QMMkQfgA
   (public, Education, thumbnail via draft). vidIQ free plan = 3 YouTube uploads/day; 2 left until 08:00Z 12-07.
   Note: mv-001 trigger at 01:58Z 12-07 counts toward the 12-06 Pacific day (3rd of 3), which is fine.
+- 2026-12-06 11:20Z overall check (Zapier, no vidIQ credits). BWL: 43,362 views, 34 subs. Best: odd-one-out sDR6 4,322;
+  6÷2 Short 953 with 14 comments (the debate format works). Spot-the-difference Shorts are dead: 0-1 views after 4-9 h, so
+  stop that format. mt-001 long: 54 views in 1 h, the best start of any BWL long video. Box Pop YT: 17,481 views,
+  13 subs, still suppressed (tests 2-3 views; xs-001 2 views in 2 h). TikTok day 1: 259 views over 5 posts.
