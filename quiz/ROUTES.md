@@ -75,3 +75,6 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
   gp-104 scheduled 12:00Z.
 - 2026-12-06 user: "Çok yazmana gerek yok. Kredi harcamasın." Evening check (trig_01MBhX5u) now spends no vidIQ credits
   (no paid TikTok analytics) and sends only 1-2 short lines. Use paid stats calls only when the user asks.
+- 2026-12-06 user: "TikTok'a da çok yüklenmene gerek yok. O kanalı biraz rahat bırakalım." Box Pop TikTok: post LESS. After gp-104
+  (12:00Z today) nothing more is scheduled. No new TikTok stock or posts unless the user asks; at most an occasional
+  single post of a strong format (birth month). No automatic task posts to TikTok.
