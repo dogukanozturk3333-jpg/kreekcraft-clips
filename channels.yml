@@ -15,12 +15,6 @@ channels:
     times: ["10:00", "11:00", "12:00"]
     media_prefix: channel2/
     queues: [studio/bwl_queue.json, studio/vidiq_queue.json]
-    generator:
-      command: [python, "-I", channel2/brainpower.py, "{seed}", "{output}"]
-      seed_range: [70001, 79999]
-      title: "Your birth month = your 2027 brain power 🧠 #{seed}"
-      description: "What brain power did you get? Comment your month."
-      tags: [brain puzzle, birth month, brain warp lab]
     templates:
       title: "{title}"
       description: "{description}"
@@ -50,12 +44,6 @@ channels:
     times: ["10:00", "11:00", "12:00"]
     media_prefix: quiz/
     queues: [quiz/peekabox_queue.json]
-    generator:
-      command: [python, "-I", quiz/gift.py, "{seed}", "{output}"]
-      seed_range: [80001, 89999]
-      title: "Choose your gift 🎁 #{seed}"
-      description: "Pick a box and tell us what you got."
-      tags: [gift quiz, choose your gift, box pop quiz]
     templates:
       title: "{title}"
       description: "{description}"
