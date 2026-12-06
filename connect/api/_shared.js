@@ -57,17 +57,15 @@ function readState(req, provider) {
   if (state.provider !== provider || Date.now() - state.issued > 10 * 60 * 1000) throw new Error('oauth_state_expired');
   return state;
 }
-async function loadConfig(token) {
-  const url = `https://api.github.com/repos/${OWNER}/${REPO}/contents/channels.yml?ref=${encodeURIComponent(REF)}`;
-  const headers = {'Accept':'application/vnd.github+json','User-Agent':'kreekcraft-account-connect'};
-  if (token) headers.Authorization = `Bearer ${token}`;
-  const r = await fetch(url, {headers});
-  if (!r.ok) throw new Error('channel_config_http_' + r.status);
-  const file = await r.json();
-  return YAML.parse(Buffer.from(file.content, 'base64').toString('utf8'));
+function loadConfig() {
+  // Use the deployed, versioned channel mapping. The app intentionally has no
+  // Contents permission; identity changes require a new deployment.
+  try {
+    return YAML.parse(require('node:fs').readFileSync(require('node:path').join(__dirname,'../../channels.yml'),'utf8'));
+  } catch { throw new Error('channel_config_local_unavailable'); }
 }
 async function channelConfig(key) {
-  const config = await loadConfig(await installationToken());
+  const config = loadConfig();
   const channel = config.channels && config.channels[key];
   if (!channel) throw new Error('channel_not_found');
   return {key, channel};
@@ -76,7 +74,7 @@ async function accounts() {
   const githubConfigured=Boolean(process.env.GITHUB_APP_ID && process.env.GITHUB_APP_INSTALLATION_ID && process.env.GITHUB_APP_PRIVATE_KEY);
   const baseConfigured=Boolean(process.env.PUBLIC_BASE_URL && process.env.STATE_HMAC_KEY && githubConfigured);
   const token = githubConfigured ? await installationToken() : null;
-  const config = await loadConfig(token);
+  const config = loadConfig();
   let names = new Set();
   if (token) {
     const h = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/actions/secrets?per_page=100`, {
