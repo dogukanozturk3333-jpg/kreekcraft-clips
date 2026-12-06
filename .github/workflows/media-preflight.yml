@@ -1,0 +1,87 @@
+name: Private media preflight
+on:
+  push:
+    branches: [claude/kreekcraft-gta6-clips-s43raw]
+    paths:
+      - '.github/workflows/media-preflight.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: studio-media-preflight
+  cancel-in-progress: false
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - channel: bwl
+            generator: channel2/brainpower.py
+            seed: 70001
+          - channel: boxpop
+            generator: quiz/gift.py
+            seed: 80001
+    env:
+      KOKORO_DIR: ${{ github.workspace }}/.kokoro-models
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /channels.yml
+            /automation/
+            /tools/qa.py
+            /studio/art/brainwarplab-logo.png
+            /quiz/brand/boxpopquiz-logo.png
+            /ambient/img/short-fireplace.jpg
+            /quiz/*.py
+            /channel2/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install local render dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-color-emoji fonts-inter fontconfig espeak-ng libsndfile1
+          python -m pip install -r automation/requirements.txt
+          bash automation/setup_render.sh
+      - name: Verify publish is disabled and private test plan is isolated
+        env:
+          CHANNEL: ${{ matrix.channel }}
+        run: |
+          python - <<'PY'
+          import os, sys
+          sys.path.insert(0, 'automation')
+          import publisher
+          cfg, zone = publisher.settings()
+          key = os.environ['CHANNEL']
+          assert not cfg['channels'][key]['enabled'], 'Automatic publishing must stay off during preflight'
+          assert not publisher.plan(cfg, 'publish', key, 'generator')
+          rows = publisher.plan(cfg, 'test', key, 'generator')
+          assert len(rows) == 1 and rows[0]['channel'] == key and rows[0]['render']
+          assert not rows[0]['ig_token'] and not rows[0]['ig_user']
+          print('Private test plan verified; no platform requests made')
+          PY
+      - name: Generate and validate actual short
+        env:
+          GENERATOR: ${{ matrix.generator }}
+          SEED: ${{ matrix.seed }}
+          CHANNEL: ${{ matrix.channel }}
+        run: |
+          mkdir -p preflight
+          python -I "$GENERATOR" "$SEED" "preflight/$CHANNEL.mp4"
+          python -I tools/qa.py "preflight/$CHANNEL.mp4" --kind short --sheet "preflight/$CHANNEL.qa.jpg"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: preflight-${{ matrix.channel }}
+          path: preflight/
+          if-no-files-found: ignore
+          retention-days: 1
