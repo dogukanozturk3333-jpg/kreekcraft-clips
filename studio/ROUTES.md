@@ -86,3 +86,6 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
 - 2026-12-06 10:05Z: mt-001 draft ready in vidIQ (post 8c14403c-ba5a-4116-9aed-ada5ddee3d8f rev 322f8eab, upload e23b7e7b,
   thumb image 0b8813ac). Publish blocked: YouTube verification (MFA) is needed. Waiting for the user, then
   publish again with the same postId/revision (safe, no double post). BWL 24 h count at 10:00Z = 5.
+- 2026-12-06 10:20Z: mt-001 PUBLISHED after the user re-verified YouTube in vidIQ: https://www.youtube.com/watch?v=S6-QMMkQfgA
+  (public, Education, thumbnail via draft). vidIQ free plan = 3 YouTube uploads/day; 2 left until 08:00Z 12-07.
+  Note: mv-001 trigger at 01:58Z 12-07 counts toward the 12-06 Pacific day (3rd of 3), which is fine.
