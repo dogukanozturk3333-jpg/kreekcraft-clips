@@ -69,3 +69,5 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
 - 2026-12-06 07:45 UTC BWL stats: debate db-000 953 views/14 comments (6 h), odd-one-out sDR6FUU_ITI 2,585, xmas odd 2,048, brainpower 1,328.
 
 - 2026-12-06: deleted BWL duplicate YrIjkV0AXpY (private, 0 views; original bDOkxkiz1HQ kept) at user request, via Zapier youtube_make_api_mutating_request DELETE.
+
+- BACKLOG (12-06, user: "sonra deneyebiliriz"): BWL long-form test, 8-10 min, 30 debate-style equations, rising difficulty, explained answers; Shorts link to it. Reason: education long-form RPM ~10 USD vs Shorts a fraction. Do not start until the user says go.
