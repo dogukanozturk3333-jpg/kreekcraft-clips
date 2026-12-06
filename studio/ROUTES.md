@@ -79,3 +79,7 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
   mv-001 12-07 01:58 UTC (send_later). Today's 08:35 BWL Shorts run skipped (24 h count: 5 + Metricool 15:00 mmath-005 + 21:30 xodd-001).
   Old long-form numbers for comparison: Ep.1–4 compilations 5–31 views; 50-level videos 118–150.
   Metricool brand 6995923 is NOT reachable by the connector now (403) — its Dec posts still go out on their own.
+- 2026-12-06 09:09Z: user asked to bring mt-001 forward to 13:00 Istanbul (Sunday). Trigger trig_01P2JYwW7ncKH2KGeXCcu45U moved 18:40Z → 10:00Z.
+  The user offered to push today's BWL Shorts to tomorrow, but Metricool brand 6995923 still returns 403, so I can't move
+  mmath-005 (15:00 Istanbul) or xodd-001 (21:30 Istanbul). With xodd-001 that makes ~8 BWL YT uploads in the rolling 24 h,
+  so its YouTube copy may be refused. The user can move it in the Metricool app.
