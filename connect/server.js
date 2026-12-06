@@ -15,7 +15,7 @@ function equal(a,b) {
   return crypto.timingSafeEqual(crypto.createHash('sha256').update(a).digest(), crypto.createHash('sha256').update(b).digest());
 }
 function authorized(header, password) {
-  if (typeof password !== 'string' || password.length < 24 || typeof header !== 'string' || !header.startsWith('Basic ')) return false;
+  if (typeof password !== 'string' || password.length < 10 || typeof header !== 'string' || !header.startsWith('Basic ')) return false;
   const supplied = Buffer.from(header.slice(6), 'base64').toString('utf8');
   return equal(supplied, 'admin:' + password);
 }
@@ -31,7 +31,7 @@ function createServer({env = process.env, handlers = routes, load = require} = {
     try {
       const url = new URL(req.url,'http://localhost');
       if(url.pathname === '/health') return send(200,'ok');
-      if (!env.CONNECT_ADMIN_PASSWORD || env.CONNECT_ADMIN_PASSWORD.length < 24)
+      if (!env.CONNECT_ADMIN_PASSWORD || env.CONNECT_ADMIN_PASSWORD.length < 10)
         return send(503,'Administrator access is not configured.');
       if (!authorized(req.headers.authorization,env.CONNECT_ADMIN_PASSWORD)) {
         res.setHeader('WWW-Authenticate','Basic realm="Channel Connect", charset="UTF-8"');
