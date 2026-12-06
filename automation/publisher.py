@@ -112,8 +112,7 @@ def plan(config, action, selected, test_source):
             eligible = channel["enabled"] and ig["enabled"]
         if not eligible:
             continue
-        row = {"channel": key, "render": action in ("publish", "test") and
-               bool(channel.get("generator")) and (action != "test" or test_source == "generator")}
+        row = {"channel": key, "render": False}
         for column, (platform, field) in SECRET_FIELDS.items():
             use_yt = platform == "youtube" and (action == "test" or action == "publish" and yt["enabled"])
             use_ig = platform == "instagram" and action in ("publish", "rotate") and ig["enabled"]
@@ -247,16 +246,7 @@ def candidates(channel, test_source=None, platform="youtube"):
                 continue
             yielded.add(key)
             yield {**item, "video": video}
-    generator = channel.get("generator")
-    if generator and test_source != "queue":
-        command_id = hashlib.sha256(json.dumps(generator["command"]).encode()).hexdigest()[:10]
-        start, end = generator["seed_range"]
-        if not any("{seed}" in argument for argument in generator["command"]):
-            end = start
-        for seed in range(start, end + 1):
-            yield {**generator, "key": f"gen-{command_id}-{seed}", "seed": seed,
-                   "title": generator["title"].format(seed=seed),
-                   "description": generator["description"].format(seed=seed)}
+
 
 
 def metadata_for(item, channel):
@@ -528,7 +518,7 @@ def main():
     parser.add_argument("action", choices=["plan", "publish", "test", "rotate", "report"])
     parser.add_argument("--channel", default="")
     parser.add_argument("--operation", choices=["publish", "test", "rotate", "report"], default="publish")
-    parser.add_argument("--test-source", choices=["queue", "generator"], default="generator")
+    parser.add_argument("--test-source", choices=["queue"], default="queue")
     args = parser.parse_args()
     config, zone = settings()
     if args.action == "plan":
