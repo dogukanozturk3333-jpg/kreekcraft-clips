@@ -22,8 +22,8 @@ on:
       test_source:
         description: Private YouTube test source
         type: choice
-        options: [generator, queue]
-        default: generator
+        options: [queue]
+        default: queue
 
 concurrency:
   group: studio-social-publishing
@@ -64,7 +64,7 @@ jobs:
           EVENT_CRON: ${{ github.event.schedule }}
           MANUAL_OPERATION: ${{ inputs.operation }}
           SELECTED_CHANNEL: ${{ inputs.channel }}
-          TEST_SOURCE: ${{ inputs.test_source || 'generator' }}
+          TEST_SOURCE: ${{ inputs.test_source || 'queue' }}
         run: |
           case "$EVENT_CRON" in
             '41 8 * * 1') operation=report ;;
@@ -130,7 +130,7 @@ jobs:
       - env:
           CHANNEL: ${{ matrix.channel }}
           OPERATION: ${{ needs.plan.outputs.operation }}
-          TEST_SOURCE: ${{ inputs.test_source || 'generator' }}
+          TEST_SOURCE: ${{ inputs.test_source || 'queue' }}
           GH_TOKEN: ${{ github.token }}
           YT_CLIENT_ID: ${{ secrets[matrix.yt_id] }}
           YT_CLIENT_SECRET: ${{ secrets[matrix.yt_client] }}
