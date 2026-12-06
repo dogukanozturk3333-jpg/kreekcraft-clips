@@ -78,3 +78,10 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - 2026-12-06 user: "TikTok'a da çok yüklenmene gerek yok. O kanalı biraz rahat bırakalım." Box Pop TikTok: post LESS. After gp-104
   (12:00Z today) nothing more is scheduled. No new TikTok stock or posts unless the user asks; at most an occasional
   single post of a strong format (birth month). No automatic task posts to TikTok.
+
+## 2026-12-06 SEO + new thumbnails (Zapier 025394bc, all 200 OK)
+- JB-QKrookB8: "Choose Your Christmas Gift 🎁 30 Mystery Box Rounds | Red, Green or Gold? Legendary or Oops?" + thumbs_pro/gift01.jpg
+- JMhJk5c3z1I: "Pick One Christmas Box 🎄 30 NEW Mystery Gift Rounds | Unicorn or Lump of Coal?" ("Part 2" removed) + gift02.jpg
+- VgfJAHzjMJY: title kept, thumbnail xs001.jpg
+- Shorts got unique titles (dup titles removed): soKpBPVxKMg, su_E9-jryj0, zkstq2JRSZ4, N2NQ5wfmNFA, klwp7llLQcA
+- Compare views on 12-09 / 12-13.
