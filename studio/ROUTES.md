@@ -93,3 +93,7 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
   6÷2 Short 953 with 14 comments (the debate format works). Spot-the-difference Shorts are dead: 0-1 views after 4-9 h, so
   stop that format. mt-001 long: 54 views in 1 h, the best start of any BWL long video. Box Pop YT: 17,481 views,
   13 subs, still suppressed (tests 2-3 views; xs-001 2 views in 2 h). TikTok day 1: 259 views over 5 posts.
+- 2026-12-06 user: "Önemli olan videoların çokluğu değil. En sonki kalitede yaptığımız videolar." QUALITY OVER QUANTITY.
+  Priority from now on: new videos at the quality of the latest work (mt-001/mv-001 long-form, the 6÷2 debate Short,
+  odd-one-out sDR6-style, harder questions that start debates). From the old backlog, use only the formats that work
+  (db-* debate, odd-*); leave txt/col/illusion/spot-the-difference unless there is a gap. Fewer, better uploads are fine.
