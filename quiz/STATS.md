@@ -1,0 +1,6 @@
+
+## 2026-12-06 07:45 UTC — Box Pop YouTube suppressed
+- 12-02 uploads: 850 / 1,028 / 1,001 / 1,116 / 865 views. Every upload from 12-03 07:00 UTC on: 7-10 views (5 that day).
+- Tests 12-06 (~6 h old): bm-009 wP-p_Fw6ktI 2 views, gp-002 uGp9J5fES0c 2 views. Settings fine (madeForKids false, cat 24, en).
+- Decision: Box Pop YouTube uploads paused (evening task only reads stats and reports). Box Pop stock goes to TikTok @boxpopquiz.
+- TikTok 12-06 first hours: gp-101 29, bm-010 50, gp-102 17 views.
