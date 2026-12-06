@@ -87,7 +87,7 @@ bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W
 BG = Image.blend(bg, Image.new('RGB', (W, H), (10, 8, 20)), 0.25).convert('RGBA')
 FLAKES = [(random.Random(300 + k).random(), random.Random(700 + k).random(), 1 + k % 2, 2 + k % 3) for k in range(45)]
 
-T0, PICK, OPEN_EACH, END = 0.5, 4.0, 1.8, 2.2
+T0, PICK, OPEN_EACH, END = 1.5, 4.0, 1.8, 2.2
 t_pick = T0; t_open = [T0 + PICK + i * OPEN_EACH for i in range(4)]; t_end = t_open[-1] + OPEN_EACH; T = t_end + END
 
 def st(d, xy, s, f, c):
@@ -148,7 +148,7 @@ if '--preview' in sys.argv:
 au = Audio(T)
 au.music_bed(T, intense_from=t_pick + PICK - 2, bpm=122, prog=((60, 64, 67), (65, 69, 72), (67, 71, 74), (60, 64, 67)))
 bell = lambda g=0.5: tone(1568, 1.2, 4, 0.16 * g) + tone(2093, 1.2, 5, 0.10 * g) + tone(3136, 1.2, 7, 0.05 * g)
-au.sfx_at(0.05, bell(1.0)); au.say(0.1, 'Choose your gift! One, two, three, or four?', voice='am_santa', speed=1.12)
+au.sfx_at(0.05, bell(1.0)); au.say(0.1, 'Ho ho ho! Choose your gift! One, two, three, or four?', voice='am_santa', speed=1.12)
 for i in range(4): au.sfx_at(0.1 + i * 0.1, pop(0.18))
 for s_ in range(1, int(PICK)): au.sfx_at(t_pick + s_, heartbeat(0.45) if PICK - s_ <= 2 else tick())
 for i, (tier, _, name) in enumerate(PRIZE):
