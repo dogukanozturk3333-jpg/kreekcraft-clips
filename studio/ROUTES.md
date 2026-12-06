@@ -67,3 +67,5 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
   check estimate_only first, pick the cheapest model that looks good, generations_count 1, reuse every scene/asset for several videos.
   Goal: keep formats fresh (new scenes, new prize sets) rather than making many images.
 - 2026-12-06 07:45 UTC BWL stats: debate db-000 953 views/14 comments (6 h), odd-one-out sDR6FUU_ITI 2,585, xmas odd 2,048, brainpower 1,328.
+
+- 2026-12-06: deleted BWL duplicate YrIjkV0AXpY (private, 0 views; original bDOkxkiz1HQ kept) at user request, via Zapier youtube_make_api_mutating_request DELETE.
