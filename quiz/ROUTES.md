@@ -70,3 +70,6 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
   them harder: start at medium, keep the easy level short (or drop it), make the hard level truly hard, and add a few
   "most people get this wrong" questions that people argue about in the comments.
 - 2026-12-06 user feedback 2: the 8 s answer timer in xs-001 feels too long. Use ~5 s on easy/medium and ~6 s on hard in the next long videos.
+- 2026-12-06 11:07Z TikTok stats (first day, 5 posts, 259 views total): bm-010 105 views/2 likes, gp-101 55, gp-102 43 (1 comment),
+  gp-103 37/2 likes, bm-011 19 (1.5 h old). No follower count: vidIQ's TikTok account stats are still waiting for platform approval.
+  gp-104 scheduled 12:00Z.
