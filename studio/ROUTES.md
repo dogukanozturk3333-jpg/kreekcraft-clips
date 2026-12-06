@@ -56,3 +56,9 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
   3 code-made differences (red→green object, mirrored patch, cloned-away patch), 14 s. sdp-001 10:00, sdp-002 14:00, sdp-003 19:00 Istanbul,
   YouTube + Instagram via vidIQ (posts c5a3f1e1, c4434496, a63170ab; YT 67b5P1oz_zc, tVdqYEPMzIA, A0dle1fC4gE verified private+publishAt).
   vidIQ YouTube quota for the day used (3/3). Scene images cost 12 vidIQ credits each. ElevenLabs images can't be downloaded here (host blocked).
+- 2026-12-06 05:45: VOICES — ElevenLabs now reachable (host elevenlabsusercontent.com allowed by the user). Lines are made with the ElevenLabs
+  connector as ONE take per batch, then cut with tools/el_fetch.py into voices/<name>/<key>.mp3. channel2/bwlkit.el_line() maps
+  am_michael -> voices/ethan (Ethan – Energetic YouTube Narrator, uB5dGadiIOtRLnqbQl9M) and am_santa -> voices/santa (Mr. Claus,
+  uDsPstFWFBUXjIBimV7s, played at 1.12x). A line that is not cached falls back to Kokoro (log line "[voice] not cached").
+  New lines: generate one take (eleven_v4, generations_count 1), poll it, run el_fetch.py with the exact line texts, commit voices/.
+  Data 12-06: debate db-000 = 527 views + 11 comments in its first hour (best start ever); odd-one-out 4 s = 2,038 / 1,470.

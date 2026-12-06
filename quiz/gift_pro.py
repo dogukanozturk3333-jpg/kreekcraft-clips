@@ -87,7 +87,7 @@ bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W
 BG = Image.blend(bg, Image.new('RGB', (W, H), (10, 8, 20)), 0.25).convert('RGBA')
 FLAKES = [(random.Random(300 + k).random(), random.Random(700 + k).random(), 1 + k % 2, 2 + k % 3) for k in range(45)]
 
-T0, PICK, OPEN_EACH, END = 0.5, 4.0, 1.6, 2.2
+T0, PICK, OPEN_EACH, END = 0.5, 4.0, 1.8, 2.2
 t_pick = T0; t_open = [T0 + PICK + i * OPEN_EACH for i in range(4)]; t_end = t_open[-1] + OPEN_EACH; T = t_end + END
 
 def st(d, xy, s, f, c):
@@ -154,7 +154,7 @@ for s_ in range(1, int(PICK)): au.sfx_at(t_pick + s_, heartbeat(0.45) if PICK - 
 for i, (tier, _, name) in enumerate(PRIZE):
     au.sfx_at(t_open[i], whoosh(0.35, 0.22)); au.sfx_at(t_open[i] + 0.15, chime(0.9) if tier != 'OOPS!' else tone(220, 0.5, 6, 0.25))
     if tier == 'LEGENDARY': au.sfx_at(t_open[i] + 0.2, bell(0.7))
-    au.say(t_open[i] + 0.35, f"{i + 1}: {name.lower()}{'!' if tier != 'OOPS!' else '... oops!'}", voice='am_santa', speed=1.2)
+    au.say(t_open[i] + 0.25, f"{name.capitalize()}{'!' if tier != 'OOPS!' else '... oops!'}", voice='am_santa', speed=1.2)
 au.say(t_end + 0.1, 'What did you get? Tell me in the comments!', voice='am_santa', speed=1.12)
 wav = OUT + '.wav'; au.write(wav)
 enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),

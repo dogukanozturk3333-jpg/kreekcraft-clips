@@ -117,7 +117,7 @@ if '--preview' in sys.argv:
 au = Audio(T)
 au.music_bed(T, intense_from=T_OPEN0, bpm=124, prog=((60, 64, 67), (65, 69, 72), (67, 71, 74), (60, 64, 67)))
 bell = lambda g=0.5: tone(1568, 1.2, 4, 0.16 * g) + tone(2093, 1.2, 5, 0.10 * g) + tone(3136, 1.2, 7, 0.05 * g)
-au.sfx_at(0.05, bell(1.0)); au.say(0.15, 'New year, new brain! Your birth month is your brain power for 2027. Find your month!', voice='am_michael', speed=1.08)
+au.sfx_at(0.05, bell(1.0)); au.say(0.15, 'New year, new brain! Your birth month is your brain power for twenty twenty-seven. Find your month!', voice='am_michael', speed=1.08)
 for i in range(12): au.sfx_at(T_IN + i * 0.06, pop(0.1))
 for i, (tier, em, label) in enumerate(prizes):
     au.sfx_at(t_open[i] + 0.12, chime(0.55) if tier != 'OOPS!' else tone(220, 0.35, 6, 0.18))

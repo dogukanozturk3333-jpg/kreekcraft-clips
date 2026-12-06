@@ -353,8 +353,10 @@ from kokoro_onnx import Kokoro
 import bwlkit; kk = bwlkit.kokoro()
 voice = np.zeros_like(mix)
 def say(at, txt):
-    s, sr = kk.create(txt, voice='am_michael', speed=1.1, lang='en-us')
-    s = cv2.resize(s.astype(np.float32)[None, :], (int(len(s) * SR / sr), 1), interpolation=cv2.INTER_LINEAR)[0]
+    s = bwlkit.el_line(txt, 'am_michael')
+    if s is None:
+        s, sr = kk.create(txt, voice='am_michael', speed=1.1, lang='en-us')
+        s = cv2.resize(s.astype(np.float32)[None, :], (int(len(s) * SR / sr), 1), interpolation=cv2.INTER_LINEAR)[0]
     put(voice, at, s, 1.0)
 lines = {0: 'Find the odd one out!', 1: 'Level two.', 2: 'Level three. This one is tricky.'}
 if MICRO: lines = {0: 'Find the odd one out in six seconds!' if not XMAS else 'Christmas edition! Find the odd one out in six seconds!'}

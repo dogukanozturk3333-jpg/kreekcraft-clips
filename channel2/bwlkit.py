@@ -118,6 +118,27 @@ def kokoro(threads=2):
     return Kokoro.from_session(sess, f'{KOKORO}/voices.bin')
 
 
+# ElevenLabs voice lines, made through the ElevenLabs connector and cached in voices/<name>/ (tools/el_fetch.py).
+# A Kokoro voice maps to an ElevenLabs voice; a line that is not cached falls back to Kokoro, so renders never break.
+EL_MAP = {'am_michael': 'ethan', 'am_santa': 'santa'}
+EL_TEMPO = {'santa': 1.12}
+EL_DIR = os.path.join(HERE, '..', 'voices')
+def el_key(txt):
+    import hashlib; return hashlib.sha1(' '.join(txt.lower().split()).encode()).hexdigest()[:16]
+def el_line(txt, voice):
+    name = EL_MAP.get(voice, voice[3:] if voice.startswith('el:') else None)
+    if not name or os.environ.get('BWL_KOKORO'): return None
+    f = os.path.join(EL_DIR, name, el_key(txt) + '.mp3')
+    if not os.path.exists(f):
+        print(f'[voice] not cached ({name}): {txt!r} -> Kokoro'); return None
+    tempo = EL_TEMPO.get(name, 1.0)
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-af', f'atempo={tempo}', '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'],
+                         capture_output=True, check=True).stdout
+    s = np.frombuffer(raw, np.float32).copy()
+    env = np.convolve(np.abs(s), np.ones(441) / 441, 'same'); on = np.where(env > 0.03 * env.max())[0]   # trim the pauses
+    if len(on): s = s[max(0, on[0] - int(0.03 * SR)): on[-1] + int(0.06 * SR)]
+    return s
+
 class Audio:
     def __init__(self, T):
         self.T = T; n = int((T + 1) * SR)
@@ -132,9 +153,11 @@ class Audio:
     def sfx_at(self, at, s, g=1.0): self._put(self.sfx, at, s, g)
 
     def say(self, at, txt, speed=1.1, voice='am_michael'):
-        if self._k is None: self._k = kokoro()
-        s, sr = self._k.create(txt, voice=voice, speed=speed, lang='en-us')
-        s = cv2.resize(s.astype(np.float32)[None, :], (int(len(s) * SR / sr), 1), interpolation=cv2.INTER_LINEAR)[0]
+        s = el_line(txt, voice)
+        if s is None:
+            if self._k is None: self._k = kokoro()
+            s, sr = self._k.create(txt, voice=voice, speed=speed, lang='en-us')
+            s = cv2.resize(s.astype(np.float32)[None, :], (int(len(s) * SR / sr), 1), interpolation=cv2.INTER_LINEAR)[0]
         self._put(self.voice, at, s); return len(s) / SR
 
     def music_bed(self, end_t, intense_from=None, bpm=112, prog=((60, 64, 67), (57, 60, 64), (53, 57, 60), (55, 59, 62))):
