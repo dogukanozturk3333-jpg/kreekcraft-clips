@@ -83,3 +83,6 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
   The user offered to push today's BWL Shorts to tomorrow, but Metricool brand 6995923 still returns 403, so I can't move
   mmath-005 (15:00 Istanbul) or xodd-001 (21:30 Istanbul). With xodd-001 that makes ~8 BWL YT uploads in the rolling 24 h,
   so its YouTube copy may be refused. The user can move it in the Metricool app.
+- 2026-12-06 10:05Z: mt-001 draft ready in vidIQ (post 8c14403c-ba5a-4116-9aed-ada5ddee3d8f rev 322f8eab, upload e23b7e7b,
+  thumb image 0b8813ac). Publish blocked: YouTube verification (MFA) is needed. Waiting for the user, then
+  publish again with the same postId/revision (safe, no double post). BWL 24 h count at 10:00Z = 5.
