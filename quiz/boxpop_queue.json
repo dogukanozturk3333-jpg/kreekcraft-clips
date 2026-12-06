@@ -1,0 +1,62 @@
+{
+ "channel": "Box Pop Quiz (YouTube UC4jx0jZu365lmidlEBxr0pA)",
+ "route": "Zapier YouTube connection 025394bc-f093-82ad-bc07-e170c03cef4b",
+ "rules": [
+  "Max 2 YouTube uploads per day, never two of the same format back to back.",
+  "Never upload a file twice; check tools/uploaded.tsv and the channel's uploads first.",
+  "If fewer than 3 todo items remain, render new ones (quiz/birthmonth.py with new seeds; later new formats), QA with tools/qa.py, commit and append here."
+ ],
+ "items": [
+  {
+   "key": "bm-010",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/8d14ab6/quiz/birthmonth/bm-010.mp4",
+   "title": "Which Birth Month Got the Best Gift? 👑🎁 #shorts #birthmonth",
+   "description": "Which month got the best gift? 👑 Find yours and tag someone born in the same month 🎁\n\n#shorts #birthmonth #christmasgift #chooseyourgift",
+   "tags": [
+    "birth month",
+    "your birth month your gift",
+    "christmas gift",
+    "birth month gift",
+    "choose your gift",
+    "santa gift",
+    "christmas quiz"
+   ],
+   "status": "todo",
+   "note": "never on YouTube (Metricool failed 12-04)"
+  },
+  {
+   "key": "bm-011",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/8d14ab6/quiz/birthmonth/bm-011.mp4",
+   "title": "Your Birth Month Decides Your Christmas Gift 🎅 Compare With a Friend! #shorts",
+   "description": "Your birth month decides your Christmas gift 🎅 Send this to your bestie and compare 😂🎁\n\n#shorts #birthmonth #christmasgift #chooseyourgift",
+   "tags": [
+    "birth month",
+    "your birth month your gift",
+    "christmas gift",
+    "birth month gift",
+    "choose your gift",
+    "santa gift",
+    "christmas quiz"
+   ],
+   "status": "todo",
+   "note": "never on YouTube (Metricool failed 12-04)"
+  },
+  {
+   "key": "bm-012",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/8d14ab6/quiz/birthmonth/bm-012.mp4",
+   "title": "Legendary or Lump of Coal? 🎁 Find Your Birth Month #shorts",
+   "description": "Find your birth month 👀 Legendary or lump of coal? Tag a friend born in your month 🎁\n\n#shorts #birthmonth #christmasgift #chooseyourgift",
+   "tags": [
+    "birth month",
+    "your birth month your gift",
+    "christmas gift",
+    "birth month gift",
+    "choose your gift",
+    "santa gift",
+    "christmas quiz"
+   ],
+   "status": "todo",
+   "note": "never on YouTube (Metricool failed 12-04)"
+  }
+ ]
+}
