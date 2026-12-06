@@ -4,3 +4,8 @@
 - Tests 12-06 (~6 h old): bm-009 wP-p_Fw6ktI 2 views, gp-002 uGp9J5fES0c 2 views. Settings fine (madeForKids false, cat 24, en).
 - Decision: Box Pop YouTube uploads paused (evening task only reads stats and reports). Box Pop stock goes to TikTok @boxpopquiz.
 - TikTok 12-06 first hours: gp-101 29, bm-010 50, gp-102 17 views.
+
+## 2026-12-06 15:50Z planning run
+- Still suppressed: everything since 12-03 07:00Z at 2-10 views (incl. xs-001 long 2 views in 7 h). Pre-12-03 Shorts stable 850-1,116.
+- Longs: JB-QK 17, JMhJ 18 (new SEO titles + thumbnails today, check 12-09).
+- YouTube stays paused; no new Box Pop uploads. Nothing rendered.

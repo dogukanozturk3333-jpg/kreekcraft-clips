@@ -28,3 +28,12 @@ Takeaway: Christmas odd-one-out + colour/motion illusions + micro math with a co
 Holding up: micro math "Comment Your Answer" 1053, mib "Yellow Dots VANISH" 974, xmodd 912, munker-02 908, Christmas math 827; new Christmas math wrppUjxJRnI 280 in 5 h.
 WARNING: three recent Shorts stuck at 1–3 views — usnSAx0i0Dg (odd-029, public 09:00Z today), bxGw9QayyEQ (odd-027, Metricool 11-30 20:31Z), HKbKmL1NzhA (mmath-001, 11-30 19:00Z).
 Possible causes: Shorts feed not picking them up after the 11-29 upload-limit incident / similar 3-level odd-one-out loops; watch the next ones before adding more 3-level loops.
+
+## 2026-12-06 15:50Z planning run (Zapier, no vidIQ credits)
+- Breakout: sDR6FUU_ITI "Find the Odd One Out in 4 Seconds" 6,014 (56 likes) in 21 h; Christmas odd S3gC 2,061. Odd-one-out = #1 format.
+- Debate math r93 "6÷2(1+2)" 953 / 14 comments; birth-month brain power 1,337; emoji math ~650-1,100.
+- mt-001 long 119 views in 5.5 h (best BWL long start). Old longs 7-121.
+- Dead: every spot-the-difference Short 0-5 views (A0dle, 67b5, tVdq) → format dropped. Metricool emoji math M4si 0 views in 3.7 h:
+  7 BWL uploads in the last 24 h → watch for a Box-Pop-style slowdown; no extra BWL Shorts beyond Metricool + mv-001 tonight.
+- Stock: Metricool posts 1 Short/day until 12-17, Ep5/Ep6 scheduled 12-08/12-11, mv-001 at 01:58Z → ≥5 days covered, nothing rendered.
+- Trend scan skipped (credits). Next: new odd-one-out (sDR6 style) + debate math at the latest quality.
