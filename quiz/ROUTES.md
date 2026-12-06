@@ -53,3 +53,6 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - 2026-12-06 05:07: NEW PREMIUM FORMAT quiz/gift_pro.py — AI 3D assets (quiz/assets: bg.jpg stage, boxes.png 4 boxes, items.png 12 prizes in a 3x4 grid,
   made with vidIQ image_generate), 13 s. gp-002 YouTube public uGp9J5fES0c (Zapier). gp-001/003/004 at the top of quiz/boxpop_queue.json.
   ElevenLabs outputs cannot be downloaded in this environment (elevenlabsusercontent.com blocked) — assets come from vidIQ (S3 URLs work).
+- 2026-12-06 05:17 (user temporarily switched vidIQ to Box Pop): 6 Box Pop Reels published now via vidIQ Instagram (29311737628494564), all completed:
+  gp-001 DglwuKVtL1k, gp-002 DglwuIEO-As, gp-003 DglwupaupS3, gp-004 DglwuUkgp8B, bm-009 DglwuOrTiv0, bm-010 Dglwue1ujEj (instagram.com/reel/<id>).
+  Box Pop YouTube via vidIQ needs YouTube MFA — not sent; Box Pop YouTube stays on Zapier. vidIQ must be switched back to @brainwarplab before 10:00 Istanbul.
