@@ -65,7 +65,7 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
   Profile: name Box Pop Quiz, bio "Pick a box 🎁 New gift challenge daily 🎄 YT & IG: @boxpopquiz" (YouTube link field not offered yet).
 - 2026-12-06 09:01Z: NEW LONG CONCEPT xs-001 "Guess the Christmas Song by Emoji" (40 songs, 3 levels, Santa voice, 8:10)
   uploaded public to Box Pop YouTube via Zapier at user request: https://www.youtube.com/watch?v=VgfJAHzjMJY (thumbnail set, cat 24).
-  Box Pop Shorts stay paused; watch this one's views before making Part 2 (e.g. movies / Disney songs by emoji).
+  Box Pop Shorts stay paused. Do NOT track or report xs-001 views on my own; check them only when the user asks.
 - 2026-12-06 user feedback: Box Pop questions are probably too easy, which may be why it isn't growing. From now on make
   them harder: start at medium, keep the easy level short (or drop it), make the hard level truly hard, and add a few
   "most people get this wrong" questions that people argue about in the comments.
