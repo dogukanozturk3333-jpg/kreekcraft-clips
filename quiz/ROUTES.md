@@ -69,3 +69,4 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - 2026-12-06 user feedback: Box Pop questions are probably too easy, which may be why it isn't growing. From now on make
   them harder: start at medium, keep the easy level short (or drop it), make the hard level truly hard, and add a few
   "most people get this wrong" questions that people argue about in the comments.
+- 2026-12-06 user feedback 2: the 8 s answer timer in xs-001 feels too long. Use ~5 s on easy/medium and ~6 s on hard in the next long videos.
