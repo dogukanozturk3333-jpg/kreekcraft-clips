@@ -54,6 +54,8 @@ function createServer({env = process.env, handlers = routes, load = require} = {
 }
 if(require.main===module) {
   if(!process.env.PUBLIC_BASE_URL && process.env.RENDER_EXTERNAL_URL) process.env.PUBLIC_BASE_URL=process.env.RENDER_EXTERNAL_URL;
-  createServer().listen(Number(process.env.PORT || 3000),'0.0.0.0');
+  createServer().listen(Number(process.env.PORT || 3000),'0.0.0.0',()=>{
+    require('./api/accounts').check().catch(()=>{});
+  });
 }
 module.exports={createServer,authorized};
