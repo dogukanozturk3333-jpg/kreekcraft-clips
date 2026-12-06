@@ -57,31 +57,32 @@ function readState(req, provider) {
   if (state.provider !== provider || Date.now() - state.issued > 10 * 60 * 1000) throw new Error('oauth_state_expired');
   return state;
 }
-async function channelConfig(key) {
+async function loadConfig(token) {
   const url = `https://api.github.com/repos/${OWNER}/${REPO}/contents/channels.yml?ref=${encodeURIComponent(REF)}`;
-  const r = await fetch(url, {headers:{'Accept':'application/vnd.github+json','User-Agent':'kreekcraft-account-connect'}});
-  if (!r.ok) throw new Error('channel_config_unavailable');
+  const headers = {'Accept':'application/vnd.github+json','User-Agent':'kreekcraft-account-connect'};
+  if (token) headers.Authorization = `Bearer ${token}`;
+  const r = await fetch(url, {headers});
+  if (!r.ok) throw new Error('channel_config_http_' + r.status);
   const file = await r.json();
-  const config = YAML.parse(Buffer.from(file.content, 'base64').toString('utf8'));
+  return YAML.parse(Buffer.from(file.content, 'base64').toString('utf8'));
+}
+async function channelConfig(key) {
+  const config = await loadConfig(await installationToken());
   const channel = config.channels && config.channels[key];
   if (!channel) throw new Error('channel_not_found');
   return {key, channel};
 }
 async function accounts() {
-  const url = `https://api.github.com/repos/${OWNER}/${REPO}/contents/channels.yml?ref=${encodeURIComponent(REF)}`;
-  const r = await fetch(url, {headers:{'Accept':'application/vnd.github+json','User-Agent':'kreekcraft-account-connect'}});
-  if (!r.ok) throw new Error('channel_config_unavailable');
-  const file = await r.json();
-  const config = YAML.parse(Buffer.from(file.content, 'base64').toString('utf8'));
   const githubConfigured=Boolean(process.env.GITHUB_APP_ID && process.env.GITHUB_APP_INSTALLATION_ID && process.env.GITHUB_APP_PRIVATE_KEY);
   const baseConfigured=Boolean(process.env.PUBLIC_BASE_URL && process.env.STATE_HMAC_KEY && githubConfigured);
+  const token = githubConfigured ? await installationToken() : null;
+  const config = await loadConfig(token);
   let names = new Set();
-  if (process.env.GITHUB_APP_ID && process.env.GITHUB_APP_INSTALLATION_ID && process.env.GITHUB_APP_PRIVATE_KEY) {
-    const token = await installationToken();
+  if (token) {
     const h = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/actions/secrets?per_page=100`, {
       headers:{Authorization:`Bearer ${token}`,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}
     });
-    if (!h.ok) throw new Error('github_secret_status_unavailable');
+    if (!h.ok) throw new Error('github_secret_status_http_' + h.status);
     names = new Set((await h.json()).secrets.map(s=>s.name));
   }
   return Object.entries(config.channels || {}).map(([key, c]) => ({
@@ -100,14 +101,15 @@ function appJwt() {
   const key = (process.env.GITHUB_APP_PRIVATE_KEY || '').replace(/\\n/g, '\n');
   if (!id || !key || !process.env.GITHUB_APP_INSTALLATION_ID) throw new Error('github_app_not_configured');
   const now = Math.floor(Date.now()/1000);
-  return jwt.sign({iat:now-30, exp:now+8*60, iss:id}, key, {algorithm:'RS256'});
+  try { return jwt.sign({iat:now-30, exp:now+8*60, iss:id}, key, {algorithm:'RS256'}); }
+  catch { throw new Error('github_app_private_key_invalid'); }
 }
 async function installationToken() {
   const token = appJwt();
   const r = await fetch(`https://api.github.com/app/installations/${process.env.GITHUB_APP_INSTALLATION_ID}/access_tokens`, {
     method:'POST', headers:{Authorization:`Bearer ${token}`,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}
   });
-  if (!r.ok) throw new Error('github_app_token_failed');
+  if (!r.ok) throw new Error('github_app_token_http_' + r.status);
   return (await r.json()).token;
 }
 async function writeSecret(name, value, token) {
