@@ -62,3 +62,7 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
   uDsPstFWFBUXjIBimV7s, played at 1.12x). A line that is not cached falls back to Kokoro (log line "[voice] not cached").
   New lines: generate one take (eleven_v4, generations_count 1), poll it, run el_fetch.py with the exact line texts, commit voices/.
   Data 12-06: debate db-000 = 527 views + 11 comments in its first hour (best start ever); odd-one-out 4 s = 2,038 / 1,470.
+- 2026-12-06 (user): NEW IMAGES come from ElevenLabs (creative_generate_image, now downloadable), not vidIQ (credits almost gone).
+  Only when the stock is running out (fewer than 6 todo items of a format), only now and then, and the cheapest way:
+  check estimate_only first, pick the cheapest model that looks good, generations_count 1, reuse every scene/asset for several videos.
+  Goal: keep formats fresh (new scenes, new prize sets) rather than making many images.

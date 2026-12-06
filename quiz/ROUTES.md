@@ -56,3 +56,5 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - 2026-12-06 05:17 (user temporarily switched vidIQ to Box Pop): 6 Box Pop Reels published now via vidIQ Instagram (29311737628494564), all completed:
   gp-001 DglwuKVtL1k, gp-002 DglwuIEO-As, gp-003 DglwupaupS3, gp-004 DglwuUkgp8B, bm-009 DglwuOrTiv0, bm-010 Dglwue1ujEj (instagram.com/reel/<id>).
   Box Pop YouTube via vidIQ needs YouTube MFA — not sent; Box Pop YouTube stays on Zapier. vidIQ must be switched back to @brainwarplab before 10:00 Istanbul.
+- 2026-12-06 (user): new Box Pop images (prize sets, boxes, backgrounds) come from ElevenLabs when the stock runs out, cheapest way,
+  only now and then (see studio/ROUTES.md). Voices: Santa (voices/santa), gift intro now starts with "Ho ho ho!".
