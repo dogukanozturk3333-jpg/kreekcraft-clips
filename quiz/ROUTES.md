@@ -47,3 +47,4 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - 2026-12-01 22:30: bm-007 IG 22:50 (449953578), bm-008 IG 23:45 (449953672), commit a6338af. IG only — Box Pop YouTube already ~8 in the rolling 24 h.
 - 2026-12-04 04:00 (user: "upload now, both channels"): bm-009 YT+IG 04:05 (453437005), bm-010 YT+IG 04:40 (453437170), bm-011 IG 12:00 (453437247),
   bm-012 IG 23:00 (453437330). Commit 8d14ab6. Captions now ask to send/tag a friend (share CTA).
+- 2026-12-06: Box Pop YouTube connected to the main Zapier account (connection 025394bc-f093-82ad-bc07-e170c03cef4b, title 'Boxpop', verified UC4jx0jZu365lmidlEBxr0pA: 23 videos, 17,476 views, 13 subs). Zapier Instagram: no account connected yet. vidIQ free plan = 1 Instagram account (@brainwarplab). Zeipan is connected twice (021d0c65…, 0254503a…), Flag Quest = 0288fac3….
