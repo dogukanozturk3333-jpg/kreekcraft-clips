@@ -30,8 +30,16 @@ QS = [
     ('6 ÷ 2(1 + 2)', 1, '2(…) MEANS 2 × (…), THEN LEFT TO RIGHT'),
 ]
 QUESTIONS = []
+def compact(st):
+    """Long + − tails become one step (keeps the solution readable on screen)."""
+    if len(st) <= 5: return st
+    for i, (before, _, _) in enumerate(st):
+        if all(k in ('n', '+', '−') for k, _ in before):
+            return st[:i] + [(before, (0, len(before)), st[-1][2])]
+    return st
+
 for n, (e, trap, why) in enumerate(QS, 1):
-    st = solve(e); ans = st[-1][2][0][1]
+    st = compact(solve(e)); ans = st[-1][2][0][1]
     assert ans == check(e), (e, ans, check(e)); assert ans != trap, e
     right_first = (n * 7) % 3 == 0          # which button holds the right answer (mixed, fixed per question)
     QUESTIONS.append(dict(n=n, e=e, steps=st, ans=ans, trap=Fraction(trap), why=why,
