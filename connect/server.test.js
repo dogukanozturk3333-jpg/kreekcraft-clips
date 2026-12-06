@@ -2,7 +2,7 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const {createServer}=require('./server');
-const password='test-only-not-a-real-secret-12345';
+const password='test123456';
 const headers={Authorization:'Basic '+Buffer.from('admin:'+password).toString('base64')};
 async function withServer(env,fn) {
   const server=createServer({env,handlers:{'/api/accounts':'mock','/api/google/start':'mock'},load:()=> (_req,res)=>res.end('mock')});
@@ -22,4 +22,9 @@ test('all sensitive routes are protected and correct login works',async()=>withS
   assert.equal(await (await fetch(url+'/api/accounts',{headers})).text(),'mock');
   assert.equal((await fetch(url+'/api/google/start',{headers})).status,503);
   assert.equal((await fetch(url+'/api/_shared.js',{headers})).status,404);
+}));
+
+test('nine character password is rejected',async()=>withServer({CONNECT_ADMIN_PASSWORD:'123456789'},async url=>{
+  assert.equal((await fetch(url+'/')).status,503);
+  assert.equal((await fetch(url+'/health')).status,200);
 }));
