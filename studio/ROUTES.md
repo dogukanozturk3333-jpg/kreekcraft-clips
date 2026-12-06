@@ -52,3 +52,7 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
 - 2026-12-06 04:30: tasks re-enabled. NEW BWL FORMAT channel2/debate.py ("90% get this wrong" debate math, 8 s, answers channel2/debate/ANSWERS.md).
   db-000 YouTube public r93WOBmo8YM; db-001..005 put at the TOP of studio/bwl_queue.json for the daily Zapier run.
 - 2026-12-06 (user): Brain Warp Lab now uploads via vidIQ only (YouTube 3/day + Instagram); Zapier is reserved for Box Pop. The queue studio/bwl_queue.json is consumed by the daily vidIQ task.
+- 2026-12-06 05:15: NEW PREMIUM FORMAT channel2/spotdiff_pro.py — AI scene (vidIQ image_generate, gpt_image_2_6; scenes in channel2/scenes/) +
+  3 code-made differences (red→green object, mirrored patch, cloned-away patch), 14 s. sdp-001 10:00, sdp-002 14:00, sdp-003 19:00 Istanbul,
+  YouTube + Instagram via vidIQ (posts c5a3f1e1, c4434496, a63170ab; YT 67b5P1oz_zc, tVdqYEPMzIA, A0dle1fC4gE verified private+publishAt).
+  vidIQ YouTube quota for the day used (3/3). Scene images cost 12 vidIQ credits each. ElevenLabs images can't be downloaded here (host blocked).
