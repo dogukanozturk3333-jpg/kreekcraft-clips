@@ -49,3 +49,5 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
 - 2026-12-04 04:20: NEW BWL FORMAT channel2/brainpower.py ("Your birth month = your 2027 brain power", 12.5 s, @brainwarplab, voice am_michael).
   bp-001 YouTube public now UjQV02sO3Ks (Zapier) + Instagram 04:30 (vidIQ ed45600e); bp-002 Instagram 18:00 (vidIQ 52e580af), YouTube still todo.
   Commit fb2bfae. Make more variants if it performs.
+- 2026-12-06 04:30: tasks re-enabled. NEW BWL FORMAT channel2/debate.py ("90% get this wrong" debate math, 8 s, answers channel2/debate/ANSWERS.md).
+  db-000 YouTube public r93WOBmo8YM; db-001..005 put at the TOP of studio/bwl_queue.json for the daily Zapier run.
