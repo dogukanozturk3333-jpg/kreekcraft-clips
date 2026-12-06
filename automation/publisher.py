@@ -332,12 +332,16 @@ def quota_available(config, state, channel, key, utc, local_day):
 def publish(config, zone, key, test_source):
     channel = config["channels"][key]
     test = test_source is not None
+    if not test and not channel['enabled']:
+        raise SystemExit(f'{key}: automatic publishing is disabled')
     state = State()
     utc = now()
     local = utc.astimezone(zone)
     day = str(local.date())
     if any(hold["channel"] == key and hold["day"] == day for hold in state.data["holds"]):
         print(f"{key}: on hold for {day}")
+        if test:
+            raise SystemExit(f'{key}: private upload test blocked by channel hold')
         return
     platforms = ["youtube"] if test else [p for p in ("youtube", "instagram") if channel[p]["enabled"]]
     failure = None
@@ -357,6 +361,8 @@ def publish(config, zone, key, test_source):
                 continue
             if platform == "youtube" and not quota_available(config, state, channel, key, now(), day):
                 print(f"{key}: YouTube daily limit reached")
+                if test:
+                    raise SystemExit(f'{key}: private upload test blocked by quota')
                 continue
             run_slot(config, zone, state, key, platform, api, slot, test_source)
         except ApiError as error:
@@ -366,6 +372,8 @@ def publish(config, zone, key, test_source):
             failure = error
     if failure:
         raise failure
+    if test and not any(e['slot'] == f'test/{day}' and e['status'] == 'posted' and e.get('video_id') and e.get('mode') == 'private' for e in state.matches(key, 'youtube')):
+        raise SystemExit(f'{key}: no confirmed private upload recorded for this test')
 
 
 def run_slot(config, zone, state, key, platform, api, slot, test_source):
