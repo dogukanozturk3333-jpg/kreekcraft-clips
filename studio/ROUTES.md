@@ -71,3 +71,11 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
 - 2026-12-06: deleted BWL duplicate YrIjkV0AXpY (private, 0 views; original bDOkxkiz1HQ kept) at user request, via Zapier youtube_make_api_mutating_request DELETE.
 
 - BACKLOG (12-06, user: "sonra deneyebiliriz"): BWL long-form test, 8-10 min, 30 debate-style equations, rising difficulty, explained answers; Shorts link to it. Reason: education long-form RPM ~10 USD vs Shorts a fraction. Do not start until the user says go.
+- 2026-12-06 08:30 UTC (user: "bir tane denesene... yükleyelim arka arkaya", "daha zor bir şey yap ki tartışsınlar"): NEW BWL LONG-FORM
+  channel2/mathtest_long.py → channel2/longmath/mt-001.mp4 (8.8 min, 30 order-of-operations questions Easy→Genius, worked steps)
+  and channel2/mathviral_long.py → mv-001.mp4 (6.8 min, 20 "split the internet" A/B problems with trap answers). Voice: ElevenLabs
+  Ethan (two takes, 2,266 + 2,089 credits), cut with tools/el_align.py (Whisper word times; long takes came back without words).
+  Metadata channel2/longmath/META.json. Upload via vidIQ YouTube only: mt-001 12-06 18:40 UTC (send_later trig_01P2JYwW7ncKH2KGeXCcu45U),
+  mv-001 12-07 01:58 UTC (send_later). Today's 08:35 BWL Shorts run skipped (24 h count: 5 + Metricool 15:00 mmath-005 + 21:30 xodd-001).
+  Old long-form numbers for comparison: Ep.1–4 compilations 5–31 views; 50-level videos 118–150.
+  Metricool brand 6995923 is NOT reachable by the connector now (403) — its Dec posts still go out on their own.
