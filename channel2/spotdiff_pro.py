@@ -37,16 +37,34 @@ def pick_regions(n=3, s=96):
         out.append((x, y, s))
     return out
 
-regions = pick_regions()
+HSV = np.asarray(A.convert('HSV')).astype(np.float32)
+HH, SS, VV = HSV[..., 0], HSV[..., 1], HSV[..., 2]
+REDMASK = (((HH < 10) | (HH > 245)) & (SS > 140) & (VV > 70)).astype(np.float32)      # clearly red pixels (gifts, bows, coats)
+def colourful(x, y, s): return REDMASK[y:y + s, x:x + s].mean()
+
+def pick_colour_region(taken, s=96):
+    best = None
+    for _ in range(3000):
+        x, y = rnd.randint(40, PW - s - 40), rnd.randint(40, PH - s - 40)
+        if any(abs(x - a) < s * 2 and abs(y - b) < s * 2 for a, b, _ in taken): continue
+        sc = colourful(x, y, s)
+        if best is None or sc > best[0]: best = (sc, x, y)
+    return (best[1], best[2], s)
+
+regions = pick_regions(2)
+regions.append(pick_colour_region(regions))
 B = A.copy()
 mask_round = Image.new('L', (96, 96), 0); ImageDraw.Draw(mask_round).ellipse([6, 6, 90, 90], fill=255)
 mask_round = mask_round.filter(ImageFilter.GaussianBlur(5))
-kinds = ['colour', 'mirror', 'clone']; rnd.shuffle(kinds)
+kinds = ['mirror', 'clone'] if rnd.random() < 0.5 else ['clone', 'mirror']; kinds.append('colour')
 for (x, y, s), kind in zip(regions, kinds):
     patch = B.crop((x, y, x + s, y + s))
     if kind == 'colour':
-        p = np.asarray(patch).astype(np.float32); p = p[..., [2, 0, 1]]                 # channel rotate = clear hue change
-        patch = Image.fromarray(np.clip(p, 0, 255).astype(np.uint8))
+        hsv = np.asarray(patch.convert('HSV')).copy(); hsv[..., 0] = 85                    # red -> Christmas green
+        shifted = Image.fromarray(hsv, 'HSV').convert('RGB')
+        objm = REDMASK[y:y + s, x:x + s] * (np.asarray(mask_round).astype(np.float32) / 255)   # only the red object pixels
+        B.paste(shifted, (x, y), Image.fromarray((objm * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2)))
+        continue
     elif kind == 'mirror':
         patch = patch.transpose(Image.FLIP_LEFT_RIGHT).transpose(Image.FLIP_TOP_BOTTOM)
     else:                                                                               # replace by a calm nearby patch
