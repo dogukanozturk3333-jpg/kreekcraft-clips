@@ -97,3 +97,8 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
   Priority from now on: new videos at the quality of the latest work (mt-001/mv-001 long-form, the 6÷2 debate Short,
   odd-one-out sDR6-style, harder questions that start debates). From the old backlog, use only the formats that work
   (db-* debate, odd-*); leave txt/col/illusion/spot-the-difference unless there is a gap. Fewer, better uploads are fine.
+- 2026-12-06 13:30Z SEO PASS (user asked): 9 old BWL long videos got new titles, descriptions, tags and pro thumbnails
+  (channel2/thumbs_pro.py, files in channel2/thumbs_pro/, metadata in channel2/thumbs_pro/SEO_2026-12-06.json). Done via Zapier BWL
+  connection 02b64918 (videos PUT snippet + update thumbnail), no vidIQ credits. Old titles had "Ep. N"/"Part 2"/brand; new = format +
+  number + difficulty + hook. Ep5/Ep6 (on_muncNw6Y 12-08 17:00Z, oFbw3FyMans 12-11 17:00Z) are still scheduled private.
+  Shorts titles left as they are (Shorts traffic comes from the feed, not from search). Check views of these 9 in ~1 week.
