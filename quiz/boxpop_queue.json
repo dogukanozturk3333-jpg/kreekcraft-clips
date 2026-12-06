@@ -8,8 +8,8 @@
  ],
  "items": [
   {
-   "key": "gp-001",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/1637232/quiz/giftpro/gp-001.mp4",
+   "key": "gp-101",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/quiz/giftpro/gp-101.mp4",
    "title": "Choose Your Gift 🎁 Legendary or Oops? Pick 1, 2, 3 or 4 #shorts",
    "description": "Pick a box: 1, 2, 3 or 4? 🎁 Legendary, rare, common… or oops? Comment what you got and tag a friend 👇\n\n#shorts #chooseyourgift #christmas #giftbox #pickone",
    "tags": [
@@ -22,45 +22,11 @@
     "christmas quiz"
    ],
    "status": "todo",
-   "note": "premium AI-asset format (quiz/gift_pro.py)"
-  },
-  {
-   "key": "gp-003",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/1637232/quiz/giftpro/gp-003.mp4",
-   "title": "Which Box Is Yours? 🎁 One Hides a LEGENDARY Gift #shorts",
-   "description": "One of these boxes hides a LEGENDARY gift 👑 Pick 1, 2, 3 or 4 and comment what you got 👇\n\n#shorts #chooseyourgift #christmas #giftbox #pickone",
-   "tags": [
-    "choose your gift",
-    "choose one box",
-    "gift box challenge",
-    "christmas gift",
-    "pick a gift",
-    "mystery gift",
-    "christmas quiz"
-   ],
-   "status": "todo",
-   "note": "premium AI-asset format (quiz/gift_pro.py)"
-  },
-  {
-   "key": "gp-004",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/1637232/quiz/giftpro/gp-004.mp4",
-   "title": "Pick a Gift Box 🎁 Bag of Gold or Lump of Coal? #shorts",
-   "description": "Bag of gold or lump of coal? 😅 Choose 1, 2, 3 or 4 and tag a friend 👇\n\n#shorts #chooseyourgift #christmas #giftbox #pickone",
-   "tags": [
-    "choose your gift",
-    "choose one box",
-    "gift box challenge",
-    "christmas gift",
-    "pick a gift",
-    "mystery gift",
-    "christmas quiz"
-   ],
-   "status": "todo",
-   "note": "premium AI-asset format (quiz/gift_pro.py)"
+   "note": "premium gift format, ElevenLabs Santa voice 12-06"
   },
   {
    "key": "bm-010",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/8d14ab6/quiz/birthmonth/bm-010.mp4",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/quiz/birthmonth/bm-010.mp4",
    "title": "Which Birth Month Got the Best Gift? 👑🎁 #shorts #birthmonth",
    "description": "Which month got the best gift? 👑 Find yours and tag someone born in the same month 🎁\n\n#shorts #birthmonth #christmasgift #chooseyourgift",
    "tags": [
@@ -73,11 +39,28 @@
     "christmas quiz"
    ],
    "status": "todo",
-   "note": "never on YouTube (Metricool failed 12-04)"
+   "note": "birth-month, re-rendered with ElevenLabs Santa voice 12-06"
+  },
+  {
+   "key": "gp-102",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/quiz/giftpro/gp-102.mp4",
+   "title": "Pick a Box 🎅 What Did Santa Bring You? #shorts",
+   "description": "Pick a box: 1, 2, 3 or 4? 🎁 Legendary, rare, common… or oops? Comment what you got and tag a friend 👇\n\n#shorts #chooseyourgift #christmas #giftbox #pickone",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz"
+   ],
+   "status": "todo",
+   "note": "premium gift format, ElevenLabs Santa voice 12-06"
   },
   {
    "key": "bm-011",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/8d14ab6/quiz/birthmonth/bm-011.mp4",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/quiz/birthmonth/bm-011.mp4",
    "title": "Your Birth Month Decides Your Christmas Gift 🎅 Compare With a Friend! #shorts",
    "description": "Your birth month decides your Christmas gift 🎅 Send this to your bestie and compare 😂🎁\n\n#shorts #birthmonth #christmasgift #chooseyourgift",
    "tags": [
@@ -90,11 +73,28 @@
     "christmas quiz"
    ],
    "status": "todo",
-   "note": "never on YouTube (Metricool failed 12-04)"
+   "note": "birth-month, re-rendered with ElevenLabs Santa voice 12-06"
+  },
+  {
+   "key": "gp-103",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/quiz/giftpro/gp-103.mp4",
+   "title": "Choose One Gift 🎁 Crown, Puppy… or Old Sock? #shorts",
+   "description": "Pick a box: 1, 2, 3 or 4? 🎁 Legendary, rare, common… or oops? Comment what you got and tag a friend 👇\n\n#shorts #chooseyourgift #christmas #giftbox #pickone",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz"
+   ],
+   "status": "todo",
+   "note": "premium gift format, ElevenLabs Santa voice 12-06"
   },
   {
    "key": "bm-012",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/8d14ab6/quiz/birthmonth/bm-012.mp4",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/quiz/birthmonth/bm-012.mp4",
    "title": "Legendary or Lump of Coal? 🎁 Find Your Birth Month #shorts",
    "description": "Find your birth month 👀 Legendary or lump of coal? Tag a friend born in your month 🎁\n\n#shorts #birthmonth #christmasgift #chooseyourgift",
    "tags": [
@@ -107,7 +107,59 @@
     "christmas quiz"
    ],
    "status": "todo",
-   "note": "never on YouTube (Metricool failed 12-04)"
+   "note": "birth-month, re-rendered with ElevenLabs Santa voice 12-06"
+  },
+  {
+   "key": "gp-104",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/quiz/giftpro/gp-104.mp4",
+   "title": "Only 1 Box Is LEGENDARY 👑 Pick 1, 2, 3 or 4 #shorts",
+   "description": "Pick a box: 1, 2, 3 or 4? 🎁 Legendary, rare, common… or oops? Comment what you got and tag a friend 👇\n\n#shorts #chooseyourgift #christmas #giftbox #pickone",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz"
+   ],
+   "status": "todo",
+   "note": "premium gift format, ElevenLabs Santa voice 12-06"
+  },
+  {
+   "key": "gp-105",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/quiz/giftpro/gp-105.mp4",
+   "title": "Santa's Mystery Boxes 🎄 Choose Wisely #shorts",
+   "description": "Pick a box: 1, 2, 3 or 4? 🎁 Legendary, rare, common… or oops? Comment what you got and tag a friend 👇\n\n#shorts #chooseyourgift #christmas #giftbox #pickone",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz"
+   ],
+   "status": "todo",
+   "note": "premium gift format, ElevenLabs Santa voice 12-06"
+  },
+  {
+   "key": "gp-106",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/quiz/giftpro/gp-106.mp4",
+   "title": "Choose Your Christmas Gift 🎁 No Changing! #shorts",
+   "description": "Pick a box: 1, 2, 3 or 4? 🎁 Legendary, rare, common… or oops? Comment what you got and tag a friend 👇\n\n#shorts #chooseyourgift #christmas #giftbox #pickone",
+   "tags": [
+    "choose your gift",
+    "choose one box",
+    "gift box challenge",
+    "christmas gift",
+    "pick a gift",
+    "mystery gift",
+    "christmas quiz"
+   ],
+   "status": "todo",
+   "note": "premium gift format, ElevenLabs Santa voice 12-06"
   }
- ]
+ ],
+ "dropped_12_06": "gp-001, gp-003, gp-004 (old Kokoro voice) replaced by gp-101..106; they are on Box Pop Instagram already"
 }
