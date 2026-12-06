@@ -63,3 +63,6 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
   music usage confirmed, isAiGenerated true. Start with 2-3 per day, ~1 h apart minimum (vidIQ pacing warns under ~1 h).
   First posts: gp-101 now (124dbd10), bm-010 07:20 Istanbul (02921ec7), gp-102 08:20 Istanbul (ecc1080e).
   Profile: name Box Pop Quiz, bio "Pick a box 🎁 New gift challenge daily 🎄 YT & IG: @boxpopquiz" (YouTube link field not offered yet).
+- 2026-12-06 09:01Z: NEW LONG CONCEPT xs-001 "Guess the Christmas Song by Emoji" (40 songs, 3 levels, Santa voice, 8:10)
+  uploaded public to Box Pop YouTube via Zapier at user request: https://www.youtube.com/watch?v=VgfJAHzjMJY (thumbnail set, cat 24).
+  Box Pop Shorts stay paused; watch this one's views before making Part 2 (e.g. movies / Disney songs by emoji).
