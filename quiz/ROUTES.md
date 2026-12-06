@@ -58,3 +58,8 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
   Box Pop YouTube via vidIQ needs YouTube MFA — not sent; Box Pop YouTube stays on Zapier. vidIQ must be switched back to @brainwarplab before 10:00 Istanbul.
 - 2026-12-06 (user): new Box Pop images (prize sets, boxes, backgrounds) come from ElevenLabs when the stock runs out, cheapest way,
   only now and then (see studio/ROUTES.md). Voices: Santa (voices/santa), gift intro now starts with "Ho ho ho!".
+- 2026-12-06 06:35: BOX POP TIKTOK opened by the user, connected to vidIQ (account 14a62e27, TikTok id _000OTxbCkaLS9wQ-w-W3-jxf9cZrsgUe962,
+  "Box Pop Quiz"; same vidIQ account as BWL IG/YT). User's settings for every TikTok post: PUBLIC_TO_EVERYONE, comments on,
+  music usage confirmed, isAiGenerated true. Start with 2-3 per day, ~1 h apart minimum (vidIQ pacing warns under ~1 h).
+  First posts: gp-101 now (124dbd10), bm-010 07:20 Istanbul (02921ec7), gp-102 08:20 Istanbul (ecc1080e).
+  Profile: name Box Pop Quiz, bio "Pick a box 🎁 New gift challenge daily 🎄 YT & IG: @boxpopquiz" (YouTube link field not offered yet).
