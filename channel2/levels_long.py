@@ -13,6 +13,7 @@ from bwlkit import font, emoji, split_emoji, logo, ease_out_back, ease_in_out, A
 
 SEED, OUT = int(sys.argv[1]), sys.argv[2]
 XMAS = '--xmas' in sys.argv
+FOOD = '--food' in sys.argv
 W, H, FPS = 1920, 1080, 30
 rnd = random.Random(SEED)
 
@@ -29,13 +30,24 @@ if XMAS:
         'HARD':       ['⛄☃️', '⭐🌟', '🔔🛎️', '🎁📦', '❄️💠', '🍪🍘', '🎄🌳', '🤶👵', '🎅🧑', '🦌🐴'],
         'IMPOSSIBLE': ['🕐🕑', '🕒🕓', '🕔🕕', '🕖🕗', '🕘🕙', '🌒🌓', '🌔🌕', '🌖🌗', '🔉🔊', '🕛🕧'],
     }
+if FOOD:
+    PAIRS = {
+        'EASY':   ['🍎🍌', '🍇🍊', '🍓🥝', '🍉🍍', '🥕🥦', '🍕🍔', '🍩🍪', '🌽🍆', '🍒🍋', '🥑🍑', '🧀🍫', '🍟🌭',
+                   '🍦🍰', '🥥🍓', '🍞🍇', '🍿🍉', '🥐🥬', '🍭🥔', '🍤🍏', '🌮🫐'],
+        'MEDIUM': ['🍊🍑', '🍋🍌', '🍏🍐', '🍓🍒', '🥦🥬', '🍔🥪', '🌮🌯', '🍰🎂', '🍦🍧', '🥟🥠', '🍙🍘', '🍝🍜',
+                   '🥞🧇', '🥖🥐', '🥤🧋', '🍷🍸', '🍺🍻', '🥒🫑', '🧄🧅', '🍪🥠'],
+        'HARD':   ['🍎🍅', '🍈🍏', '🫐🍇', '🍜🍲', '🍛🍲', '🍡🍢', '🍥🍘', '🍶🍵', '☕🍵', '🥃🥛', '🍹🍸', '🧃🥤',
+                   '🍨🍧', '🥮🥧', '🍖🍗', '🥩🥓', '🌯🫔', '🥂🍷', '🌰🥔', '🥜🌰'],
+    }
 TIERS = [('EASY', 6, 7.0, bwlkit.GREEN), ('MEDIUM', 8, 9.0, bwlkit.AMBER), ('HARD', 10, 11.0, bwlkit.RED), ('IMPOSSIBLE', 12, 13.0, (190, 90, 255))]
+if FOOD: TIERS = [('EASY', 6, 7.0, bwlkit.GREEN), ('MEDIUM', 8, 9.0, bwlkit.AMBER), ('HARD', 10, 11.0, bwlkit.RED)]
 INTRO, CARD_T, REVEAL, OUTRO = 7.0, 3.0, 1.8, 9.0
-TITLE = 'FIND THE ODD EMOJI' if not XMAS else 'CHRISTMAS ODD ONE OUT'
+if FOOD: INTRO = 9.5
+TITLE = 'ODD FOOD OUT' if FOOD else 'FIND THE ODD EMOJI' if not XMAS else 'CHRISTMAS ODD ONE OUT'
 
 # ---------------------------------------------------------------- levels
 levels = []
-COUNT = {'EASY': 12, 'MEDIUM': 13, 'HARD': 13, 'IMPOSSIBLE': 12} if not XMAS else {'EASY': 10, 'MEDIUM': 10, 'HARD': 10, 'IMPOSSIBLE': 10}
+COUNT = {'EASY': 20, 'MEDIUM': 20, 'HARD': 20} if FOOD else {'EASY': 12, 'MEDIUM': 13, 'HARD': 13, 'IMPOSSIBLE': 12} if not XMAS else {'EASY': 10, 'MEDIUM': 10, 'HARD': 10, 'IMPOSSIBLE': 10}
 for tier, n, play, col in TIERS:
     pairs = PAIRS[tier][:]; rnd.shuffle(pairs)
     for p in pairs[:COUNT[tier]]:
@@ -145,7 +157,7 @@ for i, lv in enumerate(levels):
 chapters.append((t, 'Your score'))
 segs.append(('outro', t, t + OUTRO, None)); T = t + OUTRO
 
-INTRO_IMG = text_card([(TITLE, 120, (255, 255, 255)), (f'{NL} LEVELS', 150, bwlkit.YEL), ('EASY  →  IMPOSSIBLE', 70, bwlkit.ACCENT)])
+INTRO_IMG = text_card([(TITLE, 120, (255, 255, 255)), (f'{NL} LEVELS', 150, bwlkit.YEL), ('EASY  →  HARD' if FOOD else 'EASY  →  IMPOSSIBLE', 70, bwlkit.ACCENT)])
 OUTRO_IMG = text_card([('HOW FAR', 140, (255, 255, 255)), ('DID YOU GET?', 140, bwlkit.YEL)], sub='Comment your level  ·  subscribe for a new challenge every week')
 TIER_IMG = {i: text_card([(f'LEVEL {i + 1}', 90, (255, 255, 255)), (levels[i]['tier'], 190, levels[i]['col'])],
                          sub={'EASY': 'warm up your eyes', 'MEDIUM': 'it gets harder', 'HARD': 'only sharp eyes from here',
@@ -193,14 +205,16 @@ def frame(t):
     return fr
 
 if '--preview' in sys.argv:          # sample frames only (layout check), no audio/encode
-    for k, tt in enumerate((1.0, segs[1][1] + 1, segs[2][1] + 3, segs[3][1] + 0.9, [s for s in segs if s[0] == 'play' and levels[s[3]]['tier'] == 'IMPOSSIBLE'][0][1] + 5, T - 2)):
+    for k, tt in enumerate((1.0, segs[1][1] + 1, segs[2][1] + 3, segs[3][1] + 0.9, [s for s in segs if s[0] == 'play' and levels[s[3]]['tier'] == TIERS[-1][0]][0][1] + 5, T - 2)):
         Image.fromarray(np.asarray(frame(tt))).save(f'{OUT}.p{k}.jpg', quality=80)
     print('preview', round(T, 1), 's', NL, 'levels'); sys.exit()
 
 # ---------------------------------------------------------------- audio
+INTRO_LINE = "Sixty levels of food. One of them is different every time. Find it before the timer runs out, keep your score, and tell us how far you got!"
+
 au = Audio(T)
 au.music_bed(T - OUTRO + 0.5, intense_from=None, bpm=104)
-au.say(0.3, f"{NL} levels. Find the odd emoji before the time runs out. Keep your score, and tell us in the comments how far you got!", speed=1.08)
+au.say(0.3, INTRO_LINE if FOOD else f"{NL} levels. Find the odd emoji before the time runs out. Keep your score, and tell us in the comments how far you got!", speed=1.08)
 for kind, a, b, i in segs:
     if kind == 'tier':
         au.sfx_at(a, whoosh(0.5, 0.35))

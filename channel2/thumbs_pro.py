@@ -48,9 +48,11 @@ def fit_size(s, max_w, start):
 
 
 def shadowed(base, layer, xy, blur=16, off=(10, 14), alpha=170):
-    sh = Image.new('RGBA', layer.size, (0, 0, 0, 0)); m = layer.split()[3].point(lambda v: alpha if v > 10 else 0)
-    sh.putalpha(m); sh = sh.filter(ImageFilter.GaussianBlur(blur))
-    base.alpha_composite(sh, (xy[0] + off[0], xy[1] + off[1])); base.alpha_composite(layer, xy)
+    pad = blur * 3; m = layer.split()[3].point(lambda v: alpha if v > 10 else 0)
+    big = Image.new('L', (layer.width + 2 * pad, layer.height + 2 * pad), 0); big.paste(m, (pad, pad))
+    sh = Image.new('RGBA', big.size, (0, 0, 0, 0)); sh.putalpha(big.filter(ImageFilter.GaussianBlur(blur)))
+    tmp = Image.new('RGBA', base.size, (0, 0, 0, 0)); tmp.paste(sh, (xy[0] + off[0] - pad, xy[1] + off[1] - pad))
+    base.alpha_composite(tmp); base.alpha_composite(layer, xy)
 
 
 def pill(d, cx, cy, s, fill, size=34, ink=WHITE, padx=26, h=62):
