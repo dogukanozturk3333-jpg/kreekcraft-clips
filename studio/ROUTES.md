@@ -107,3 +107,5 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
 - 2026-12-07 04:40Z USER: "uzun videolara ağırlık verelim" (long-form focus; monetization counts only long-form watch hours). BWL watch time last 365 d: Shorts 111 h, long 14 h.
   of-001 Food odd-one-out (60 levels, 11:15, Ethan voice, pro thumb) rendered; upload scheduled by send_later trig_01SbWbmcchXkoWeZdY7EpjzW at 10:00Z, publishAt 12-09 17:00Z.
   thumbs_pro.shadowed() fixed (blur was clipped to a hard box); all 12 pro thumbnails re-rendered and re-uploaded via Zapier. Planning trigger prompt updated for the long-form focus.
+- 2026-12-07 08:36Z daily Shorts run: 6 BWL uploads in last 24 h -> no Shorts today. of-001 upload task moved 10:00Z -> 12:40Z (after the 12:00Z Metricool Short leaves the window crowded less).
+  Daily Shorts trigger rewritten: max 1 Short/day, winning formats only, long videos get priority for the vidIQ quota.
