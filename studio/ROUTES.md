@@ -110,3 +110,4 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
 - 2026-12-07 08:36Z daily Shorts run: 6 BWL uploads in last 24 h -> no Shorts today. of-001 upload task moved 10:00Z -> 12:40Z (after the 12:00Z Metricool Short leaves the window crowded less).
   Daily Shorts trigger rewritten: max 1 Short/day, winning formats only, long videos get priority for the vidIQ quota.
 - 2026-12-07 12:45Z: of-001 uploaded via vidIQ (post 99b258a7): yBtasAc9duE, verified private + publishAt 12-09 17:00Z. vidIQ YT left today: 2.
+- 2026-12-07 USER: "Haber vermene gerek yok. Kredi harcamasın." -> no progress messages; reply only when asked or when something fails / needs the user. Keep runs lean.
