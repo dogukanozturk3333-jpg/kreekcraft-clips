@@ -104,3 +104,6 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
   Shorts titles left as they are (Shorts traffic comes from the feed, not from search). Check views of these 9 in ~1 week.
 - 2026-12-07 02:02Z: mv-001 PUBLISHED via vidIQ (post 4e7a0f57): https://www.youtube.com/watch?v=oOuFznR5ljw (public, cat 27, thumb dcc0b185).
   BWL 24 h count incl. this = 7. vidIQ YT uploads left today: 1 (reset 08:00Z). mt-001 S6-QMMkQfgA = 216 views after ~16 h.
+- 2026-12-07 04:40Z USER: "uzun videolara ağırlık verelim" (long-form focus; monetization counts only long-form watch hours). BWL watch time last 365 d: Shorts 111 h, long 14 h.
+  of-001 Food odd-one-out (60 levels, 11:15, Ethan voice, pro thumb) rendered; upload scheduled by send_later trig_01SbWbmcchXkoWeZdY7EpjzW at 10:00Z, publishAt 12-09 17:00Z.
+  thumbs_pro.shadowed() fixed (blur was clipped to a hard box); all 12 pro thumbnails re-rendered and re-uploaded via Zapier. Planning trigger prompt updated for the long-form focus.
