@@ -102,3 +102,5 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
   connection 02b64918 (videos PUT snippet + update thumbnail), no vidIQ credits. Old titles had "Ep. N"/"Part 2"/brand; new = format +
   number + difficulty + hook. Ep5/Ep6 (on_muncNw6Y 12-08 17:00Z, oFbw3FyMans 12-11 17:00Z) are still scheduled private.
   Shorts titles left as they are (Shorts traffic comes from the feed, not from search). Check views of these 9 in ~1 week.
+- 2026-12-07 02:02Z: mv-001 PUBLISHED via vidIQ (post 4e7a0f57): https://www.youtube.com/watch?v=oOuFznR5ljw (public, cat 27, thumb dcc0b185).
+  BWL 24 h count incl. this = 7. vidIQ YT uploads left today: 1 (reset 08:00Z). mt-001 S6-QMMkQfgA = 216 views after ~16 h.
