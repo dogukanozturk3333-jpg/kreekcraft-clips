@@ -14,6 +14,8 @@ from bwlkit import font, emoji, split_emoji, logo, ease_out_back, ease_in_out, A
 SEED, OUT = int(sys.argv[1]), sys.argv[2]
 XMAS = '--xmas' in sys.argv
 FOOD = '--food' in sys.argv
+ANIM = '--animals' in sys.argv
+THEMED = FOOD or ANIM
 W, H, FPS = 1920, 1080, 30
 rnd = random.Random(SEED)
 
@@ -39,15 +41,24 @@ if FOOD:
         'HARD':   ['🍎🍅', '🍈🍏', '🫐🍇', '🍜🍲', '🍛🍲', '🍡🍢', '🍥🍘', '🍶🍵', '☕🍵', '🥃🥛', '🍹🍸', '🧃🥤',
                    '🍨🍧', '🥮🥧', '🍖🍗', '🥩🥓', '🌯🫔', '🥂🍷', '🌰🥔', '🥜🌰'],
     }
+if ANIM:
+    PAIRS = {
+        'EASY':   ['🐶🐱', '🐭🐸', '🦊🐼', '🐻🐔', '🐷🐵', '🐙🦁', '🐢🐝', '🐬🦒', '🦋🐘', '🐧🦀', '🐴🐳', '🦉🐍',
+                   '🐞🐟', '🦓🦜', '🐰🐙', '🦩🐊', '🐌🦈', '🦔🐠', '🐑🦖', '🐿️🦚'],
+        'MEDIUM': ['🐶🐕', '🐱🐈', '🐭🐹', '🐰🐇', '🐮🐄', '🐷🐖', '🐵🙈', '🐔🐓', '🐦🐤', '🐻🐨', '🦁🐯', '🐺🦊',
+                   '🐴🦄', '🐟🐠', '🐢🦎', '🐛🐜', '🦆🦢', '🐫🐪', '🐳🐋', '🐍🐉'],
+        'HARD':   ['🐤🐥', '🐣🐤', '🙈🙉', '🙉🙊', '🐒🦍', '🦍🦧', '🐃🐂', '🐂🐄', '🐏🐐', '🐑🐏', '🐁🐀', '🐕🦮',
+                   '🐊🦎', '🐆🐅', '🦏🦛', '🐬🐳', '🐜🪲', '🦗🦟', '🦢🕊️', '🐿️🦫'],
+    }
 TIERS = [('EASY', 6, 7.0, bwlkit.GREEN), ('MEDIUM', 8, 9.0, bwlkit.AMBER), ('HARD', 10, 11.0, bwlkit.RED), ('IMPOSSIBLE', 12, 13.0, (190, 90, 255))]
-if FOOD: TIERS = [('EASY', 6, 7.0, bwlkit.GREEN), ('MEDIUM', 8, 9.0, bwlkit.AMBER), ('HARD', 10, 11.0, bwlkit.RED)]
+if THEMED: TIERS = [('EASY', 6, 7.0, bwlkit.GREEN), ('MEDIUM', 8, 9.0, bwlkit.AMBER), ('HARD', 10, 11.0, bwlkit.RED)]
 INTRO, CARD_T, REVEAL, OUTRO = 7.0, 3.0, 1.8, 9.0
-if FOOD: INTRO = 9.5
-TITLE = 'ODD FOOD OUT' if FOOD else 'FIND THE ODD EMOJI' if not XMAS else 'CHRISTMAS ODD ONE OUT'
+if THEMED: INTRO = 9.5
+TITLE = 'ODD FOOD OUT' if FOOD else 'ODD ANIMAL OUT' if ANIM else 'FIND THE ODD EMOJI' if not XMAS else 'CHRISTMAS ODD ONE OUT'
 
 # ---------------------------------------------------------------- levels
 levels = []
-COUNT = {'EASY': 20, 'MEDIUM': 20, 'HARD': 20} if FOOD else {'EASY': 12, 'MEDIUM': 13, 'HARD': 13, 'IMPOSSIBLE': 12} if not XMAS else {'EASY': 10, 'MEDIUM': 10, 'HARD': 10, 'IMPOSSIBLE': 10}
+COUNT = {'EASY': 20, 'MEDIUM': 20, 'HARD': 20} if THEMED else {'EASY': 12, 'MEDIUM': 13, 'HARD': 13, 'IMPOSSIBLE': 12} if not XMAS else {'EASY': 10, 'MEDIUM': 10, 'HARD': 10, 'IMPOSSIBLE': 10}
 for tier, n, play, col in TIERS:
     pairs = PAIRS[tier][:]; rnd.shuffle(pairs)
     for p in pairs[:COUNT[tier]]:
@@ -157,7 +168,7 @@ for i, lv in enumerate(levels):
 chapters.append((t, 'Your score'))
 segs.append(('outro', t, t + OUTRO, None)); T = t + OUTRO
 
-INTRO_IMG = text_card([(TITLE, 120, (255, 255, 255)), (f'{NL} LEVELS', 150, bwlkit.YEL), ('EASY  →  HARD' if FOOD else 'EASY  →  IMPOSSIBLE', 70, bwlkit.ACCENT)])
+INTRO_IMG = text_card([(TITLE, 120, (255, 255, 255)), (f'{NL} LEVELS', 150, bwlkit.YEL), ('EASY  →  HARD' if THEMED else 'EASY  →  IMPOSSIBLE', 70, bwlkit.ACCENT)])
 OUTRO_IMG = text_card([('HOW FAR', 140, (255, 255, 255)), ('DID YOU GET?', 140, bwlkit.YEL)], sub='Comment your level  ·  subscribe for a new challenge every week')
 TIER_IMG = {i: text_card([(f'LEVEL {i + 1}', 90, (255, 255, 255)), (levels[i]['tier'], 190, levels[i]['col'])],
                          sub={'EASY': 'warm up your eyes', 'MEDIUM': 'it gets harder', 'HARD': 'only sharp eyes from here',
@@ -210,11 +221,11 @@ if '--preview' in sys.argv:          # sample frames only (layout check), no aud
     print('preview', round(T, 1), 's', NL, 'levels'); sys.exit()
 
 # ---------------------------------------------------------------- audio
-INTRO_LINE = "Sixty levels of food. One of them is different every time. Find it before the timer runs out, keep your score, and tell us how far you got!"
+INTRO_LINE = ("Sixty levels of animals." if ANIM else "Sixty levels of food.") + " One of them is different every time. Find it before the timer runs out, keep your score, and tell us how far you got!"
 
 au = Audio(T)
 au.music_bed(T - OUTRO + 0.5, intense_from=None, bpm=104)
-au.say(0.3, INTRO_LINE if FOOD else f"{NL} levels. Find the odd emoji before the time runs out. Keep your score, and tell us in the comments how far you got!", speed=1.08)
+au.say(0.3, INTRO_LINE if THEMED else f"{NL} levels. Find the odd emoji before the time runs out. Keep your score, and tell us in the comments how far you got!", speed=1.08)
 for kind, a, b, i in segs:
     if kind == 'tier':
         au.sfx_at(a, whoosh(0.5, 0.35))
