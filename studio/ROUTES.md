@@ -111,3 +111,4 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
   Daily Shorts trigger rewritten: max 1 Short/day, winning formats only, long videos get priority for the vidIQ quota.
 - 2026-12-07 12:45Z: of-001 uploaded via vidIQ (post 99b258a7): yBtasAc9duE, verified private + publishAt 12-09 17:00Z. vidIQ YT left today: 2.
 - 2026-12-07 USER: "Haber vermene gerek yok. Kredi harcamasın." -> no progress messages; reply only when asked or when something fails / needs the user. Keep runs lean.
+- 2026-12-08 USER: "Popbox'ı rahat bırakalım. Diğer kanalımıza odaklan." -> Box Pop on hold (daily check trigger trig_01MBhX5uMXKNixYpvcGsps5a disabled). All effort on Brain Warp Lab long-form.
