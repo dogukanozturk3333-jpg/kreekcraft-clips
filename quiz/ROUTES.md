@@ -91,3 +91,5 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - 2026-12-08 03:06 (user: "direkt uzun video da atabilirsin... aralarına bağlantı yapabilirsin"): long pl-001 "Build Your Dream Team"
   public -F8jW5fKBpo (quiz/packs_long.py, 11 rounds x 3 packs, 4:07, thumb set). Short cJQ2TRyVL3U description now links the long one.
   "Related video" link on a Short is Studio-only (user sets it by hand). Daily pack Shorts: quiz/packs.py SEED (players from quiz/packcards.py DB).
+- 2026-12-08 03:12 (user: "Bir ölçelim de öyle arka arkaya video at. Tutarsa atalım, yoksa bekleyelim"): daily pack task trig_01XcBWRDWxuPkggQPupTk6Qg
+  DISABLED. 48 h check on 12-10 03:10Z (trig_01CiiyRNFJ64VRh8b2uSEM9w) re-enables it only if the test clearly works. Same rule for new BWL concepts.
