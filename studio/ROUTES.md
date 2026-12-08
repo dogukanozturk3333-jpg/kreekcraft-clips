@@ -118,3 +118,5 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
   each outro announces NEXT WEEK's edition (levels_long.py --next="..."), descriptions carry "🔔 NEXT: ..."; (2) comment-your-level
   community prompt; (3) Shorts point to the long series. Series order: Food 12-09 (Wed, already set) → Animals 12-13 → Christmas 12-20
   → then Sports/Flags/Space. Mid-week slot: math long (mathtest_long, 50 questions). Re-evaluate subs after 2-3 weeks.
+- 2026-12-08 03:13 (user: "Brain'a farklı bir şey yükleme ve görev oluşturma. Takvimden devam etsin, bozmayalım"): BWL = existing calendar
+  only (weekly Odd One Out series + 1 winning-format Short/day). No new concepts, tests, extra uploads or new scheduled tasks for BWL.
