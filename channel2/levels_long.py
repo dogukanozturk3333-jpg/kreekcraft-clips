@@ -169,7 +169,10 @@ chapters.append((t, 'Your score'))
 segs.append(('outro', t, t + OUTRO, None)); T = t + OUTRO
 
 INTRO_IMG = text_card([(TITLE, 120, (255, 255, 255)), (f'{NL} LEVELS', 150, bwlkit.YEL), ('EASY  →  HARD' if THEMED else 'EASY  →  IMPOSSIBLE', 70, bwlkit.ACCENT)])
-OUTRO_IMG = text_card([('HOW FAR', 140, (255, 255, 255)), ('DID YOU GET?', 140, bwlkit.YEL)], sub='Comment your level  ·  subscribe for a new challenge every week')
+NEXT = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--next=')), None)
+OUTRO_IMG = (text_card([('HOW FAR DID YOU GET?', 92, (255, 255, 255)), ('NEXT WEEK', 72, bwlkit.ACCENT), (NEXT, 130, bwlkit.YEL)],
+                       sub="Comment your level  ·  subscribe so you don't miss it") if NEXT else
+             text_card([('HOW FAR', 140, (255, 255, 255)), ('DID YOU GET?', 140, bwlkit.YEL)], sub='Comment your level  ·  subscribe for a new challenge every week'))
 TIER_IMG = {i: text_card([(f'LEVEL {i + 1}', 90, (255, 255, 255)), (levels[i]['tier'], 190, levels[i]['col'])],
                          sub={'EASY': 'warm up your eyes', 'MEDIUM': 'it gets harder', 'HARD': 'only sharp eyes from here',
                               'IMPOSSIBLE': 'good luck…'}[levels[i]['tier']]) for k, a, b, i in segs if k == 'tier'}

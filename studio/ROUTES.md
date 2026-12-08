@@ -112,3 +112,9 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
 - 2026-12-07 12:45Z: of-001 uploaded via vidIQ (post 99b258a7): yBtasAc9duE, verified private + publishAt 12-09 17:00Z. vidIQ YT left today: 2.
 - 2026-12-07 USER: "Haber vermene gerek yok. Kredi harcamasın." -> no progress messages; reply only when asked or when something fails / needs the user. Keep runs lean.
 - 2026-12-08 USER: "Popbox'ı rahat bırakalım. Diğer kanalımıza odaklan." -> Box Pop on hold (daily check trigger trig_01MBhX5uMXKNixYpvcGsps5a disabled). All effort on Brain Warp Lab long-form.
+- 2026-12-08 USER GOAL: monetization ASAP ("bir an önce para kazanmayı açalım ki Shorts'tan da para kazanalım").
+  YPP needs 1,000 subs + 4,000 long-form public watch hours (12 mo) OR 10M Shorts views (90 d). Now: 38 subs, ~14 long h.
+  Subscriber plan (no new channel yet): (1) weekly SERIES "Find the ODD One Out – <Theme> Edition", every Sunday 20:00 Istanbul,
+  each outro announces NEXT WEEK's edition (levels_long.py --next="..."), descriptions carry "🔔 NEXT: ..."; (2) comment-your-level
+  community prompt; (3) Shorts point to the long series. Series order: Food 12-09 (Wed, already set) → Animals 12-13 → Christmas 12-20
+  → then Sports/Flags/Space. Mid-week slot: math long (mathtest_long, 50 questions). Re-evaluate subs after 2-3 weeks.
