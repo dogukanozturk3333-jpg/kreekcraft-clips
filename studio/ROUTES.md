@@ -120,3 +120,8 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
   → then Sports/Flags/Space. Mid-week slot: math long (mathtest_long, 50 questions). Re-evaluate subs after 2-3 weeks.
 - 2026-12-08 03:13 (user: "Brain'a farklı bir şey yükleme ve görev oluşturma. Takvimden devam etsin, bozmayalım"): BWL = existing calendar
   only (weekly Odd One Out series + 1 winning-format Short/day). No new concepts, tests, extra uploads or new scheduled tasks for BWL.
+- 2026-12-08 04:19 (user: "Hepsini listeler haline mi getirsek"): BWL long-form playlists (Zapier 02b64918):
+  PLdjcL6tvuTiw "Find the ODD One Out 👀 60 Levels – New Edition Every Week" = yBtasAc9duE, dhKWnzK0IcI, exAAyZTB5P0, c3h2VUOy3Sw (+ each new edition; upload tasks add it);
+  PLcCXibqb3W6w "Math Tests 🧮 Can You Pass?" = S6-QMMkQfgA, oOuFznR5ljw;
+  PLA0sAqxxCuGA "Brain Warp Lab Episodes" = xvUwadB7Ep4, 74KR2mESnkI, R3K6T2zkNlo, GPozJHY0NLo, on_muncNw6Y, oFbw3FyMans.
+  Older Shorts playlists (odd one out / emoji math / illusions / spot the difference) left as they were.
