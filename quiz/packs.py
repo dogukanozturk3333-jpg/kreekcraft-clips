@@ -29,8 +29,11 @@ for name, flag, pos, r in picks:
 PACK_COL = [((255, 205, 70), (190, 110, 20)), ((90, 200, 255), (20, 70, 190)), ((255, 90, 170), (110, 20, 160))]
 
 # ---------------------------------------------------------------- timeline
-INTRO, PACK_T, OUTRO = 3.6, 8.0, 5.0
-T = INTRO + 3 * PACK_T + OUTRO
+INTRO, OUTRO = 3.6, 4.6
+DUR = [8.0 if p['hero'] else 5.6 for p in PLAYERS]
+START = [INTRO + sum(DUR[:i]) for i in range(3)]
+END3 = INTRO + sum(DUR)
+T = END3 + OUTRO
 
 # ---------------------------------------------------------------- art
 def vgrad(w, h, top, bot):
@@ -85,6 +88,49 @@ def shine(im, u):
     g = Image.composite(g, Image.new('L', (w, h), 0), im.split()[3])
     out = im.copy(); out.alpha_composite(Image.merge('RGBA', (Image.new('L', (w, h), 255),) * 3 + (g,))); return out
 
+
+KITS = {'🇫🇷': ((20, 40, 120), (255, 255, 255)), '🇳🇴': ((200, 20, 45), (255, 255, 255)), '🇪🇸': ((200, 15, 35), (255, 200, 0)),
+        '🇧🇷': ((255, 220, 0), (0, 140, 60)), '🇪🇬': ((200, 20, 40), (255, 255, 255)), '🇹🇷': ((220, 15, 30), (255, 255, 255)),
+        '🇯🇵': ((20, 45, 140), (255, 255, 255)), '🇰🇷': ((215, 20, 40), (20, 20, 30)), '🇩🇪': ((245, 245, 245), (20, 20, 20)),
+        '🇳🇱': ((255, 110, 0), (20, 20, 30)), '🇵🇱': ((245, 245, 245), (210, 20, 50)), '🇭🇷': ((220, 30, 40), (255, 255, 255)),
+        '🇬🇪': ((245, 245, 245), (215, 20, 40)), '🇧🇪': ((200, 20, 30), (255, 210, 0))}
+SKINS = [(255, 219, 172), (241, 194, 125), (224, 172, 105), (198, 134, 66), (141, 85, 36), (110, 66, 30)]
+HAIRS = [(30, 22, 18), (60, 40, 25), (110, 70, 35), (200, 160, 90), (20, 20, 20)]
+
+def avatar(p, w=360, h=380):
+    import hashlib
+    hsh = int(hashlib.md5(p['name'].encode()).hexdigest(), 16)
+    skin, hair, style = SKINS[hsh % 6], HAIRS[(hsh // 7) % 5], (hsh // 11) % 4
+    kit, trim = KITS.get(p['flag'], ((40, 40, 160), (255, 255, 255)))
+    im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    cx = w // 2; dark = tuple(max(0, c - 40) for c in skin)
+    # jersey
+    d.rounded_rectangle([cx - 165, 255, cx + 165, h + 60], 70, fill=kit + (255,), outline=(0, 0, 0, 60), width=4)
+    d.polygon([(cx - 48, 255), (cx + 48, 255), (cx, 312)], fill=trim + (255,))
+    d.polygon([(cx - 30, 255), (cx + 30, 255), (cx, 292)], fill=skin + (255,))
+    d.line([(cx - 165, 330), (cx - 120, 300)], fill=trim + (255,), width=10); d.line([(cx + 165, 330), (cx + 120, 300)], fill=trim + (255,), width=10)
+    num = str(9 if p['pos'] == 'ST' else 10 if p['pos'] in ('CAM', 'CM') else 7 if p['pos'] in ('RW', 'LW') else 4)
+    d.text((cx + 90, 330), num, font=font('Inter Black', 44), fill=trim + (255,), anchor='mm')
+    # neck + head
+    d.rectangle([cx - 28, 205, cx + 28, 262], fill=dark + (255,))
+    d.ellipse([cx - 100, 108, cx - 70, 158], fill=skin + (255,)); d.ellipse([cx + 70, 108, cx + 100, 158], fill=skin + (255,))
+    d.ellipse([cx - 82, 40, cx + 82, 232], fill=skin + (255,))
+    # hair
+    if style == 0:   d.chord([cx - 86, 30, cx + 86, 150], 180, 360, fill=hair + (255,))                       # short
+    elif style == 1: d.chord([cx - 84, 34, cx + 84, 130], 180, 360, fill=hair + (255,))                       # buzz
+    elif style == 2:                                                                                           # curly
+        for k in range(9): d.ellipse([cx - 92 + k * 20, 18 + (k % 2) * 10, cx - 52 + k * 20, 70 + (k % 2) * 10], fill=hair + (255,))
+        d.chord([cx - 86, 34, cx + 86, 140], 180, 360, fill=hair + (255,))
+    else:                                                                                                      # quiff
+        d.chord([cx - 86, 30, cx + 86, 150], 180, 360, fill=hair + (255,)); d.ellipse([cx - 40, 8, cx + 70, 70], fill=hair + (255,))
+    # face
+    for ex in (cx - 32, cx + 32):
+        d.ellipse([ex - 12, 128, ex + 12, 152], fill=(255, 255, 255, 255)); d.ellipse([ex - 7, 133, ex + 7, 149], fill=(40, 30, 30, 255))
+        d.line([(ex - 18, 116), (ex + 16, 112)], fill=hair + (255,), width=7)
+    d.arc([cx - 34, 160, cx + 34, 205], 15, 165, fill=(120, 40, 40, 255), width=6)
+    d.line([(cx, 150), (cx - 6, 176)], fill=dark + (255,), width=4)
+    return im
+
 CW, CH = 560, 820
 def card_img(p):
     if p['hero']: top, bot, ink, acc = (255, 110, 210), (70, 20, 170), (255, 255, 255), (255, 230, 90)
@@ -96,11 +142,8 @@ def card_img(p):
     d = ImageDraw.Draw(im)
     d.polygon([(70, 12), (CW - 70, 12), (CW - 12, 70), (CW - 12, CH - 156), (CW // 2, CH - 14), (12, CH - 156), (12, 70)],
               outline=(255, 255, 255, 200), width=5)
-    # silhouette
-    sil = Image.new('RGBA', (CW, CH), (0, 0, 0, 0)); sd = ImageDraw.Draw(sil); sc = (0, 0, 0, 80)
-    sd.ellipse([CW // 2 - 70, 120, CW // 2 + 70, 280], fill=sc)
-    sd.rounded_rectangle([CW // 2 - 160, 290, CW // 2 + 160, 470], 90, fill=sc)
-    im.alpha_composite(sil.crop((0, 0, CW, 470)), (40, 0))
+    av = avatar(p); m2 = Image.new('L', av.size, 0); ImageDraw.Draw(m2).rectangle([0, 0, av.width, 478 - 100], fill=255)
+    im.alpha_composite(Image.composite(av, Image.new('RGBA', av.size, (0, 0, 0, 0)), m2), (CW // 2 - av.width // 2 + 40, 100))
     d.text((70, 110), str(p['r']), font=font('Inter Black', 110), fill=ink, anchor='lm')
     d.text((74, 200), p['pos'], font=font('Inter Black', 56), fill=ink, anchor='lm')
     im.alpha_composite(emoji(p['flag'], 84), (70, 245))
@@ -161,8 +204,8 @@ def frame(t):
         d = ImageDraw.Draw(im)
         if t > 0.6: text(d, (W // 2, 1440), str(max(1, n)), 150, (255, 255, 255), sw=10)
         return stamp(im)
-    if t >= INTRO + 3 * PACK_T:
-        u = t - INTRO - 3 * PACK_T
+    if t >= END3:
+        u = t - END3
         title_bar(d, 'WHICH PACK', (255, 255, 255), y=200)
         title_bar(d, 'DID YOU PICK?', (255, 230, 80), y=310)
         for i in range(3):
@@ -174,7 +217,7 @@ def frame(t):
         d = ImageDraw.Draw(im)
         text(d, (W // 2, 1400), 'Comment 1, 2 or 3', 70, (255, 255, 255), sw=6)
         return stamp(im)
-    i = int((t - INTRO) // PACK_T); u = t - INTRO - i * PACK_T; p = PLAYERS[i]
+    i = max(k for k in range(3) if t >= START[k]); u = t - START[i]; p = PLAYERS[i]
     title_bar(d, f'PACK {i + 1}', (255, 255, 255), y=230)
     col = (255, 120, 220) if p['hero'] else (255, 210, 90)
     if u < 1.4:   # pack flies to centre and shakes
@@ -208,7 +251,7 @@ def frame(t):
     return stamp(im)
 
 if '--preview' in sys.argv:
-    for tt in (1.5, INTRO + 1.0, INTRO + 2.2, INTRO + 3.0, INTRO + 6.0, INTRO + 2 * PACK_T + 6, T - 1):
+    for tt in (1.5, INTRO + 1.0, INTRO + 2.2, INTRO + 3.0, INTRO + 6.0, START[2] + 5, T - 1):
         frame(tt).convert('RGB').save(f'{OUT}.{tt:.1f}.jpg', quality=85)
     print(PLAYERS); sys.exit()
 
@@ -222,7 +265,7 @@ au = Audio(T)
 au.music_bed(T - 1.0, intense_from=INTRO, bpm=118)
 au.say(0.2, 'Pick a pack! One, two, or three?')
 for i, p in enumerate(PLAYERS):
-    a = INTRO + i * PACK_T
+    a = START[i]
     au.say(a + 0.1, ['Pack one.', 'Pack two.', 'Pack three.'][i])
     for k in range(8): au.sfx_at(a + 0.6 + k * 0.1, tick())
     au.sfx_at(a + 1.4, whoosh(0.5, 0.5)); au.sfx_at(a + 1.4, chime(0.8))
@@ -231,8 +274,8 @@ for i, p in enumerate(PLAYERS):
     for st in steps: au.sfx_at(b, heartbeat(0.6) if p['hero'] else pop(0.3)); b += st
     au.sfx_at(b, chime(1.2))
     if p['hero']:
-        au.sfx_at(a + 1.6, crowd(PACK_T - 1.8, 0.35)); au.say(b - steps[2] + 0.2, "It's a walkout!")
-au.say(INTRO + 3 * PACK_T + 0.3, 'Which pack did you pick? Comment one, two, or three!')
+        au.sfx_at(a + 1.6, crowd(DUR[i] - 1.8, 0.35)); au.say(b - steps[2] + 0.2, "It's a walkout!")
+au.say(END3 + 0.3, 'Which pack did you pick? Comment one, two, or three!')
 
 wav = OUT + '.wav'; au.write(wav)
 enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
