@@ -125,3 +125,4 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
   PLcCXibqb3W6w "Math Tests 🧮 Can You Pass?" = S6-QMMkQfgA, oOuFznR5ljw;
   PLA0sAqxxCuGA "Brain Warp Lab Episodes" = xvUwadB7Ep4, 74KR2mESnkI, R3K6T2zkNlo, GPozJHY0NLo, on_muncNw6Y, oFbw3FyMans.
   Older Shorts playlists (odd one out / emoji math / illusions / spot the difference) left as they were.
+- 2026-12-08 12:45Z: oa-001 Animal Edition uploaded via vidIQ (post 078abf42): JFUTvEXL344, verified private + publishAt 12-13 17:00Z, added to PLdjcL6tvuTiw. vidIQ YT left today: 1.
