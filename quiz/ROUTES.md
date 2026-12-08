@@ -93,3 +93,9 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
   "Related video" link on a Short is Studio-only (user sets it by hand). Daily pack Shorts: quiz/packs.py SEED (players from quiz/packcards.py DB).
 - 2026-12-08 03:12 (user: "Bir ölçelim de öyle arka arkaya video at. Tutarsa atalım, yoksa bekleyelim"): daily pack task trig_01XcBWRDWxuPkggQPupTk6Qg
   DISABLED. 48 h check on 12-10 03:10Z (trig_01CiiyRNFJ64VRh8b2uSEM9w) re-enables it only if the test clearly works. Same rule for new BWL concepts.
+
+## Playlists (Box Pop, 2026-12-08)
+- PLD4J0KACCKlU Football Pack Opening: -F8jW5fKBpo, cJQ2TRyVL3U. New pack Shorts/longs go here.
+- PLcQZfZpta1yk Choose Your Gift: JMhJk5c3z1I, JB-QKrookB8 + 19 gift Shorts (21 total, checked).
+- PLFpTHJOj4Ljk Christmas Quizzes: VgfJAHzjMJY + 4 birth-month Shorts.
+- Insert: POST playlistItems?part=snippet&fields=id (connection 025394bc).
