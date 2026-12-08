@@ -85,3 +85,6 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - VgfJAHzjMJY: title kept, thumbnail xs001.jpg
 - Shorts got unique titles (dup titles removed): soKpBPVxKMg, su_E9-jryj0, zkstq2JRSZ4, N2NQ5wfmNFA, klwp7llLQcA
 - Compare views on 12-09 / 12-13.
+- 2026-12-08 02:56 (user: "Şimdi başlat... bir tane gönder"): Box Pop concept test — football "Pick a Pack" Shorts (quiz/packs.py, own card design,
+  cartoon avatars, no photos/club/EA art). #1 pk-002 public cJQ2TRyVL3U (Zapier 025394bc, cat 17). Plan: 1/day for 7–10 days, compare
+  views vs old Box Pop Shorts; no rename/logo change unless it works. Old videos stay.
