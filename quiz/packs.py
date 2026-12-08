@@ -20,6 +20,8 @@ HEROES = [('MBAPPÉ', '🇫🇷', 'ST', 96), ('HAALAND', '🇳🇴', 'ST', 95), 
 GOLDS = [('ARDA GÜLER', '🇹🇷', 'CAM', 86), ('KUBO', '🇯🇵', 'RW', 84), ('SON', '🇰🇷', 'LW', 85), ('MUSIALA', '🇩🇪', 'CAM', 88),
          ('PEDRI', '🇪🇸', 'CM', 88), ('VAN DIJK', '🇳🇱', 'CB', 88), ('LEWANDOWSKI', '🇵🇱', 'ST', 86), ('MODRIĆ', '🇭🇷', 'CM', 84),
          ('KVARATSKHELIA', '🇬🇪', 'LW', 87), ('ØDEGAARD', '🇳🇴', 'CAM', 87), ('KENAN YILDIZ', '🇹🇷', 'LW', 85), ('DE BRUYNE', '🇧🇪', 'CM', 87)]
+import packcards as PC
+HEROES = [x for x in PC.DB if x[3] >= 90]; GOLDS = [x for x in PC.DB if 84 <= x[3] < 90]
 picks = rnd.sample(GOLDS, 2); picks.insert(rnd.choice([1, 2]), rnd.choice(HEROES))   # the walkout is never pack 1
 PLAYERS = []
 for name, flag, pos, r in picks:
@@ -158,7 +160,7 @@ def card_img(p):
     if p['hero']:
         d.text((CW - 70, 110), '★', font=font('Inter Black', 70), fill=acc, anchor='mm')
     return im
-CARDS = [card_img(p) for p in PLAYERS]
+CARDS = [PC.card_img(p) for p in PLAYERS]
 
 def shadowed(base, layer, xy, blur=18, off=(10, 16), alpha=160):
     pad = blur * 3; a = layer.split()[3].point(lambda v: alpha if v > 10 else 0)

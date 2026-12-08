@@ -88,3 +88,6 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - 2026-12-08 02:56 (user: "Şimdi başlat... bir tane gönder"): Box Pop concept test — football "Pick a Pack" Shorts (quiz/packs.py, own card design,
   cartoon avatars, no photos/club/EA art). #1 pk-002 public cJQ2TRyVL3U (Zapier 025394bc, cat 17). Plan: 1/day for 7–10 days, compare
   views vs old Box Pop Shorts; no rename/logo change unless it works. Old videos stay.
+- 2026-12-08 03:06 (user: "direkt uzun video da atabilirsin... aralarına bağlantı yapabilirsin"): long pl-001 "Build Your Dream Team"
+  public -F8jW5fKBpo (quiz/packs_long.py, 11 rounds x 3 packs, 4:07, thumb set). Short cJQ2TRyVL3U description now links the long one.
+  "Related video" link on a Short is Studio-only (user sets it by hand). Daily pack Shorts: quiz/packs.py SEED (players from quiz/packcards.py DB).
