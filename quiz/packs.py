@@ -218,6 +218,9 @@ def frame(t):
             text(d, (30 + i * 345 + CW * 0.29, 700), str(i + 1), 80, (255, 255, 255), sw=7)
         d = ImageDraw.Draw(im)
         text(d, (W // 2, 1400), 'Comment 1, 2 or 3', 70, (255, 255, 255), sw=6)
+        if u > 1.2:
+            d.rounded_rectangle([90, 1450, W - 90, 1550], 40, fill=(230, 40, 70, 255), outline=(10, 10, 30, 255), width=5)
+            text(d, (W // 2, 1500), 'FULL DREAM TEAM VIDEO ON OUR CHANNEL', fit('FULL DREAM TEAM VIDEO ON OUR CHANNEL', W - 240, 46), (255, 255, 255), sw=4)
         return stamp(im)
     i = max(k for k in range(3) if t >= START[k]); u = t - START[i]; p = PLAYERS[i]
     title_bar(d, f'PACK {i + 1}', (255, 255, 255), y=230)
