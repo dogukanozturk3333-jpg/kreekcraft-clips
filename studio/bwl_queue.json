@@ -569,8 +569,10 @@
     "can you solve it"
    ],
    "category_id": "24",
-   "status": "todo",
-   "note": "debate format, ElevenLabs voice (Ethan) 12-06"
+   "status": "done",
+   "note": "debate format, ElevenLabs voice (Ethan) 12-06; vidIQ post c9a89b3f 12-09 08:37Z, YT public publishAt 12-09 16:00Z + IG same time",
+   "youtube_id": "9NOpruWQtRw",
+   "publishAt": "2026-12-09T16:00:00Z"
   },
   {
    "key": "cafe-02",
