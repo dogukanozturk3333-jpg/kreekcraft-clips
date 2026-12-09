@@ -1,0 +1,23 @@
+# Voice lines for the compound-interest sample (channel3/compound.py). Numbers: $200/month, 8%/yr, monthly compounding, to age 65.
+LINES = [
+ "Three friends invest the same two hundred dollars a month.",
+ "At sixty-five, one of them is a millionaire. Another has less than two hundred thousand.",
+ "The only difference is when they started.",
+ "Alex starts at twenty.",
+ "Ben waits until thirty.",
+ "And Chris starts at forty.",
+ "They all put two hundred dollars a month into the same index fund, with an average return of eight percent a year.",
+ "Let's fast forward.",
+ "At thirty, Alex already has thirty-six thousand dollars. Ben is just starting.",
+ "At forty, Alex has almost one hundred eighteen thousand. Chris hasn't invested a single dollar yet.",
+ "At fifty, Alex is close to three hundred thousand.",
+ "And at sixty-five...",
+ "Chris put in sixty thousand dollars, and ends with about one hundred ninety thousand.",
+ "Ben put in eighty-four thousand, and ends with about four hundred fifty-nine thousand.",
+ "Alex put in one hundred eight thousand, and ends with over one million dollars.",
+ "Alex invested forty-eight thousand more than Chris, but ended up with more than five times as much.",
+ "To catch up, Chris would need to invest about one thousand one hundred dollars, every single month.",
+ "That's compound interest. Your money earns money, and then that money earns money too.",
+ "The best time to start was yesterday. The second best time is today.",
+ "Which friend are you? Tell me in the comments, and subscribe for more money facts.",
+]
