@@ -16,7 +16,8 @@ XMAS = '--xmas' in sys.argv
 FOOD = '--food' in sys.argv
 ANIM = '--animals' in sys.argv
 SPORT = '--sports' in sys.argv
-THEMED = FOOD or ANIM or XMAS or SPORT
+FACES = '--faces' in sys.argv
+THEMED = FOOD or ANIM or XMAS or SPORT or FACES
 W, H, FPS = 1920, 1080, 30
 rnd = random.Random(SEED)
 
@@ -62,11 +63,20 @@ if SPORT:
         'HARD':   ['🥇🥉', '🥇🥈', '🥈🥉', '⚾🏐', '🏒🏑', '🏉🏈', '🏀🏉', '⚾🥎', '🎟️🎫', '⚽🏐', '🤽🏊', '🏊🚣', '🏄🚣', '⛷️🏂',
                    '🏁🚩', '🏀🏈', '🚴🏇', '🏅🎖️', '⛹️🤾', '👟🥾'],
     }
+if FACES:
+    PAIRS = {
+        'EASY':   ['😀😡', '😂😭', '😍🤢', '😎😱', '🥶🥵', '🤡👻', '😴🤩', '🤠👽', '😇😈', '🥳😷', '🤓🤑', '😜😰', '🙂🤬', '😺🤖',
+                   '🥸😵', '🤗😤', '😋💀', '🤥😳', '🤫🥴', '😏🤯'],
+        'MEDIUM': ['😀😁', '😂🤣', '😍🥰', '😢😭', '😠😡', '😎🤓', '😴😪', '🤔🤨', '😱😨', '🙂😊', '😉😜', '😛😝', '🥶😰', '🤒🤕',
+                   '😺😸', '😹😻', '🙄😒', '😤😠', '🤐😶', '😇🙂'],
+        'HARD':   ['😀😃', '😄😁', '😐😑', '😮😯', '😟🙁', '😊🙂', '😃😄', '😗😙', '😶😐', '😬😁', '😚😙', '😞😔', '😣😖', '😓😥',
+                   '😦😧', '☹️🙁', '😕😟', '😌😔', '😲😮', '😸😺'],
+    }
 TIERS = [('EASY', 6, 7.0, bwlkit.GREEN), ('MEDIUM', 8, 9.0, bwlkit.AMBER), ('HARD', 10, 11.0, bwlkit.RED), ('IMPOSSIBLE', 12, 13.0, (190, 90, 255))]
 if THEMED: TIERS = [('EASY', 6, 7.0, bwlkit.GREEN), ('MEDIUM', 8, 9.0, bwlkit.AMBER), ('HARD', 10, 11.0, bwlkit.RED)]
 INTRO, CARD_T, REVEAL, OUTRO = 7.0, 3.0, 1.8, 9.0
 if THEMED: INTRO = 9.5
-TITLE = 'ODD SPORT OUT' if SPORT else 'ODD FOOD OUT' if FOOD else 'ODD ANIMAL OUT' if ANIM else 'FIND THE ODD EMOJI' if not XMAS else 'ODD XMAS OUT'
+TITLE = 'ODD FACE OUT' if FACES else 'ODD SPORT OUT' if SPORT else 'ODD FOOD OUT' if FOOD else 'ODD ANIMAL OUT' if ANIM else 'FIND THE ODD EMOJI' if not XMAS else 'ODD XMAS OUT'
 
 # ---------------------------------------------------------------- levels
 levels = []
@@ -236,7 +246,7 @@ if '--preview' in sys.argv:          # sample frames only (layout check), no aud
     print('preview', round(T, 1), 's', NL, 'levels'); sys.exit()
 
 # ---------------------------------------------------------------- audio
-INTRO_LINE = ("Sixty levels of animals." if ANIM else "Sixty Christmas levels." if XMAS else "Sixty levels of sports." if SPORT else "Sixty levels of food.") + " One of them is different every time. Find it before the timer runs out, keep your score, and tell us how far you got!"
+INTRO_LINE = ("Sixty levels of faces." if FACES else "Sixty levels of animals." if ANIM else "Sixty Christmas levels." if XMAS else "Sixty levels of sports." if SPORT else "Sixty levels of food.") + " One of them is different every time. Find it before the timer runs out, keep your score, and tell us how far you got!"
 
 au = Audio(T)
 au.music_bed(T - OUTRO + 0.5, intense_from=None, bpm=104)

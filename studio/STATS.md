@@ -37,3 +37,6 @@ Possible causes: Shorts feed not picking them up after the 11-29 upload-limit in
   7 BWL uploads in the last 24 h → watch for a Box-Pop-style slowdown; no extra BWL Shorts beyond Metricool + mv-001 tonight.
 - Stock: Metricool posts 1 Short/day until 12-17, Ep5/Ep6 scheduled 12-08/12-11, mv-001 at 01:58Z → ≥5 days covered, nothing rendered.
 - Trend scan skipped (credits). Next: new odd-one-out (sDR6 style) + debate math at the latest quality.
+- 2026-12-09 planning: BWL 41 subs, 61.3k total views. Last 365 d: Shorts 53.5k views / 143 h, long-form 587 views / 21.5 h (of 4,000 h needed), subs +41.
+  Best 7 d: odd-one-out 20 s Shorts sDR6 8.3k, EIvc 4.9k, w7Bi 2.9k; debate math ~0.9-1k with most comments. Worst: spot-the-difference 12-22, crowded-day Shorts 2-6. Longs 4-241 views.
+  Production: oc-001 Faces Edition (60 levels, Ethan intro line, 140 EL credits) rendered for 12-20 17:00Z.
