@@ -7,7 +7,8 @@
   "Titles stay under 100 characters; default_audio_language 'en'; madeForKids false; category 24.",
   "Christmas pack (xodd/xmath) is interleaved: from Dec 2 one Christmas Short per day.",
   "Micro puzzles (mmath/xmmath, 7 s, answer not shown) sit in the middle slot of every day; answers in channel2/micro/ANSWERS.md.",
-  "Items marked 'scheduled via Metricool' are handled there: the Zapier task must skip them (only 'todo' items)."
+  "Items marked 'scheduled via Metricool' are handled there: the Zapier task must skip them (only 'todo' items).",
+  "2026-12-09 USER: upload more, odd-one-out first. Daily vidIQ run takes up to 2 Shorts in queue order (2 odd-one-out : 1 debate math). Titles: one clean hook, no hashtags; description ends with 3 hashtags."
  ],
  "items": [
   {
@@ -575,10 +576,326 @@
    "publishAt": "2026-12-09T16:00:00Z"
   },
   {
+   "key": "odd-028",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-028.mp4",
+   "title": "Find the Odd One Out in 4 Seconds ⏱️",
+   "description": "Find the odd one out in all three levels before time runs out! 🧠 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#findtheoddoneout #brainteaser #puzzle",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji puzzle",
+    "brain teaser",
+    "puzzle",
+    "eye test",
+    "brain test"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
+   "key": "odd-030",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-030.mp4",
+   "title": "Can You Beat Level 3? 😈 Find the Odd One Out",
+   "description": "Find the odd one out in all three levels before time runs out! 🧠 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#findtheoddoneout #brainteaser #puzzle",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji puzzle",
+    "brain teaser",
+    "puzzle",
+    "eye test",
+    "brain test"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "ig_done": "Instagram posted via vidIQ 2026-11-30 (YouTube still todo)",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
+   "key": "db-003",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-003.mp4",
+   "title": "90% Get This Wrong 😳 3 − 3 × 6 + 2 = ?",
+   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#math #brainteaser #iqtest",
+   "tags": [
+    "math puzzle",
+    "order of operations",
+    "viral math",
+    "brain teaser",
+    "iq test",
+    "math riddle",
+    "can you solve it"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "note": "debate format, ElevenLabs voice (Ethan) 12-06",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
+   "key": "odd-031",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-031.mp4",
+   "title": "Only 1% Find All 3 👀 Odd One Out Challenge",
+   "description": "Find the odd one out in all three levels before time runs out! 🧠 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#findtheoddoneout #brainteaser #puzzle",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji puzzle",
+    "brain teaser",
+    "puzzle",
+    "eye test",
+    "brain test"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
+   "key": "odd-032",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-032.mp4",
+   "title": "Spot the Odd Emoji Before Time Runs Out ⏰",
+   "description": "Find the odd one out in all three levels before time runs out! 🧠 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#findtheoddoneout #brainteaser #puzzle",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji puzzle",
+    "brain teaser",
+    "puzzle",
+    "eye test",
+    "brain test"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
+   "key": "db-004",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-004.mp4",
+   "title": "90% Get This Wrong 😳 50 + 50 − 25 × 0 + 2 + 2 = ?",
+   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#math #brainteaser #iqtest",
+   "tags": [
+    "math puzzle",
+    "order of operations",
+    "viral math",
+    "brain teaser",
+    "iq test",
+    "math riddle",
+    "can you solve it"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "note": "debate format, ElevenLabs voice (Ethan) 12-06",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
+   "key": "odd-033",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-033.mp4",
+   "title": "Find the Odd One Out in 4 Seconds ⏱️",
+   "description": "Find the odd one out in all three levels before time runs out! 🧠 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#findtheoddoneout #brainteaser #puzzle",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji puzzle",
+    "brain teaser",
+    "puzzle",
+    "eye test",
+    "brain test"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
+   "key": "odd-034",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-034.mp4",
+   "title": "Can You Beat Level 3? 😈 Find the Odd One Out",
+   "description": "Find the odd one out in all three levels before time runs out! 🧠 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#findtheoddoneout #brainteaser #puzzle",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji puzzle",
+    "brain teaser",
+    "puzzle",
+    "eye test",
+    "brain test"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
+   "key": "db-005",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-005.mp4",
+   "title": "90% Get This Wrong 😳 9 − 3 ÷ ⅓ + 1 = ?",
+   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#math #brainteaser #iqtest",
+   "tags": [
+    "math puzzle",
+    "order of operations",
+    "viral math",
+    "brain teaser",
+    "iq test",
+    "math riddle",
+    "can you solve it"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "note": "debate format, ElevenLabs voice (Ethan) 12-06",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
+   "key": "odd-035",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-035.mp4",
+   "title": "Only 1% Find All 3 👀 Odd One Out Challenge",
+   "description": "Find the odd one out in all three levels before time runs out! 🧠 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#findtheoddoneout #brainteaser #puzzle",
+   "tags": [
+    "find the odd one out",
+    "odd one out",
+    "emoji puzzle",
+    "brain teaser",
+    "puzzle",
+    "eye test",
+    "brain test"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
+   "key": "xodd-008",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13d218b/channel2/xmas/xodd-008.mp4",
+   "title": "Christmas Edition 🎄 Find the Odd One Out",
+   "description": "Christmas edition! 🎄 Find the odd one out in all three levels before time runs out. How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day this December.\n\n#findtheoddoneout #christmas #brainteaser",
+   "tags": [
+    "christmas puzzle",
+    "find the odd one out",
+    "christmas emoji puzzle",
+    "odd one out",
+    "brain teaser",
+    "christmas games",
+    "eye test"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
+   "key": "db-006",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-006.mp4",
+   "title": "90% Get This Wrong 😳 5 + 5 × 5 − 5 = ?",
+   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#math #brainteaser #iqtest",
+   "tags": [
+    "math puzzle",
+    "order of operations",
+    "viral math",
+    "brain teaser",
+    "iq test",
+    "math riddle",
+    "can you solve it"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "note": "debate format, ElevenLabs voice (Ethan) 12-06",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
+   "key": "db-007",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-007.mp4",
+   "title": "90% Get This Wrong 😳 10 × 10 + 10 − 10 ÷ 10 = ?",
+   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#math #brainteaser #iqtest",
+   "tags": [
+    "math puzzle",
+    "order of operations",
+    "viral math",
+    "brain teaser",
+    "iq test",
+    "math riddle",
+    "can you solve it"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "note": "debate format, ElevenLabs voice (Ethan) 12-06",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
+   "key": "db-008",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-008.mp4",
+   "title": "90% Get This Wrong 😳 2 + 2 × 2 − 2 = ?",
+   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#math #brainteaser #iqtest",
+   "tags": [
+    "math puzzle",
+    "order of operations",
+    "viral math",
+    "brain teaser",
+    "iq test",
+    "math riddle",
+    "can you solve it"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "note": "debate format, ElevenLabs voice (Ethan) 12-06",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
+   "key": "db-009",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-009.mp4",
+   "title": "90% Get This Wrong 😳 7 + 7 ÷ 7 + 7 × 7 − 7 = ?",
+   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#math #brainteaser #iqtest",
+   "tags": [
+    "math puzzle",
+    "order of operations",
+    "viral math",
+    "brain teaser",
+    "iq test",
+    "math riddle",
+    "can you solve it"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "note": "debate format, ElevenLabs voice (Ethan) 12-06",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
+   "key": "db-010",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-010.mp4",
+   "title": "90% Get This Wrong 😳 4 + 4 × 4 + 4 = ?",
+   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#math #brainteaser #iqtest",
+   "tags": [
+    "math puzzle",
+    "order of operations",
+    "viral math",
+    "brain teaser",
+    "iq test",
+    "math riddle",
+    "can you solve it"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "note": "debate format, ElevenLabs voice (Ethan) 12-06",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
+   "key": "db-011",
+   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-011.mp4",
+   "title": "90% Get This Wrong 😳 100 ÷ 10 × 10 = ?",
+   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#math #brainteaser #iqtest",
+   "tags": [
+    "math puzzle",
+    "order of operations",
+    "viral math",
+    "brain teaser",
+    "iq test",
+    "math riddle",
+    "can you solve it"
+   ],
+   "category_id": "24",
+   "status": "todo",
+   "note": "debate format, ElevenLabs voice (Ethan) 12-06",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
+  },
+  {
    "key": "cafe-02",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/illusions/cafe-02.mp4",
-   "title": "Are These Lines Straight or Tilted? 👀 Optical Illusion #shorts",
-   "description": "Are these grey lines straight or tilted? Look closely… then watch the reveal! 👀 The cafe wall optical illusion.\nStraight or tilted? Comment below 👇 New brain puzzles and illusions every day.\n\n#shorts #opticalillusion #illusion #brain",
+   "title": "Are These Lines Straight or Tilted? 👀 Optical Illusion",
+   "description": "Are these grey lines straight or tilted? Look closely… then watch the reveal! 👀 The cafe wall optical illusion.\nStraight or tilted? Comment below 👇 New brain puzzles and illusions every day.\n\n#brainteaser #puzzle #iqtest",
    "tags": [
     "optical illusion",
     "cafe wall illusion",
@@ -590,49 +907,14 @@
    ],
    "category_id": "24",
    "status": "todo",
-   "ig_done": "Instagram posted via vidIQ 2026-11-30 (YouTube still todo)"
-  },
-  {
-   "key": "db-003",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-003.mp4",
-   "title": "90% Get This Wrong 😳 3 − 3 × 6 + 2 = ? #shorts #math",
-   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#shorts #mathpuzzle #brainteaser #iqtest #maths",
-   "tags": [
-    "math puzzle",
-    "order of operations",
-    "viral math",
-    "brain teaser",
-    "iq test",
-    "math riddle",
-    "can you solve it"
-   ],
-   "category_id": "24",
-   "status": "todo",
-   "note": "debate format, ElevenLabs voice (Ethan) 12-06"
-  },
-  {
-   "key": "db-004",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-004.mp4",
-   "title": "90% Get This Wrong 😳 50 + 50 − 25 × 0 + 2 + 2 = ? #shorts #math",
-   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#shorts #mathpuzzle #brainteaser #iqtest #maths",
-   "tags": [
-    "math puzzle",
-    "order of operations",
-    "viral math",
-    "brain teaser",
-    "iq test",
-    "math riddle",
-    "can you solve it"
-   ],
-   "category_id": "24",
-   "status": "todo",
-   "note": "debate format, ElevenLabs voice (Ethan) 12-06"
+   "ig_done": "Instagram posted via vidIQ 2026-11-30 (YouTube still todo)",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "txt-013",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/text/txt-013.mp4",
-   "title": "Find the Odd Letter in 4 Seconds 🔍 #shorts",
-   "description": "Find the odd letter or number in all three levels before time runs out! 🔍 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#shorts #puzzle #hiddenletter #brainteaser",
+   "title": "Find the Odd Letter in 4 Seconds 🔍",
+   "description": "Find the odd letter or number in all three levels before time runs out! 🔍 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#findtheoddoneout #eyetest #brainteaser",
    "tags": [
     "find the odd letter",
     "hidden letter",
@@ -643,49 +925,14 @@
     "focus test"
    ],
    "category_id": "24",
-   "status": "todo"
-  },
-  {
-   "key": "db-005",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-005.mp4",
-   "title": "90% Get This Wrong 😳 9 − 3 ÷ ⅓ + 1 = ? #shorts #math",
-   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#shorts #mathpuzzle #brainteaser #iqtest #maths",
-   "tags": [
-    "math puzzle",
-    "order of operations",
-    "viral math",
-    "brain teaser",
-    "iq test",
-    "math riddle",
-    "can you solve it"
-   ],
-   "category_id": "24",
    "status": "todo",
-   "note": "debate format, ElevenLabs voice (Ethan) 12-06"
-  },
-  {
-   "key": "db-006",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-006.mp4",
-   "title": "90% Get This Wrong 😳 5 + 5 × 5 − 5 = ? #shorts #math",
-   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#shorts #mathpuzzle #brainteaser #iqtest #maths",
-   "tags": [
-    "math puzzle",
-    "order of operations",
-    "viral math",
-    "brain teaser",
-    "iq test",
-    "math riddle",
-    "can you solve it"
-   ],
-   "category_id": "24",
-   "status": "todo",
-   "note": "debate format, ElevenLabs voice (Ethan) 12-06"
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "math-022",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/math/math-022.mp4",
-   "title": "What's Your Answer? 🤔 Emoji Math Puzzle #shorts",
-   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#shorts #mathpuzzle #emojimath #brainteaser",
+   "title": "What's Your Answer? 🤔 Emoji Math Puzzle",
+   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#emojimath #mathpuzzle #brainteaser",
    "tags": [
     "emoji math",
     "math puzzle",
@@ -696,49 +943,14 @@
     "iq test"
    ],
    "category_id": "24",
-   "status": "todo"
-  },
-  {
-   "key": "db-007",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-007.mp4",
-   "title": "90% Get This Wrong 😳 10 × 10 + 10 − 10 ÷ 10 = ? #shorts #math",
-   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#shorts #mathpuzzle #brainteaser #iqtest #maths",
-   "tags": [
-    "math puzzle",
-    "order of operations",
-    "viral math",
-    "brain teaser",
-    "iq test",
-    "math riddle",
-    "can you solve it"
-   ],
-   "category_id": "24",
    "status": "todo",
-   "note": "debate format, ElevenLabs voice (Ethan) 12-06"
-  },
-  {
-   "key": "db-008",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-008.mp4",
-   "title": "90% Get This Wrong 😳 2 + 2 × 2 − 2 = ? #shorts #math",
-   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#shorts #mathpuzzle #brainteaser #iqtest #maths",
-   "tags": [
-    "math puzzle",
-    "order of operations",
-    "viral math",
-    "brain teaser",
-    "iq test",
-    "math riddle",
-    "can you solve it"
-   ],
-   "category_id": "24",
-   "status": "todo",
-   "note": "debate format, ElevenLabs voice (Ethan) 12-06"
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "ebbinghaus-02",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/illusions/ebbinghaus-02.mp4",
-   "title": "Which Orange Circle Is Bigger? 🟠 Look Again… #shorts",
-   "description": "Which orange circle is bigger, left or right? Look again… 🟠 The Ebbinghaus size illusion.\nLeft or right? Comment below 👇 New brain puzzles and illusions every day.\n\n#shorts #opticalillusion #illusion #brain",
+   "title": "Which Orange Circle Is Bigger? 🟠 Look Again…",
+   "description": "Which orange circle is bigger, left or right? Look again… 🟠 The Ebbinghaus size illusion.\nLeft or right? Comment below 👇 New brain puzzles and illusions every day.\n\n#brainteaser #puzzle #iqtest",
    "tags": [
     "optical illusion",
     "ebbinghaus illusion",
@@ -750,49 +962,14 @@
    ],
    "category_id": "24",
    "status": "todo",
-   "ig_done": "Instagram posted via vidIQ 2026-11-30 (YouTube still todo)"
-  },
-  {
-   "key": "db-009",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-009.mp4",
-   "title": "90% Get This Wrong 😳 7 + 7 ÷ 7 + 7 × 7 − 7 = ? #shorts #math",
-   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#shorts #mathpuzzle #brainteaser #iqtest #maths",
-   "tags": [
-    "math puzzle",
-    "order of operations",
-    "viral math",
-    "brain teaser",
-    "iq test",
-    "math riddle",
-    "can you solve it"
-   ],
-   "category_id": "24",
-   "status": "todo",
-   "note": "debate format, ElevenLabs voice (Ethan) 12-06"
-  },
-  {
-   "key": "db-010",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-010.mp4",
-   "title": "90% Get This Wrong 😳 4 + 4 × 4 + 4 = ? #shorts #math",
-   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#shorts #mathpuzzle #brainteaser #iqtest #maths",
-   "tags": [
-    "math puzzle",
-    "order of operations",
-    "viral math",
-    "brain teaser",
-    "iq test",
-    "math riddle",
-    "can you solve it"
-   ],
-   "category_id": "24",
-   "status": "todo",
-   "note": "debate format, ElevenLabs voice (Ethan) 12-06"
+   "ig_done": "Instagram posted via vidIQ 2026-11-30 (YouTube still todo)",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "col-013",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/color/col-013.mp4",
-   "title": "Find the Different Color 🎨 Test Your Eyes #shorts",
-   "description": "Find the different color in all three levels — the gap gets smaller every time! 🎨 How far did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#shorts #colortest #eyetest #brainteaser",
+   "title": "Find the Different Color 🎨 Test Your Eyes",
+   "description": "Find the different color in all three levels — the gap gets smaller every time! 🎨 How far did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#colortest #eyetest #brainteaser",
    "tags": [
     "color test",
     "find the different color",
@@ -803,48 +980,14 @@
     "puzzle"
    ],
    "category_id": "24",
-   "status": "todo"
-  },
-  {
-   "key": "db-011",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/6b3b31e/channel2/debate/db-011.mp4",
-   "title": "90% Get This Wrong 😳 100 ÷ 10 × 10 = ? #shorts #math",
-   "description": "Can you solve it? Comment your answer 👇 Send it to a friend who thinks they're smart 😏\n\n#shorts #mathpuzzle #brainteaser #iqtest #maths",
-   "tags": [
-    "math puzzle",
-    "order of operations",
-    "viral math",
-    "brain teaser",
-    "iq test",
-    "math riddle",
-    "can you solve it"
-   ],
-   "category_id": "24",
    "status": "todo",
-   "note": "debate format, ElevenLabs voice (Ethan) 12-06"
-  },
-  {
-   "key": "odd-028",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-028.mp4",
-   "title": "Only Sharp Eyes Find All 3 👀 #shorts",
-   "description": "Find the odd one out in all three levels before time runs out! 🧠 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#shorts #puzzle #brainteaser #oddoneout",
-   "tags": [
-    "find the odd one out",
-    "odd one out",
-    "emoji puzzle",
-    "brain teaser",
-    "puzzle",
-    "eye test",
-    "brain test"
-   ],
-   "category_id": "24",
-   "status": "todo"
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "math-023",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/math/math-023.mp4",
-   "title": "Watch the Last Line… 👀 Emoji Math #shorts",
-   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#shorts #mathpuzzle #emojimath #brainteaser",
+   "title": "Watch the Last Line… 👀 Emoji Math",
+   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#emojimath #mathpuzzle #brainteaser",
    "tags": [
     "emoji math",
     "math puzzle",
@@ -855,13 +998,14 @@
     "iq test"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "txt-014",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/text/txt-014.mp4",
-   "title": "Can You Spot the Hidden Letter? 👀 #shorts",
-   "description": "Find the odd letter or number in all three levels before time runs out! 🔍 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#shorts #puzzle #hiddenletter #brainteaser",
+   "title": "Can You Spot the Hidden Letter? 👀",
+   "description": "Find the odd letter or number in all three levels before time runs out! 🔍 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#findtheoddoneout #eyetest #brainteaser",
    "tags": [
     "find the odd letter",
     "hidden letter",
@@ -872,13 +1016,14 @@
     "focus test"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "math-024",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/math/math-024.mp4",
-   "title": "Can You Solve It Before the Timer? ⏱️ Emoji Math #shorts",
-   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#shorts #mathpuzzle #emojimath #brainteaser",
+   "title": "Can You Solve It Before the Timer? ⏱️ Emoji Math",
+   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#emojimath #mathpuzzle #brainteaser",
    "tags": [
     "emoji math",
     "math puzzle",
@@ -889,13 +1034,14 @@
     "iq test"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "col-014",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/color/col-014.mp4",
-   "title": "How Good Are Your Eyes? 🎨 Color Test #shorts",
-   "description": "Find the different color in all three levels — the gap gets smaller every time! 🎨 How far did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#shorts #colortest #eyetest #brainteaser",
+   "title": "How Good Are Your Eyes? 🎨 Color Test",
+   "description": "Find the different color in all three levels — the gap gets smaller every time! 🎨 How far did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#colortest #eyetest #brainteaser",
    "tags": [
     "color test",
     "find the different color",
@@ -906,31 +1052,14 @@
     "puzzle"
    ],
    "category_id": "24",
-   "status": "todo"
-  },
-  {
-   "key": "odd-030",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-030.mp4",
-   "title": "Level 3 Is Evil 😈 Find the Odd One Out #shorts",
-   "description": "Find the odd one out in all three levels before time runs out! 🧠 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#shorts #puzzle #brainteaser #oddoneout",
-   "tags": [
-    "find the odd one out",
-    "odd one out",
-    "emoji puzzle",
-    "brain teaser",
-    "puzzle",
-    "eye test",
-    "brain test"
-   ],
-   "category_id": "24",
    "status": "todo",
-   "ig_done": "Instagram posted via vidIQ 2026-11-30 (YouTube still todo)"
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "math-025",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/math/math-025.mp4",
-   "title": "Order of Operations Trap 😈 Emoji Math #shorts",
-   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#shorts #mathpuzzle #emojimath #brainteaser",
+   "title": "Order of Operations Trap 😈 Emoji Math",
+   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#emojimath #mathpuzzle #brainteaser",
    "tags": [
     "emoji math",
     "math puzzle",
@@ -941,13 +1070,14 @@
     "iq test"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "txt-015",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/text/txt-015.mp4",
-   "title": "Only Sharp Eyes See It 🔍 Find the Odd One Out #shorts",
-   "description": "Find the odd letter or number in all three levels before time runs out! 🔍 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#shorts #puzzle #hiddenletter #brainteaser",
+   "title": "Only Sharp Eyes See It 🔍 Find the Odd One Out",
+   "description": "Find the odd letter or number in all three levels before time runs out! 🔍 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#findtheoddoneout #eyetest #brainteaser",
    "tags": [
     "find the odd letter",
     "hidden letter",
@@ -958,30 +1088,14 @@
     "focus test"
    ],
    "category_id": "24",
-   "status": "todo"
-  },
-  {
-   "key": "odd-031",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-031.mp4",
-   "title": "Find the Odd One Out in 4 Seconds ⏱️ #shorts",
-   "description": "Find the odd one out in all three levels before time runs out! 🧠 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#shorts #puzzle #brainteaser #oddoneout",
-   "tags": [
-    "find the odd one out",
-    "odd one out",
-    "emoji puzzle",
-    "brain teaser",
-    "puzzle",
-    "eye test",
-    "brain test"
-   ],
-   "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "math-026",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/math/math-026.mp4",
-   "title": "Solve the Last Line in 6 Seconds 🧠 Emoji Math #shorts",
-   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#shorts #mathpuzzle #emojimath #brainteaser",
+   "title": "Solve the Last Line in 6 Seconds 🧠 Emoji Math",
+   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#emojimath #mathpuzzle #brainteaser",
    "tags": [
     "emoji math",
     "math puzzle",
@@ -992,13 +1106,14 @@
     "iq test"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "mmath-011",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/mmath-011.mp4",
-   "title": "Solve the Last Line 🤔 #shorts #emojimath #riddle #maths",
-   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #quiz",
+   "title": "Solve the Last Line 🤔",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#emojimath #mathpuzzle #brainteaser",
    "tags": [
     "emoji math",
     "math puzzle",
@@ -1010,13 +1125,14 @@
     "quiz"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "col-015",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/color/col-015.mp4",
-   "title": "Can You See the Different Color? 👁️ #shorts",
-   "description": "Find the different color in all three levels — the gap gets smaller every time! 🎨 How far did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#shorts #colortest #eyetest #brainteaser",
+   "title": "Can You See the Different Color? 👁️",
+   "description": "Find the different color in all three levels — the gap gets smaller every time! 🎨 How far did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#colortest #eyetest #brainteaser",
    "tags": [
     "color test",
     "find the different color",
@@ -1027,13 +1143,14 @@
     "puzzle"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "mmath-012",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/mmath-012.mp4",
-   "title": "What's the Answer? 🧠 #shorts #emojimath #iqtest #puzzle",
-   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #quiz",
+   "title": "What's the Answer? 🧠",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#emojimath #mathpuzzle #brainteaser",
    "tags": [
     "emoji math",
     "math puzzle",
@@ -1045,30 +1162,14 @@
     "quiz"
    ],
    "category_id": "24",
-   "status": "todo"
-  },
-  {
-   "key": "odd-032",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-032.mp4",
-   "title": "Can You Beat Level 3? 😈 Find the Odd Emoji #shorts",
-   "description": "Find the odd one out in all three levels before time runs out! 🧠 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#shorts #puzzle #brainteaser #oddoneout",
-   "tags": [
-    "find the odd one out",
-    "odd one out",
-    "emoji puzzle",
-    "brain teaser",
-    "puzzle",
-    "eye test",
-    "brain test"
-   ],
-   "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "math-027",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/math/math-027.mp4",
-   "title": "What's Your Answer? 🤔 Emoji Math Puzzle #shorts",
-   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#shorts #mathpuzzle #emojimath #brainteaser",
+   "title": "What's Your Answer? 🤔 Emoji Math Puzzle",
+   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#emojimath #mathpuzzle #brainteaser",
    "tags": [
     "emoji math",
     "math puzzle",
@@ -1079,13 +1180,14 @@
     "iq test"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "xmmath-004",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/3356d83/channel2/micro/xmmath-004.mp4",
-   "title": "Can You Solve It? 🎅 #shorts #christmas #emojimath #puzzle",
-   "description": "Comment your answer 👇 Watch the order of operations!\n\n#shorts #emojimath #mathpuzzle #brainteaser #christmas",
+   "title": "Can You Solve It? 🎅",
+   "description": "Comment your answer 👇 Watch the order of operations!\n\n#emojimath #christmas #brainteaser",
    "tags": [
     "emoji math",
     "math puzzle",
@@ -1098,13 +1200,14 @@
     "christmas puzzle"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "txt-016",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/text/txt-016.mp4",
-   "title": "Find the Odd Character Before Time Runs Out ⏰ #shorts",
-   "description": "Find the odd letter or number in all three levels before time runs out! 🔍 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#shorts #puzzle #hiddenletter #brainteaser",
+   "title": "Find the Odd Character Before Time Runs Out ⏰",
+   "description": "Find the odd letter or number in all three levels before time runs out! 🔍 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#findtheoddoneout #eyetest #brainteaser",
    "tags": [
     "find the odd letter",
     "hidden letter",
@@ -1115,30 +1218,14 @@
     "focus test"
    ],
    "category_id": "24",
-   "status": "todo"
-  },
-  {
-   "key": "odd-033",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-033.mp4",
-   "title": "Only Sharp Eyes Find All 3 👀 #shorts",
-   "description": "Find the odd one out in all three levels before time runs out! 🧠 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#shorts #puzzle #brainteaser #oddoneout",
-   "tags": [
-    "find the odd one out",
-    "odd one out",
-    "emoji puzzle",
-    "brain teaser",
-    "puzzle",
-    "eye test",
-    "brain test"
-   ],
-   "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "math-028",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/math/math-028.mp4",
-   "title": "Watch the Last Line… 👀 Emoji Math #shorts",
-   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#shorts #mathpuzzle #emojimath #brainteaser",
+   "title": "Watch the Last Line… 👀 Emoji Math",
+   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#emojimath #mathpuzzle #brainteaser",
    "tags": [
     "emoji math",
     "math puzzle",
@@ -1149,13 +1236,14 @@
     "iq test"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "col-016",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/color/col-016.mp4",
-   "title": "Color Test: Can You Beat Level 3? 🎨 #shorts",
-   "description": "Find the different color in all three levels — the gap gets smaller every time! 🎨 How far did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#shorts #colortest #eyetest #brainteaser",
+   "title": "Color Test: Can You Beat Level 3? 🎨",
+   "description": "Find the different color in all three levels — the gap gets smaller every time! 🎨 How far did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#colortest #eyetest #brainteaser",
    "tags": [
     "color test",
     "find the different color",
@@ -1166,13 +1254,14 @@
     "puzzle"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "xmath-006",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13d218b/channel2/xmas/xmath-006.mp4",
-   "title": "Can You Solve This Christmas Emoji Math? 🎁 #shorts",
-   "description": "Christmas emoji math! 🎄 Work out each emoji, then watch the last line — order of operations is the trap. Comment your answer before the reveal 👇 New brain puzzles every day this December.\n\n#shorts #christmas #mathpuzzle #emojimath",
+   "title": "Can You Solve This Christmas Emoji Math? 🎁",
+   "description": "Christmas emoji math! 🎄 Work out each emoji, then watch the last line — order of operations is the trap. Comment your answer before the reveal 👇 New brain puzzles every day this December.\n\n#emojimath #christmas #brainteaser",
    "tags": [
     "christmas math puzzle",
     "emoji math",
@@ -1183,30 +1272,14 @@
     "christmas games"
    ],
    "category_id": "24",
-   "status": "todo"
-  },
-  {
-   "key": "odd-034",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-034.mp4",
-   "title": "Spot the Odd Emoji Before Time Runs Out ⏰ #shorts",
-   "description": "Find the odd one out in all three levels before time runs out! 🧠 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#shorts #puzzle #brainteaser #oddoneout",
-   "tags": [
-    "find the odd one out",
-    "odd one out",
-    "emoji puzzle",
-    "brain teaser",
-    "puzzle",
-    "eye test",
-    "brain test"
-   ],
-   "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "math-029",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/math/math-029.mp4",
-   "title": "Can You Solve It Before the Timer? ⏱️ Emoji Math #shorts",
-   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#shorts #mathpuzzle #emojimath #brainteaser",
+   "title": "Can You Solve It Before the Timer? ⏱️ Emoji Math",
+   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#emojimath #mathpuzzle #brainteaser",
    "tags": [
     "emoji math",
     "math puzzle",
@@ -1217,30 +1290,14 @@
     "iq test"
    ],
    "category_id": "24",
-   "status": "todo"
-  },
-  {
-   "key": "odd-035",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/oddone2/odd-035.mp4",
-   "title": "Level 3 Is Evil 😈 Find the Odd One Out #shorts",
-   "description": "Find the odd one out in all three levels before time runs out! 🧠 How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day.\n\n#shorts #puzzle #brainteaser #oddoneout",
-   "tags": [
-    "find the odd one out",
-    "odd one out",
-    "emoji puzzle",
-    "brain teaser",
-    "puzzle",
-    "eye test",
-    "brain test"
-   ],
-   "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "math-030",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13c8fae/channel2/math/math-030.mp4",
-   "title": "Order of Operations Trap 😈 Emoji Math #shorts",
-   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#shorts #mathpuzzle #emojimath #brainteaser",
+   "title": "Order of Operations Trap 😈 Emoji Math",
+   "description": "Can you solve this emoji math puzzle? Watch the last line — order of operations is the trap! Comment your answer before the reveal 👇 New brain puzzles every day.\n\n#emojimath #mathpuzzle #brainteaser",
    "tags": [
     "emoji math",
     "math puzzle",
@@ -1251,13 +1308,14 @@
     "iq test"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "xmath-007",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13d218b/channel2/xmas/xmath-007.mp4",
-   "title": "Christmas Math Puzzle 🎄 Watch the Last Line #shorts",
-   "description": "Christmas emoji math! 🎄 Work out each emoji, then watch the last line — order of operations is the trap. Comment your answer before the reveal 👇 New brain puzzles every day this December.\n\n#shorts #christmas #mathpuzzle #emojimath",
+   "title": "Christmas Math Puzzle 🎄 Watch the Last Line",
+   "description": "Christmas emoji math! 🎄 Work out each emoji, then watch the last line — order of operations is the trap. Comment your answer before the reveal 👇 New brain puzzles every day this December.\n\n#emojimath #christmas #brainteaser",
    "tags": [
     "christmas math puzzle",
     "emoji math",
@@ -1268,30 +1326,14 @@
     "christmas games"
    ],
    "category_id": "24",
-   "status": "todo"
-  },
-  {
-   "key": "xodd-008",
-   "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13d218b/channel2/xmas/xodd-008.mp4",
-   "title": "Christmas Eye Test 🎁 Find the Odd One Out #shorts",
-   "description": "Christmas edition! 🎄 Find the odd one out in all three levels before time runs out. How many did you get? Comment 1, 2 or 3 👇 New brain puzzles every day this December.\n\n#shorts #christmas #puzzle #oddoneout",
-   "tags": [
-    "christmas puzzle",
-    "find the odd one out",
-    "christmas emoji puzzle",
-    "odd one out",
-    "brain teaser",
-    "christmas games",
-    "eye test"
-   ],
-   "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   },
   {
    "key": "xmath-008",
    "video": "https://raw.githubusercontent.com/dogukanozturk3333-jpg/kreekcraft-clips/13d218b/channel2/xmas/xmath-008.mp4",
-   "title": "Holiday Emoji Math ⛄ Order of Operations Trap #shorts",
-   "description": "Christmas emoji math! 🎄 Work out each emoji, then watch the last line — order of operations is the trap. Comment your answer before the reveal 👇 New brain puzzles every day this December.\n\n#shorts #christmas #mathpuzzle #emojimath",
+   "title": "Holiday Emoji Math ⛄ Order of Operations Trap",
+   "description": "Christmas emoji math! 🎄 Work out each emoji, then watch the last line — order of operations is the trap. Comment your answer before the reveal 👇 New brain puzzles every day this December.\n\n#emojimath #christmas #brainteaser",
    "tags": [
     "christmas math puzzle",
     "emoji math",
@@ -1302,7 +1344,8 @@
     "christmas games"
    ],
    "category_id": "24",
-   "status": "todo"
+   "status": "todo",
+   "restyled": "2026-12-09 clean title, 3 hashtags"
   }
  ]
 }

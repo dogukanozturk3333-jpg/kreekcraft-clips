@@ -130,3 +130,6 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
 ## Channel 3 (Peekabox Quiz -> Trivizard)
 - 2026-12-09: name Trivizard (@Trivizard free on 12-09; backup Knowlympics). YouTube makes the user wait 5 days before renaming. Art in channel3/art, sample channel3/out/gk-001.mp4. Paused until the user says go.
 - 2026-12-09 12:53Z: ox-001 Christmas odd-one-out uploaded via vidIQ (post b29d4e13): i2kQV_U4YzI, verified private + publishAt 12-20 17:00Z, added to playlist PLdjcL6tvuTiw. vidIQ YT left today: 1.
+- 2026-12-09 13:35Z USER: views felt down; "yükleyebildiğin kadar yükle ... hareketlendirelim". Analysis: 20 s odd-one-out Shorts win (2k-8k), math Shorts plateau ~1k, spot-the-difference dead, days with 7-8 uploads left Shorts at 2-22 views, long videos 4-241 views.
+  Actions: os-001 Sports uploaded (post 238de3de) NkWC-G7kwXg private publishAt 12-11 17:00Z + playlist; trig_017euwNaj8wTQm2dWBVvoZVP (os-001 12-10) disabled. ox-001 moved to 12-16 17:00Z, description "More editions" line. Series: Food 12-09, Sports 12-11, Animals 12-13, Christmas 12-16, Faces target 12-20.
+  Queue: titles cleaned (no hashtags), 3 hashtags in description, reordered 2 odd-one-out : 1 debate. Daily vidIQ task now up to 2 Shorts (16:00Z, 19:00Z). vidIQ YT quota used up today.
