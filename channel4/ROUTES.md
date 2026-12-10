@@ -20,3 +20,4 @@ State 12-10: 0 videos, 0 subs.
 → Future Nebulull videos = themed manifestation frequencies, wealth first (see RESEARCH.md 12-10 scan).
 Queue idea order: 432Hz+888Hz "Millionaire Energy | Money Flows to You #01" · Remove Negative Energy + Good Luck (aura/7 chakra) · 963Hz God frequency (love/protection/wealth) · 999Hz miracles · nervous-system/cortisol.
 Titles: bold promise + Hz stack + numbered series (#1). Still low pace (hold until results); long versions after phone verification.
+- 12-10 08:06Z: nb-004 upload throttled again by Zapier (3rd time; not on channel). Pending uploads moved to 12-11 07:05Z (trig_01WkVYj7EWT2Zja9kH4YxfNx), nb-004 publish 12-11 09:00Z.
