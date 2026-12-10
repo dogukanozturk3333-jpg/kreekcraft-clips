@@ -11,3 +11,4 @@ State 12-10: 0 videos, 0 subs.
 - PLc3eScYREHrY  432Hz + 528Hz Deep Sleep Music 🌙       (violet look)  nb-001, ns-001
 - PLM_FBmcWuXAc  528Hz Sleep Music · Let Go of Stress 🌙 (teal look)    nb-002, ns-002
 - PLZDIlQiQc6t8  432Hz Delta Waves · Fall Asleep Fast 🌙 (rose look)    nb-003, ns-003
+- 12-10 nb-002 → H4ImxveW14c, nb-003 → QhfK721xK8Y, ns-001 → lAXyFPW6AiU, ns-002 → rJQ4IscB1VE (all public, in their playlists). ns-003 throttled by Zapier twice (not on channel) → one-shot retry scheduled +90 min.
