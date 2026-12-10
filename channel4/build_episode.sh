@@ -10,11 +10,11 @@ ENC=(-c:v libx264 -preset slow -crf 23 -r 24 -g 240 -keyint_min 240 -sc_threshol
 ff() { ffmpeg -y -loglevel error "$@"; }
 
 ff -i "$LOOP" -loop 1 -t 240 -i "$TITLE" -filter_complex \
-  "[1]format=rgba,fade=in:st=3:d=3:alpha=1,fade=out:st=24:d=4:alpha=1[t];[0][t]overlay=format=auto,format=yuv420p" "${ENC[@]}" "$WD/s_title.mp4"
+  "[1]format=rgba,fade=in:st=3:d=3:alpha=1,fade=out:st=24:d=4:alpha=1[t];[0][t]overlay=format=auto,format=yuv420p" -frames:v 5760 "${ENC[@]}" "$WD/s_title.mp4"
 ff -i "$LOOP" "${ENC[@]}" "$WD/s_bright.mp4"
 ff -i "$LOOP" -f lavfi -i "color=black:s=1920x1080:r=24:d=240" -filter_complex \
   "[1]format=rgba,fade=in:st=0:d=240:alpha=1,colorchannelmixer=aa=0.55[k];[0][k]overlay=format=auto,format=yuv420p" "${ENC[@]}" "$WD/s_trans.mp4"
-ff -i "$LOOP" -f lavfi -i "color=black:s=1920x1080:r=24:d=240" -filter_complex \
+[ "$TOTAL" -gt 960 ] && ff -i "$LOOP" -f lavfi -i "color=black:s=1920x1080:r=24:d=240" -filter_complex \
   "[1]format=rgba,colorchannelmixer=aa=0.55[k];[0][k]overlay=format=auto,format=yuv420p" "${ENC[@]}" "$WD/s_dim.mp4"
 
 N=$(( TOTAL / 240 ))
