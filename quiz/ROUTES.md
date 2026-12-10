@@ -99,3 +99,4 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - PLcQZfZpta1yk Choose Your Gift: JMhJk5c3z1I, JB-QKrookB8 + 19 gift Shorts (21 total, checked).
 - PLFpTHJOj4Ljk Christmas Quizzes: VgfJAHzjMJY + 4 birth-month Shorts.
 - Insert: POST playlistItems?part=snippet&fields=id (connection 025394bc).
+- 2026-12-10 USER: football pack test did not work ("Tutmadı"), channel "çöktü gibi". 48 h check trig_01CiiyRNFJ64VRh8b2uSEM9w disabled; daily pack task trig_01XcBWRDWxuPkggQPupTk6Qg stays disabled. Box Pop on hold.
