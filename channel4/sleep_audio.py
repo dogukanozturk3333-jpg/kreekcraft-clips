@@ -113,7 +113,10 @@ for ch in range(2):
 del tt
 
 # ---------- master: high-pass rumble, normalise to about -19 dBFS RMS, soft limit ----------
-mix = sosfiltfilt(butter(2, 28, 'high', fs=SR, output='sos'), mix)
+fr = np.fft.rfftfreq(N, 1 / SR); hp = 1 / np.sqrt(1 + (28 / np.maximum(fr, 1e-3)) ** 8)  # zero-phase, circular high-pass
+for ch in range(2):
+    mix[ch] = np.fft.irfft(np.fft.rfft(mix[ch]) * hp, N)
+del fr, hp
 rms = np.sqrt(np.mean(mix ** 2)); mix *= 10 ** (-19 / 20) / rms
 mix = np.tanh(mix * 1.1) / 1.1
 peak = np.abs(mix).max(); mix *= min(1, 0.89 / peak)
