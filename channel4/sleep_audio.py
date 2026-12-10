@@ -11,6 +11,7 @@ OUT = sys.argv[1]
 L_SEC = int(sys.argv[2]) if len(sys.argv) > 2 else 1200
 SEED = int(sys.argv[3]) if len(sys.argv) > 3 else 1
 TRANSPOSE = int(sys.argv[4]) if len(sys.argv) > 4 else 0
+TONES = [int(x) for x in sys.argv[5].split(',')] if len(sys.argv) > 5 else [432, 528]  # integer Hz -> seamless
 SR = 44100
 N = L_SEC * SR
 rng = np.random.default_rng(SEED)
@@ -97,10 +98,11 @@ del bells
 # ---------- frequency tones + delta binaural bed (integer cycles per loop -> seamless) ----------
 tt = np.arange(N) / SR
 slow = 0.5 + 0.5 * np.sin(2 * np.pi * tt / (L_SEC / 4))  # gentle breathing, period divides loop
-mix[0] += 0.020 * np.sin(2 * np.pi * 432 * tt) * (0.6 + 0.4 * slow)
-mix[1] += 0.020 * np.sin(2 * np.pi * 432 * tt) * (0.6 + 0.4 * slow)
-mix[0] += 0.012 * np.sin(2 * np.pi * 528 * tt) * (1 - 0.4 * slow)
-mix[1] += 0.012 * np.sin(2 * np.pi * 528 * tt) * (1 - 0.4 * slow)
+for j, f in enumerate(TONES):
+    amp = (0.020 if j == 0 else 0.012) * (0.7 if f > 700 else 1.0)  # high tones softer
+    env_t = (0.6 + 0.4 * slow) if j % 2 == 0 else (1 - 0.4 * slow)
+    mix[0] += amp * np.sin(2 * np.pi * f * tt) * env_t
+    mix[1] += amp * np.sin(2 * np.pi * f * tt) * env_t
 mix[0] += 0.030 * np.sin(2 * np.pi * 108 * tt)   # 108 Hz left
 mix[1] += 0.030 * np.sin(2 * np.pi * 111 * tt)   # 111 Hz right -> 3 Hz delta beat on headphones
 
