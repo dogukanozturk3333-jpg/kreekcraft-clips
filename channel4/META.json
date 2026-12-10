@@ -39,7 +39,9 @@
       "seed": 31,
       "pal": "violet",
       "moon": "right"
-    }
+    },
+    "playlist": "PLc3eScYREHrY",
+    "yt": "UmgZUjkt-7w"
   },
   "nb-002": {
     "title": "528Hz | 15 Minute Deep Sleep Music • Let Go of Stress, Quiet Your Mind, Relax Under the Stars",
@@ -79,7 +81,8 @@
       "seed": 47,
       "pal": "teal",
       "moon": "left"
-    }
+    },
+    "playlist": "PLM_FBmcWuXAc"
   },
   "nb-003": {
     "title": "432Hz Delta Waves | 15 Minute Sleep Music to Fall Asleep Fast • Night Sky Relaxation",
@@ -119,7 +122,8 @@
       "seed": 63,
       "pal": "rose",
       "moon": "right"
-    }
+    },
+    "playlist": "PLZDIlQiQc6t8"
   },
   "ns-001": {
     "title": "432 Hz + 528 Hz Deep Sleep Music 🌙 Close your eyes…",
@@ -132,7 +136,8 @@
       "shorts"
     ],
     "categoryId": "10",
-    "long": "nb-001"
+    "long": "nb-001",
+    "playlist": "PLc3eScYREHrY"
   },
   "ns-002": {
     "title": "528 Hz to Let Go of Stress 🌙 Deep Sleep Music",
@@ -145,7 +150,8 @@
       "shorts"
     ],
     "categoryId": "10",
-    "long": "nb-002"
+    "long": "nb-002",
+    "playlist": "PLM_FBmcWuXAc"
   },
   "ns-003": {
     "title": "432 Hz Delta Waves to Fall Asleep Fast 🌙",
@@ -158,6 +164,7 @@
       "shorts"
     ],
     "categoryId": "10",
-    "long": "nb-003"
+    "long": "nb-003",
+    "playlist": "PLZDIlQiQc6t8"
   }
 }

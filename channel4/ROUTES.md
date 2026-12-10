@@ -7,3 +7,7 @@ State 12-10: 0 videos, 0 subs.
 
 ## Uploads
 - 12-10 nb-001 → UmgZUjkt-7w (public, 14:55, violet). No custom thumbnail: channel not verified.
+## Playlists (one per series; long video + its Short go in the same list)
+- PLc3eScYREHrY  432Hz + 528Hz Deep Sleep Music 🌙       (violet look)  nb-001, ns-001
+- PLM_FBmcWuXAc  528Hz Sleep Music · Let Go of Stress 🌙 (teal look)    nb-002, ns-002
+- PLZDIlQiQc6t8  432Hz Delta Waves · Fall Asleep Fast 🌙 (rose look)    nb-003, ns-003
