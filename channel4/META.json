@@ -34,6 +34,130 @@
     ],
     "audio_seed": 7,
     "length_s": 895,
-    "note": "Channel not phone-verified on 12-10 (15 min upload limit), so nb-001 is 14:55. Longer versions once verified."
+    "note": "Channel not phone-verified on 12-10 (15 min upload limit), so nb-001 is 14:55. Longer versions once verified.",
+    "look": {
+      "seed": 31,
+      "pal": "violet",
+      "moon": "right"
+    }
+  },
+  "nb-002": {
+    "title": "528Hz | 15 Minute Deep Sleep Music • Let Go of Stress, Quiet Your Mind, Relax Under the Stars",
+    "description": "528Hz deep sleep music under a calm turquoise night sky 🌙\n\n15 minutes of soft ambient pads tuned to A = 432 Hz, a gentle 528 Hz tone, distant bells and a 3 Hz delta binaural layer. Let go of the day, breathe slowly and drift off.\n\nPerfect for:\n✨ falling asleep\n✨ relaxing after a long day\n✨ meditation and quiet reading\n✨ calming an overthinking mind\n\n🎧 Headphones recommended for the binaural layer.\n🔔 Subscribe to Nebulull for new sleep music every week.\n\nThis music is made for relaxation only. It is not a medical treatment; for any sleep or health problem, please talk to a doctor.\n\n#sleepmusic #528hz #relaxingmusic",
+    "tags": [
+      "528hz",
+      "528 hz sleep music",
+      "deep sleep music",
+      "sleep music",
+      "let go of stress",
+      "relaxing music",
+      "calm music",
+      "delta waves",
+      "binaural beats",
+      "fall asleep fast",
+      "meditation music",
+      "healing frequency",
+      "night sky",
+      "ambient sleep music",
+      "nebulull"
+    ],
+    "categoryId": "10",
+    "thumb": [
+      "528Hz",
+      "DEEP SLEEP",
+      "LET GO OF STRESS"
+    ],
+    "title_card": [
+      "528 Hz",
+      "LET GO OF STRESS  ·  DEEP SLEEP"
+    ],
+    "audio_seed": 11,
+    "length_s": 895,
+    "note": "Channel not phone-verified on 12-10 (15 min upload limit), so nb-001 is 14:55. Longer versions once verified.",
+    "transpose": -2,
+    "look": {
+      "seed": 47,
+      "pal": "teal",
+      "moon": "left"
+    }
+  },
+  "nb-003": {
+    "title": "432Hz Delta Waves | 15 Minute Sleep Music to Fall Asleep Fast • Night Sky Relaxation",
+    "description": "432Hz delta wave sleep music under a soft pink nebula 🌙\n\n15 minutes of warm ambient pads tuned to A = 432 Hz, a soft 432 Hz tone, distant bells and a 3 Hz delta binaural layer. Close your eyes and let the night sky slow everything down.\n\nPerfect for:\n✨ falling asleep\n✨ relaxing after a long day\n✨ meditation and quiet reading\n✨ calming an overthinking mind\n\n🎧 Headphones recommended for the binaural layer.\n🔔 Subscribe to Nebulull for new sleep music every week.\n\nThis music is made for relaxation only. It is not a medical treatment; for any sleep or health problem, please talk to a doctor.\n\n#sleepmusic #432hz #deltawaves",
+    "tags": [
+      "432hz",
+      "432 hz sleep music",
+      "delta waves",
+      "delta waves sleep",
+      "fall asleep fast",
+      "deep sleep music",
+      "sleep music",
+      "binaural beats",
+      "relaxing music",
+      "calm music",
+      "meditation music",
+      "night sky",
+      "ambient sleep music",
+      "stop overthinking",
+      "nebulull"
+    ],
+    "categoryId": "10",
+    "thumb": [
+      "432Hz",
+      "DELTA WAVES",
+      "FALL ASLEEP FAST"
+    ],
+    "title_card": [
+      "432 Hz  ·  Delta Waves",
+      "FALL ASLEEP FAST  ·  NIGHT SKY"
+    ],
+    "audio_seed": 23,
+    "length_s": 895,
+    "note": "Channel not phone-verified on 12-10 (15 min upload limit), so nb-001 is 14:55. Longer versions once verified.",
+    "transpose": 3,
+    "look": {
+      "seed": 63,
+      "pal": "rose",
+      "moon": "right"
+    }
+  },
+  "ns-001": {
+    "title": "432 Hz + 528 Hz Deep Sleep Music 🌙 Close your eyes…",
+    "description": "🎧 Headphones on. Full 15-minute version: \"432Hz + 528Hz | 15 Minute Deep Sleep Music Under the Stars • Calm Mind, Stop Overthinking\" on the Nebulull channel.\n\n#sleepmusic #432hz #shorts",
+    "tags": [
+      "432hz",
+      "528hz",
+      "sleep music",
+      "deep sleep",
+      "shorts"
+    ],
+    "categoryId": "10",
+    "long": "nb-001"
+  },
+  "ns-002": {
+    "title": "528 Hz to Let Go of Stress 🌙 Deep Sleep Music",
+    "description": "🎧 Headphones on. Full 15-minute version: \"528Hz | 15 Minute Deep Sleep Music • Let Go of Stress, Quiet Your Mind, Relax Under the Stars\" on the Nebulull channel.\n\n#sleepmusic #528hz #shorts",
+    "tags": [
+      "528hz",
+      "sleep music",
+      "let go of stress",
+      "deep sleep",
+      "shorts"
+    ],
+    "categoryId": "10",
+    "long": "nb-002"
+  },
+  "ns-003": {
+    "title": "432 Hz Delta Waves to Fall Asleep Fast 🌙",
+    "description": "🎧 Headphones on. Full 15-minute version: \"432Hz Delta Waves | 15 Minute Sleep Music to Fall Asleep Fast • Night Sky Relaxation\" on the Nebulull channel.\n\n#sleepmusic #deltawaves #shorts",
+    "tags": [
+      "432hz",
+      "delta waves",
+      "fall asleep fast",
+      "sleep music",
+      "shorts"
+    ],
+    "categoryId": "10",
+    "long": "nb-003"
   }
 }

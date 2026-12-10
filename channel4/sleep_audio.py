@@ -10,6 +10,7 @@ from scipy.signal import oaconvolve, butter, sosfiltfilt
 OUT = sys.argv[1]
 L_SEC = int(sys.argv[2]) if len(sys.argv) > 2 else 1200
 SEED = int(sys.argv[3]) if len(sys.argv) > 3 else 1
+TRANSPOSE = int(sys.argv[4]) if len(sys.argv) > 4 else 0
 SR = 44100
 N = L_SEC * SR
 rng = np.random.default_rng(SEED)
@@ -46,7 +47,7 @@ n_dur = DUR * SR
 t = np.arange(n_dur) / SR
 env = np.sin(np.pi * np.arange(n_dur) / n_dur) ** 2  # smooth swell in/out
 for k in range(L_SEC // STEP):
-    notes = CHORDS[k % len(CHORDS)]
+    notes = [m + TRANSPOSE for m in CHORDS[k % len(CHORDS)]]
     sig = np.zeros((2, n_dur))
     for i, m in enumerate(notes):
         f = hz(m); amp = 0.16 if m < 45 else (0.11 if m < 60 else 0.07)
@@ -68,7 +69,7 @@ while pos < L_SEC:
     pos += rng.uniform(9, 22)
     if pos >= L_SEC:
         break
-    f = hz(int(rng.choice(bell_notes)))
+    f = hz(int(rng.choice(bell_notes)) + TRANSPOSE)
     dec = np.exp(-tb / rng.uniform(2.5, 4.0))
     v = (np.sin(2 * np.pi * f * tb) + 0.35 * np.sin(2 * np.pi * 2.76 * f * tb) * np.exp(-tb / 1.2)
          + 0.12 * np.sin(2 * np.pi * 5.4 * f * tb) * np.exp(-tb / 0.5)) * dec

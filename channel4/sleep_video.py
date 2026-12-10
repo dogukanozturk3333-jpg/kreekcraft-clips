@@ -10,7 +10,13 @@ import numpy as np
 from multiprocessing import Pool
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-W, H, FPS = 1920, 1080, 24
+W, H, FPS = int(os.environ.get('NEB_W', 1920)), int(os.environ.get('NEB_H', 1080)), 24
+SEED = int(os.environ.get('NEB_SEED', 31))
+PAL = os.environ.get('NEB_PAL', 'violet')
+MOON_LEFT = os.environ.get('NEB_MOON', 'right') == 'left'
+PALS = {'violet': ((120, 58, 205), (40, 150, 205), (225, 90, 175)),
+        'teal': ((40, 90, 200), (30, 185, 200), (120, 120, 235)),
+        'rose': ((150, 50, 160), (90, 80, 210), (245, 110, 150))}
 M = 160  # margin for drift
 
 
@@ -45,8 +51,7 @@ def nebula(w, h, seed, cx, cy, r):
     band = np.exp(-dist ** 2 * 1.6) * np.clip(1.25 - np.hypot((xx - cx) / (w * 0.75), (yy - cy) / (h * 0.9)), 0, 1)
     dens = np.clip((n - 0.26) / 0.7, 0, 1) ** 1.5 * band
     colf = fbm(w, h, seed + 3, 2, 5, 0.5)
-    purple = np.array([120, 58, 205], np.float32); teal = np.array([40, 150, 205], np.float32)
-    pink = np.array([225, 90, 175], np.float32); core = np.array([255, 205, 235], np.float32)
+    purple, teal, pink = (np.array(c, np.float32) for c in PALS[PAL]); core = np.array([255, 205, 235], np.float32)
     mixc = np.clip((colf - 0.35) * 2.2, 0, 1)[..., None]
     col = purple * (1 - mixc) + teal * mixc
     hi = np.clip((dens - 0.35) * 2.0, 0, 1)[..., None]
@@ -107,7 +112,7 @@ def init(T):
     random.seed(3)
     CW, CH = W + 2 * M, H + 2 * M
     G['T'] = T
-    G['neb'] = nebula(CW, CH, 31, CW * 0.42, CH * 0.55, CW * 0.45)
+    G['neb'] = nebula(CW, CH, SEED, CW * (0.58 if MOON_LEFT else 0.42), CH * 0.55, max(CW, CH) * 0.45)
     G['far_a'] = star_layer(CW + 200, CH + 200, 1500, 1, 0.9, 60, 170)
     G['far_b'] = star_layer(CW + 200, CH + 200, 1500, 2, 0.9, 60, 170)
     G['near'] = star_layer(CW + 400, CH + 400, 260, 3, 1.6, 150, 255)
@@ -154,14 +159,14 @@ def frame(i):
     # moon with breathing glow
     gb = 0.8 + 0.2 * math.sin(2 * math.pi * t / (T / 4))
     mg = G['mglow'].copy(); r, g, b, al = mg.split(); mg.putalpha(al.point(lambda p: int(p * gb)))
-    mx, my = 1440 - G['mpad'], 120 - G['mpad'] + int(round(6 * math.sin(ph)))
+    mx, my = int(W * (0.08 if MOON_LEFT else 0.75)) - G['mpad'], int(H * 0.11) - G['mpad'] + int(round(6 * math.sin(ph)))
     fr.alpha_composite(mg, (mx, my)); fr.alpha_composite(G['moon'], (mx, my))
     fr.alpha_composite(G['vig']); fr.alpha_composite(G['wm'])
     return fr.convert('RGB').tobytes()
 
 
-def render_loop(out, T):
-    n = T * FPS
+def render_loop(out, T, secs=None):
+    n = int((secs or T) * FPS)
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
     with Pool(4, initializer=init, initargs=(T,)) as pool:
@@ -183,9 +188,21 @@ def title_card(out, l1, l2):
     glow_text(im, dr, 10); im.save(out); print('ok', out)
 
 
+def short_card(out, l1, l2, l3):
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    shade = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(shade).ellipse([-W * 0.1, H * 0.22, W * 1.1, H * 0.52], fill=(4, 2, 16, 140))
+    im.alpha_composite(shade.filter(ImageFilter.GaussianBlur(80)))
+    def dr(d):
+        spaced(d, (W / 2, H * 0.32), l1, F('Light', 104), (255, 255, 255, 255), 6)
+        d.line([(W / 2 - 200, H * 0.365), (W / 2 + 200, H * 0.365)], fill=(255, 214, 150, 200), width=3)
+        spaced(d, (W / 2, H * 0.40), l2, F('Regular', 50), (230, 215, 255, 255), 8)
+        spaced(d, (W / 2, H * 0.445), l3, F('Regular', 34), (255, 222, 170, 255), 4)
+    glow_text(im, dr, 10); im.save(out); print('ok', out)
+
+
 def thumb(out, big, small, tag):
     TW, TH = 1280, 720
-    im = nebula(TW, TH, 31, TW * 0.4, TH * 0.55, TW * 0.5).convert('RGBA')
+    im = nebula(TW, TH, SEED, TW * 0.4, TH * 0.55, TW * 0.5).convert('RGBA')
     im.alpha_composite(star_layer(TW, TH, 700, 5, 1.1, 90, 230))
     body, glow, P = moon(420); im.alpha_composite(glow, (820 - P, 40 - P)); im.alpha_composite(glow, (820 - P, 40 - P)); im.alpha_composite(body, (820 - P, 40 - P))
     def dr(d):
@@ -203,8 +220,10 @@ def thumb(out, big, small, tag):
 if __name__ == '__main__':
     mode = sys.argv[1]
     if mode == 'loop':
-        render_loop(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 240)
+        render_loop(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 240, float(sys.argv[4]) if len(sys.argv) > 4 else None)
     elif mode == 'title':
         title_card(sys.argv[2], sys.argv[3], sys.argv[4])
+    elif mode == 'short':
+        short_card(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5])
     elif mode == 'thumb':
         thumb(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5])
