@@ -100,3 +100,11 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - PLFpTHJOj4Ljk Christmas Quizzes: VgfJAHzjMJY + 4 birth-month Shorts.
 - Insert: POST playlistItems?part=snippet&fields=id (connection 02d871ac).
 - 2026-12-10 USER: football pack test did not work ("Tutmadı"), channel "çöktü gibi". 48 h check trig_01CiiyRNFJ64VRh8b2uSEM9w disabled; daily pack task trig_01XcBWRDWxuPkggQPupTk6Qg stays disabled. Box Pop on hold.
+
+## 2026-12-10 New Box Pop concept research (user: "Boxpop'a yeni konsept bul")
+- Would You Rather – Build Your Dream House (Quiz Lamby 3.5M & 2.6M, Titan Quiz 2.7M, Quiz Ninja 2.5M), 20–31 min long, Jul–Nov 2026.
+- Choose Your Gift / Squishy Dumpling mystery box (Quiz Sparx 4.6M, Quiz Blitz 3.8M, Whisk Draws 3.8M), 9–14 min.
+- Would You Rather Luxury Mystery Gift (Quiz Buddy 4.4M, Quiz Dino 3.1M), 22 min.
+- Birthday-month Shorts ~1.5 min: "Your Birthday Month Your Secret Gift" 5.4M, "Your Car According To Your Birthday Month" 2.6M (Box Pop's own best Short was birth-month).
+- Proposal: A) long "Would You Rather – Build Your Dream House" 20+ min (A/B per room, final reveal) = long-form watch hours;
+  B) birthday-month Shorts feeding it. Not started — waiting for user's go.
