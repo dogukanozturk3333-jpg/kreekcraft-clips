@@ -14,3 +14,9 @@ State 12-10: 0 videos, 0 subs.
 - 12-10 nb-002 → H4ImxveW14c, nb-003 → QhfK721xK8Y, ns-001 → lAXyFPW6AiU, ns-002 → rJQ4IscB1VE (all public, in their playlists). ns-003 throttled by Zapier twice (not on channel) → one-shot retry scheduled +90 min.
 - 12-10 05:10Z nb-004 (888 Hz) throttled by Zapier → nb-004, ns-004, ns-003 queued in one-shot task trig_01WkVYj7EWT2Zja9kH4YxfNx at 08:05Z (nb-004 publish 09:00Z = 12:00 TR).
 - USER 12-10: no more Nebulull production for now — wait for results of these 4 videos + 4 Shorts before making more.
+
+## USER 12-10 content direction
+"En çok izlenenlerden yapacağız… zenginlik şeyleri izleniyor. Onlardan yürüyeceğiz."
+→ Future Nebulull videos = themed manifestation frequencies, wealth first (see RESEARCH.md 12-10 scan).
+Queue idea order: 432Hz+888Hz "Millionaire Energy | Money Flows to You #01" · Remove Negative Energy + Good Luck (aura/7 chakra) · 963Hz God frequency (love/protection/wealth) · 999Hz miracles · nervous-system/cortisol.
+Titles: bold promise + Hz stack + numbered series (#1). Still low pace (hold until results); long versions after phone verification.
