@@ -21,3 +21,4 @@ State 12-10: 0 videos, 0 subs.
 Queue idea order: 432Hz+888Hz "Millionaire Energy | Money Flows to You #01" · Remove Negative Energy + Good Luck (aura/7 chakra) · 963Hz God frequency (love/protection/wealth) · 999Hz miracles · nervous-system/cortisol.
 Titles: bold promise + Hz stack + numbered series (#1). Still low pace (hold until results); long versions after phone verification.
 - 12-10 08:06Z: nb-004 upload throttled again by Zapier (3rd time; not on channel). Pending uploads moved to 12-11 07:05Z (trig_01WkVYj7EWT2Zja9kH4YxfNx), nb-004 publish 12-11 09:00Z.
+- 12-10 ~17:02Z (user: "bugün yeni kanalımıza shorts ve uzun video yükleyelim"): Zapier throttle lifted. nb-004 _zLS66lpoiI public, ns-004 Dg4C4LS1Leg (17:30Z), ns-003 P0dtJeroNy4 (12-11 17:00Z). New playlist PLO1--obo_FK8 "888Hz Wealth & Abundance Frequency ✨" (nb-004, ns-004); ns-003 → PLZDIlQiQc6t8. Trigger trig_01WkVYj7EWT2Zja9kH4YxfNx deleted.
