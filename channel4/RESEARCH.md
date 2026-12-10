@@ -17,3 +17,16 @@ Phi Tribe "Cancer Wellness Sleep Music 2128Hz Rife" 258k (but it is the disease 
 → Zodiac only as an occasional side series, not the main format.
 
 ## Chakra: Inner Lotus Music (1.41M subs) — big but old channel; chakra Shorts 13k–27k.
+
+## 12-10 Themed frequency scan (videos.list, published after 2025-09)
+- Malte Marten "Nervous System Regulation (999 Hz)" 1h — 20.8M
+- Dreamy Flow 528+432 DNA repair 2h52 — 16.0M; Healing Tunes 432+528+741 #4 — 9.2M
+- "Remove ALL Negative Energy • Attract Miracles & Good Luck • 7 Chakra & Aura Cleansing" 59m — 3.5M
+- Jason Stephenson 888 Hz wealth 8h — 2.4M; "Most Powerful Frequency 888Hz… #1" 54m — 2.2M
+- 963 Hz "Frequency of God ~ Love, Protection, Wealth, Miracles" 2h50 — 1.9M
+- 417 Hz Cortisol Flush 1h11 — 1.8M; 174+528 Cortisol Flush — 1.2M
+- 999 Hz all 7 chakras, miracles #3 54m — 1.7M; "Get Rid of All Bad Energy… #02" — 1.7M
+- "Millionaire Energy | Big Money… 432+888 #01" 1h32 — 1.7M
+- Love manifestation "Person You Love Will Think Only Of You #1" 2h — 1.3M
+- 777 Hz morning luck 1h11 — 0.87M (other 777 ~0.15M); 852 Hz third eye 3h33 — 0.76M; 369 Tesla — 0.73M
+- Takeaways: wealth/negative-energy/God-963/nervous-system strongest; 777 luck weaker. Most winners ≥54 min → needs verification. Numbered #1 series common.
