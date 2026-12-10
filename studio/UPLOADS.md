@@ -7,7 +7,7 @@ send_later at the end of each run. Stop at the first "throttled" answer; what is
 ## Connections
 - Zeipan (GTA 6 clips) — 021d0c65-10fe-8b4f-ab96-07df20937cb2 ("YouTube", default)
 - Lantern Rain Room (ambience) — 0288fac3-da80-8ed6-8011-d7ad183241cf ("YouTube #3"), category 10
-- Brain Warp Lab (puzzles) — 02b64918-4742-8527-9d26-eacc99111817 ("YouTube #4"), category 24
+- Brain Warp Lab (puzzles) — 02f2f75f-5c04-8ad7-8a61-84ec8a726a66 ("YouTube #4"), category 24
 
 ## Daily mix (5 slots) — Brain Warp Lab is the PRIORITY (user, 2026-11-23); Zeipan paused
 1–4. Brain Warp Lab: rotate formats so no two in a row are the same:
@@ -97,7 +97,7 @@ So the Zapier illusion order is now: checker-01 (11-24), mib-01, cafe-01, ebbing
 ## ZAPIER ACCOUNT CHANGE (2026-11-24 04:10 UTC)
 The user opened a SECOND Zapier account and connected it here. The Zapier connector in this session now reaches
 ONLY the new account: one YouTube connection 02a93cb0-1845-8833-ba71-82e0bac67ed6 = Zeipan (UCyg04V0DLhMYyEoX9TEvqIA).
-The old connection ids (Brain Warp Lab 02b64918…, Lantern Rain Room 0288fac3…, old Zeipan 021d0c65…) are NOT
+The old connection ids (Brain Warp Lab 02f2f75f…, Lantern Rain Room 0288fac3…, old Zeipan 021d0c65…) are NOT
 reachable any more until the old account is connected again (as its own connector, or by adding those channels to
 the new account). Always resolve connections at run time: list_zapier_connections for YouTubeV4CLIAPI, then
 find_channel per connection, and match by channel id (Brain Warp Lab UCBTjlne2r4zjd9zkFuIPQ6g, Zeipan
@@ -134,7 +134,7 @@ No more ambience uploads there (queue items cancelled). New concept: global geog
 Flag" Shorts + 8–12 min long quizzes), English, made with quiz/quiz.py. The user renames the channel.
 
 ## 2026-11-28 (user: "only Brain Warp Lab + Instagram from now on; upload today if there is quota")
-YouTube via Zapier account 1, BWL connection 02b64918 (5/5 used at 17:10-17:11 UTC, frees ~17:12 UTC 11-29):
+YouTube via Zapier account 1, BWL connection 02f2f75f (5/5 used at 17:10-17:11 UTC, frees ~17:12 UTC 11-29):
 munker-01 public now (ZOaGXvI8uMg); checker-01 11-29 10:00Z; math-013 11-29 18:00Z; mib-01 11-30 10:00Z; munker-02 11-30 18:00Z.
 Instagram via Metricool brand 8337181 (November 12/20): lilac-01 11-28 22:30, munker-02 11-29 13:00, spiral-01 11-29 23:00,
 odd-003 11-30 13:00, math-013 11-30 23:00 (Istanbul), plus the earlier flag-tr 11-29 19:30 and math-003 11-30 19:30.

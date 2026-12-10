@@ -8,7 +8,7 @@
 - Description line 1 repeats the main keyword in a sentence; line 2 is the comment prompt; then 4 hashtags
   (#shorts + three topic tags). Tags: the format's tag list.
 - After uploading, add the video to its playlist with Zapier "Add Video to Playlist"
-  (or the raw API playlistItems POST), connection 02b64918-4742-8527-9d26-eacc99111817:
+  (or the raw API playlistItems POST), connection 02f2f75f-5c04-8ad7-8a61-84ec8a726a66:
     emoji odd-one-out → PLfptmS3q7Yic        illusions → PLOodmHfHNYPw
     color test → PLddGkAWopl60               hidden letter/number → PLMmNY7SqOeyQ
     emoji math → PLB_B8aQbcGEg               spot the difference → PLa634PXFH_-M

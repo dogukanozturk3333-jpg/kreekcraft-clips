@@ -10,7 +10,7 @@ eligibility and mid-roll ads). Plan: 2 episodes a week, every Tuesday and Friday
 Rounds: Sharp Eyes (emoji ×6) → Color Vision (×6) → Letters & Numbers (×6) → Spot the Difference (×5)
 → Brain Math (×5) → Bonus: Illusions (×2). Voiced intro, round cards, score panel, score-rank outro.
 
-## Upload (Zapier upload_video, Brain Warp Lab connection 02b64918-4742-8527-9d26-eacc99111817)
+## Upload (Zapier upload_video, Brain Warp Lab connection 02f2f75f-5c04-8ad7-8a61-84ec8a726a66)
 Category 24, public, not made for kids, en. Counts as one of the 5 daily uploads. Add to playlist
 "Brain Warp Lab Episodes" (create once, then reuse; note its ID here).
 **Title:** 30 Brain Puzzles to Test Your Eyes & Brain 🧠 How Many Can You Solve? | Brain Warp Lab Ep. N

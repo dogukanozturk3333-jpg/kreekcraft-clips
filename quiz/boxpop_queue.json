@@ -1,6 +1,6 @@
 {
  "channel": "Box Pop Quiz (YouTube UC4jx0jZu365lmidlEBxr0pA)",
- "route": "Zapier YouTube connection 025394bc-f093-82ad-bc07-e170c03cef4b",
+ "route": "Zapier YouTube connection 02d871ac-9529-8dc2-9f85-6a6155bff0a1",
  "rules": [
   "Max 2 YouTube uploads per day, never two of the same format back to back.",
   "Never upload a file twice; check tools/uploaded.tsv and the channel's uploads first.",

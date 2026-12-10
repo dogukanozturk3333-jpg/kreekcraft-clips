@@ -3,7 +3,7 @@ Checked 2026-11-29 15:30 UTC: no video sits on two YouTube routes or two Instagr
 no duplicate titles.
 
 YouTube
-- Zapier (connection 02b64918, 5 uploads/24 h): studio/bwl_queue.json 'todo' items, daily task 17:25 UTC,
+- Zapier (connection 02f2f75f, 5 uploads/24 h): studio/bwl_queue.json 'todo' items, daily task 17:25 UTC,
   slots 12:00 / 17:00 / 22:00 Istanbul. Items marked "scheduled via Metricool" are skipped.
 - Metricool brand 6995923 (Brain Warp Lab YouTube + Instagram): Nov 29–30 + Dec 1–17 at 15:00 Istanbul, long 50-level video.
 - vidIQ (3 YouTube uploads/day): studio/vidiq_queue.json (micro odd-one-out modd/xmodd only), daily task 08:35 UTC,
@@ -99,7 +99,7 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
   (db-* debate, odd-*); leave txt/col/illusion/spot-the-difference unless there is a gap. Fewer, better uploads are fine.
 - 2026-12-06 13:30Z SEO PASS (user asked): 9 old BWL long videos got new titles, descriptions, tags and pro thumbnails
   (channel2/thumbs_pro.py, files in channel2/thumbs_pro/, metadata in channel2/thumbs_pro/SEO_2026-12-06.json). Done via Zapier BWL
-  connection 02b64918 (videos PUT snippet + update thumbnail), no vidIQ credits. Old titles had "Ep. N"/"Part 2"/brand; new = format +
+  connection 02f2f75f (videos PUT snippet + update thumbnail), no vidIQ credits. Old titles had "Ep. N"/"Part 2"/brand; new = format +
   number + difficulty + hook. Ep5/Ep6 (on_muncNw6Y 12-08 17:00Z, oFbw3FyMans 12-11 17:00Z) are still scheduled private.
   Shorts titles left as they are (Shorts traffic comes from the feed, not from search). Check views of these 9 in ~1 week.
 - 2026-12-07 02:02Z: mv-001 PUBLISHED via vidIQ (post 4e7a0f57): https://www.youtube.com/watch?v=oOuFznR5ljw (public, cat 27, thumb dcc0b185).
@@ -120,7 +120,7 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
   → then Sports/Flags/Space. Mid-week slot: math long (mathtest_long, 50 questions). Re-evaluate subs after 2-3 weeks.
 - 2026-12-08 03:13 (user: "Brain'a farklı bir şey yükleme ve görev oluşturma. Takvimden devam etsin, bozmayalım"): BWL = existing calendar
   only (weekly Odd One Out series + 1 winning-format Short/day). No new concepts, tests, extra uploads or new scheduled tasks for BWL.
-- 2026-12-08 04:19 (user: "Hepsini listeler haline mi getirsek"): BWL long-form playlists (Zapier 02b64918):
+- 2026-12-08 04:19 (user: "Hepsini listeler haline mi getirsek"): BWL long-form playlists (Zapier 02f2f75f):
   PLdjcL6tvuTiw "Find the ODD One Out 👀 60 Levels – New Edition Every Week" = yBtasAc9duE, dhKWnzK0IcI, exAAyZTB5P0, c3h2VUOy3Sw (+ each new edition; upload tasks add it);
   PLcCXibqb3W6w "Math Tests 🧮 Can You Pass?" = S6-QMMkQfgA, oOuFznR5ljw;
   PLA0sAqxxCuGA "Brain Warp Lab Episodes" = xvUwadB7Ep4, 74KR2mESnkI, R3K6T2zkNlo, GPozJHY0NLo, on_muncNw6Y, oFbw3FyMans.
@@ -134,3 +134,11 @@ account, so it could not be edited. The weekly planner must cover Brain Warp Lab
   Actions: os-001 Sports uploaded (post 238de3de) NkWC-G7kwXg private publishAt 12-11 17:00Z + playlist; trig_017euwNaj8wTQm2dWBVvoZVP (os-001 12-10) disabled. ox-001 moved to 12-16 17:00Z, description "More editions" line. Series: Food 12-09, Sports 12-11, Animals 12-13, Christmas 12-16, Faces target 12-20.
   Queue: titles cleaned (no hashtags), 3 hashtags in description, reordered 2 odd-one-out : 1 debate. Daily vidIQ task now up to 2 Shorts (16:00Z, 19:00Z). vidIQ YT quota used up today.
 - 2026-12-09 15:58Z planning run: oc-001 Faces edition rendered (11:15, re-encoded 42 MB, pro thumb). Upload set by repurposed trig_017euwNaj8wTQm2dWBVvoZVP at 12-10 12:50Z, publishAt 12-20 17:00Z. ElevenLabs left ~348 credits.
+
+## 2026-12-10 — Zapier moved to a NEW Zapier account
+Old connection IDs are gone. YouTube connections now:
+- Brain Warp Lab  = 02f2f75f-5c04-8ad7-8a61-84ec8a726a66
+- Box Pop Quiz    = 02d871ac-9529-8dc2-9f85-6a6155bff0a1
+- Nebulull        = 026223c1-abd2-88e3-a62f-47a15b3d41b6 (UCvVE9YNuwLJi88e-cCrV0iQ, @nebulull)
+Flag Quest / Zeipan are NOT connected in this account.
+GET = execute_zapier_read_action tool_name youtube_make_api_get_request; POST/PUT = execute_zapier_write_action tool_name youtube_make_api_mutating_request.

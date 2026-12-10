@@ -1,5 +1,5 @@
 {
- "channel": "Brain Warp Lab UCBTjlne2r4zjd9zkFuIPQ6g via Zapier connection 02b64918-4742-8527-9d26-eacc99111817",
+ "channel": "Brain Warp Lab UCBTjlne2r4zjd9zkFuIPQ6g via Zapier connection 02f2f75f-5c04-8ad7-8a61-84ec8a726a66",
  "approved_by_user": "2026-11-28: 'Onaylıyorum başla' (plan: 3 YouTube Shorts a day, loop format)",
  "rules": [
   "Daily run after the Zapier window frees (~17:15 UTC): check the channel's latest uploads first so nothing is uploaded twice; upload the next 3 'todo' items (one attempt each) as private, then set status.publishAt into the next free daily slots 09:00, 14:00, 19:00 UTC (raw PUT videos?part=status). Never retry a failed upload in the same run; on 429/throttled stop and report.",

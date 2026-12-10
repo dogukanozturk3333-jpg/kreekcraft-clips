@@ -47,7 +47,7 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - 2026-12-01 22:30: bm-007 IG 22:50 (449953578), bm-008 IG 23:45 (449953672), commit a6338af. IG only — Box Pop YouTube already ~8 in the rolling 24 h.
 - 2026-12-04 04:00 (user: "upload now, both channels"): bm-009 YT+IG 04:05 (453437005), bm-010 YT+IG 04:40 (453437170), bm-011 IG 12:00 (453437247),
   bm-012 IG 23:00 (453437330). Commit 8d14ab6. Captions now ask to send/tag a friend (share CTA).
-- 2026-12-06: Box Pop YouTube connected to the main Zapier account (connection 025394bc-f093-82ad-bc07-e170c03cef4b, title 'Boxpop', verified UC4jx0jZu365lmidlEBxr0pA: 23 videos, 17,476 views, 13 subs). Zapier Instagram: no account connected yet. vidIQ free plan = 1 Instagram account (@brainwarplab). Zeipan is connected twice (021d0c65…, 0254503a…), Flag Quest = 0288fac3….
+- 2026-12-06: Box Pop YouTube connected to the main Zapier account (connection 02d871ac-9529-8dc2-9f85-6a6155bff0a1, title 'Boxpop', verified UC4jx0jZu365lmidlEBxr0pA: 23 videos, 17,476 views, 13 subs). Zapier Instagram: no account connected yet. vidIQ free plan = 1 Instagram account (@brainwarplab). Zeipan is connected twice (021d0c65…, 0254503a…), Flag Quest = 0288fac3….
 - 2026-12-06 04:28: Box Pop reach test — bm-009 uploaded via Zapier (public) wP-p_Fw6ktI. Check views after 24 h: ~1000 = recovered, <50 = still suppressed.
 - 2026-12-06 (user): BWL uploads via vidIQ (YouTube + Instagram together), Box Pop via Zapier. Box Pop YouTube queue: quiz/boxpop_queue.json.
 - 2026-12-06 05:07: NEW PREMIUM FORMAT quiz/gift_pro.py — AI 3D assets (quiz/assets: bg.jpg stage, boxes.png 4 boxes, items.png 12 prizes in a 3x4 grid,
@@ -79,14 +79,14 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
   (12:00Z today) nothing more is scheduled. No new TikTok stock or posts unless the user asks; at most an occasional
   single post of a strong format (birth month). No automatic task posts to TikTok.
 
-## 2026-12-06 SEO + new thumbnails (Zapier 025394bc, all 200 OK)
+## 2026-12-06 SEO + new thumbnails (Zapier 02d871ac, all 200 OK)
 - JB-QKrookB8: "Choose Your Christmas Gift 🎁 30 Mystery Box Rounds | Red, Green or Gold? Legendary or Oops?" + thumbs_pro/gift01.jpg
 - JMhJk5c3z1I: "Pick One Christmas Box 🎄 30 NEW Mystery Gift Rounds | Unicorn or Lump of Coal?" ("Part 2" removed) + gift02.jpg
 - VgfJAHzjMJY: title kept, thumbnail xs001.jpg
 - Shorts got unique titles (dup titles removed): soKpBPVxKMg, su_E9-jryj0, zkstq2JRSZ4, N2NQ5wfmNFA, klwp7llLQcA
 - Compare views on 12-09 / 12-13.
 - 2026-12-08 02:56 (user: "Şimdi başlat... bir tane gönder"): Box Pop concept test — football "Pick a Pack" Shorts (quiz/packs.py, own card design,
-  cartoon avatars, no photos/club/EA art). #1 pk-002 public cJQ2TRyVL3U (Zapier 025394bc, cat 17). Plan: 1/day for 7–10 days, compare
+  cartoon avatars, no photos/club/EA art). #1 pk-002 public cJQ2TRyVL3U (Zapier 02d871ac, cat 17). Plan: 1/day for 7–10 days, compare
   views vs old Box Pop Shorts; no rename/logo change unless it works. Old videos stay.
 - 2026-12-08 03:06 (user: "direkt uzun video da atabilirsin... aralarına bağlantı yapabilirsin"): long pl-001 "Build Your Dream Team"
   public -F8jW5fKBpo (quiz/packs_long.py, 11 rounds x 3 packs, 4:07, thumb set). Short cJQ2TRyVL3U description now links the long one.
@@ -98,5 +98,5 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - PLD4J0KACCKlU Football Pack Opening: -F8jW5fKBpo, cJQ2TRyVL3U. New pack Shorts/longs go here.
 - PLcQZfZpta1yk Choose Your Gift: JMhJk5c3z1I, JB-QKrookB8 + 19 gift Shorts (21 total, checked).
 - PLFpTHJOj4Ljk Christmas Quizzes: VgfJAHzjMJY + 4 birth-month Shorts.
-- Insert: POST playlistItems?part=snippet&fields=id (connection 025394bc).
+- Insert: POST playlistItems?part=snippet&fields=id (connection 02d871ac).
 - 2026-12-10 USER: football pack test did not work ("Tutmadı"), channel "çöktü gibi". 48 h check trig_01CiiyRNFJ64VRh8b2uSEM9w disabled; daily pack task trig_01XcBWRDWxuPkggQPupTk6Qg stays disabled. Box Pop on hold.
