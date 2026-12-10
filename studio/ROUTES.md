@@ -142,3 +142,4 @@ Old connection IDs are gone. YouTube connections now:
 - Nebulull        = 026223c1-abd2-88e3-a62f-47a15b3d41b6 (UCvVE9YNuwLJi88e-cCrV0iQ, @nebulull)
 Flag Quest / Zeipan are NOT connected in this account.
 GET = execute_zapier_read_action tool_name youtube_make_api_get_request; POST/PUT = execute_zapier_write_action tool_name youtube_make_api_mutating_request.
+- 2026-12-10 12:55Z oc-001 Faces uploaded via vidIQ (post 59aa0f70) → Rnmef_4LPa8, private publishAt 12-20 17:00Z, added to PLdjcL6tvuTiw.
