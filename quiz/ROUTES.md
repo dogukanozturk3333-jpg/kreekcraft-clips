@@ -108,3 +108,4 @@ New channel: keep it to ≤ 4 YouTube uploads a day. A second Zapier account exi
 - Birthday-month Shorts ~1.5 min: "Your Birthday Month Your Secret Gift" 5.4M, "Your Car According To Your Birthday Month" 2.6M (Box Pop's own best Short was birth-month).
 - Proposal: A) long "Would You Rather – Build Your Dream House" 20+ min (A/B per room, final reveal) = long-form watch hours;
   B) birthday-month Shorts feeding it. Not started — waiting for user's go.
+- 2026-12-11 03:08Z USER: "Stokta videomuz varsa her kanala video yükle" → bm-010 Box Pop YT DzEmNUJJuJs publishAt 16:00Z (Christmas Quizzes playlist). Box Pop otherwise still on hold.
